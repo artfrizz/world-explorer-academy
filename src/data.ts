@@ -1,3 +1,4 @@
+import { extraLessons } from './extra-lessons'
 export type Word={en:string;ru:string;picture:string;id:string}
 export type Lesson={id:number;title:string;icon:string;color:string;words:Word[]}
 const names=[
@@ -59,6 +60,7 @@ const more:[string,string,string,[string,string,string][]][]=[
  ['Полезные слова','💬','#bce9df',[['Here','Здесь','📍'],['There','Там','👉'],['Please','Пожалуйста','🙏'],['Sorry','Извини','😔'],['Help','Помоги','🤝']]]
 ]
 more.forEach(([title,icon,color,items],index)=>lessons.push({id:1026+index,title,icon,color,words:items.map(([en,ru,picture])=>({id:`basic-${26+index}-${en.toLowerCase().replace(/[^a-z]+/g,'-')}`,en,ru,picture}))}))
+lessons.push(...extraLessons)
 export const allWords=lessons.flatMap(l=>l.words)
 
 export type Sentence={id:string;before:string;after:string;answer:string;ru:string;picture:string}
