@@ -1,6 +1,7 @@
 import { extraLessons } from './extra-lessons'
+import { discoveryLessons } from './discovery-lessons'
 export type Word={en:string;ru:string;picture:string;id:string}
-export type Lesson={id:number;title:string;icon:string;color:string;words:Word[]}
+export type Lesson={id:number;title:string;icon:string;color:string;words:Word[];guide?:{tip:string;steps:string[]}}
 const names=[
  ['Первые слова','👋','#ffb3a9'],['Домашние животные','🐮','#ffd892'],['Дикие животные','🦁','#ffbf8d'],['Птицы и вода','🦆','#9eddea'],['Вкусная еда','🍎','#ffb4a6'],['Сладости и фрукты','🍓','#ffbad3'],['Природа','🌞','#ffe28d'],['Мир вокруг','🏡','#a5ddcc'],['Цвета','🎨','#c2b9ff'],['Числа 1–5','1️⃣','#a1d9f8'],['Числа 6–10','🔟','#b0e1e1'],['Семья','👨‍👩‍👧','#ffc6a1'],['Тело и лицо','🙋','#ffcfb3'],['Одежда','👕','#b9caff'],['Транспорт','🚗','#ffd09e'],['Вещи в комнате','🛏️','#c6baff'],['Действия 1','🏃','#b4e6b1'],['Действия 2','🎨','#cbb3f9'],['Размер и признаки','📏','#ffda9f'],['Эмоции','😊','#ffc2d1'],['Местоимения','👥','#abe4dc'],['Я вижу...','👀','#a9d9ff'],['У меня есть...','🎒','#ffd69a'],['Описываем мир','✨','#cfb7ff'],['Рассказываю о себе','🌟','#ffccaa']
 ] as const
@@ -61,6 +62,7 @@ const more:[string,string,string,[string,string,string][]][]=[
 ]
 more.forEach(([title,icon,color,items],index)=>lessons.push({id:1026+index,title,icon,color,words:items.map(([en,ru,picture])=>({id:`basic-${26+index}-${en.toLowerCase().replace(/[^a-z]+/g,'-')}`,en,ru,picture}))}))
 lessons.push(...extraLessons)
+lessons.push(...discoveryLessons)
 export const allWords=lessons.flatMap(l=>l.words)
 
 export type Sentence={id:string;before:string;after:string;answer:string;ru:string;picture:string}

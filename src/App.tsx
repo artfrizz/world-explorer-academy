@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import confetti from 'canvas-confetti'
 import { ArrowLeft, ArrowRight, BookOpen, Check, Download, Import, RotateCcw, Volume2, X } from 'lucide-react'
 import { allWords, lessons, sentences, type Lesson, type Word } from './data'
-import { exportProgress, loadProgress, markWord, markSentenceError, mergeProgress, refreshVoices, reward, saveProgress, shuffle, sound, speak, validateProgress, wordKey, type Progress } from './engine'
+import { exportProgress, loadProgress, markWord, markSentenceError, mergeProgress, refreshVoices, reward, saveProgress, shuffle, sound, speak, validateProgress, wordKey, uniqueWords, quizOptions, reviewQuestions, type Progress } from './engine'
 import './style.css'
 
 type Screen='map'|'words'|'lesson'|'review'|'sentences'
@@ -20,8 +20,8 @@ export default function App(){
  const input=useRef<HTMLInputElement>(null)
  useEffect(()=>{setStorageOkay(saveProgress(progress))},[progress])
  useEffect(()=>{refreshVoices();window.speechSynthesis?.addEventListener?.('voiceschanged',refreshVoices);return()=>window.speechSynthesis?.removeEventListener?.('voiceschanged',refreshVoices)},[])
- const learned=allWords.filter(w=>(progress.words[wordKey(0,w.en)]?.mastery||0)>0)
- const hard=allWords.filter(w=>(progress.errorCounts[wordKey(0,w.en)]||0)>0).sort((a,b)=>(progress.errorCounts[wordKey(0,b.en)]||0)-(progress.errorCounts[wordKey(0,a.en)]||0))
+ const learned=uniqueWords(allWords.filter(w=>!!progress.words[wordKey(0,w.en)]))
+ const hard=uniqueWords(allWords.filter(w=>(progress.errorCounts[wordKey(0,w.en)]||0)>0)).sort((a,b)=>(progress.errorCounts[wordKey(0,b.en)]||0)-(progress.errorCounts[wordKey(0,a.en)]||0))
  const completed=lessons.filter(l=>progress.completed.includes(l.id)).length
  const correct=(w:Word)=>{setProgress(p=>reward(markWord(p,0,w.en,true),10));cheer()}
  const wrong=(w:Word)=>{setProgress(p=>markWord(p,0,w.en,false));sound('error')}
@@ -45,7 +45,7 @@ function Quiz({target,pool,kind,onAnswer,onContinue}:{target:Word;pool:Word[];ki
  const [chosen,setChosen]=useState<string|null>(null)
  const locked=useRef(true)
  const [ready,setReady]=useState(false)
- const [options]=useState(()=>shuffle([target,...shuffle(pool.filter(w=>w.id!==target.id)).slice(0,3)]))
+ const [options]=useState(()=>quizOptions(target,pool))
  useEffect(()=>{locked.current=true;setReady(false);setChosen(null);const timer=window.setTimeout(()=>{locked.current=false;setReady(true)},200);if(kind==='picture')speak(target.en);return()=>window.clearTimeout(timer)},[target,kind])
  const answer=(w:Word)=>{if(locked.current)return;locked.current=true;setChosen(w.id);speak(w.en);onAnswer(w.id===target.id)}
  const mistake=chosen!==null&&chosen!==target.id
@@ -56,11 +56,13 @@ function BuildPhrase({target,onAnswer,onContinue}:{target:Word;onAnswer:(correct
  const parts=target.en.replace(/\.\.\./g,'').trim().split(/\s+/)
  const [selected,setSelected]=useState<number[]>([]),[done,setDone]=useState(false),[error,setError]=useState(false)
  const tiles=useMemo(()=>shuffle(parts.map((text,index)=>({text,index}))),[target])
- const choose=(index:number)=>{if(done||error)return;const next=[...selected,index];setSelected(next);sound('tap');if(next.length===parts.length){const right=next.every((n,i)=>n===i);setDone(right);setError(!right);onAnswer(right);if(right)speak(target.en)}}
+ const firstAttempt=useRef(true)
+ const openAt=useRef(Date.now()+200)
+ const choose=(index:number)=>{if(Date.now()<openAt.current||done||error||selected.includes(index))return;openAt.current=Date.now()+200;const next=[...selected,index];setSelected(next);sound('tap');if(next.length===parts.length){const right=next.every((n,i)=>parts[n]===parts[i]);setDone(right);setError(!right);if(firstAttempt.current){firstAttempt.current=false;onAnswer(right)}if(right)speak(target.en)}}
  return <><div className="question-area"><span className="eyebrow">СОБЕРИ ФРАЗУ</span><h2>«{target.ru}»</h2><div className="question-picture">{picture(target)}</div><button className="speak-small" onClick={()=>speak(target.en)}><Volume2 size={17}/> Послушать</button></div><div className="phrase-slots">{parts.map((_,i)=><button key={i} className={error?'slot-error':''} onClick={()=>{if(!done&&!error&&selected[i]!==undefined)setSelected(s=>s.slice(0,i))}}>{selected[i]===undefined?'＋':parts[selected[i]]}</button>)}</div><div className="phrase-tiles">{tiles.filter(t=>!selected.includes(t.index)).map(t=><button key={t.index} onClick={()=>choose(t.index)}>{t.text}</button>)}</div>{error&&<div className="answer-footer try-again" role="status">❌ Правильно: <b>{target.en}</b><button className="big-button" onClick={()=>{setSelected([]);setError(false)}}>Попробовать ещё</button></div>}{done&&<div className="answer-footer positive">🌟 Получилось! <button className="big-button" onClick={onContinue}>Дальше <ArrowRight size={19}/></button></div>}</>
 }
 
-function GameHead({title,step,total,onBack}:{title:string;step:number;total:number;onBack:()=>void}){return <div className="game-head"><button className="back-button" onClick={onBack} aria-label="Назад"><ArrowLeft size={23}/></button><div className="lesson-progress"><span>{title}</span><div className="progress-track"><i style={{width:`${step/total*100}%`}}/></div></div><span className="step-count">{Math.min(step+1,total)}/{total}</span></div>}
+function GameHead({title,step,total,onBack}:{title:string;step:number;total:number;onBack:()=>void}){const lessonNumber=/^Урок (\d+) ·/.exec(title);const guide=lessonNumber?lessons[Number(lessonNumber[1])-1]?.guide:undefined;return <><div className="game-head"><button className="back-button" onClick={onBack} aria-label="Назад"><ArrowLeft size={23}/></button><div className="lesson-progress"><span>{title}</span><div className="progress-track"><i style={{width:`${step/total*100}%`}}/></div></div><span className="step-count">{Math.min(step+1,total)}/{total}</span></div>{guide&&step<((lessons[Number(lessonNumber![1])-1]?.words.length||0)*3)&&<details className="kid-diagram" open={step===0}><summary>💡 Давай разберёмся вместе</summary><div>{guide.steps.map((text,i)=><span key={text}>{i>0?'➜ ':''}{text}</span>)}</div><p>{guide.tip}</p></details>}</>}
 function EndCard({score,total,run,onDone,errors,title}:{score:number;total:number;run:number;onDone:()=>void;errors?:Record<string,number>;title?:string}){const r=result(score,total,run);return <div className="game-shell finish-screen"><div className="gift-scene" key={run}><span className="gift-spark">✨</span><span className="gift-main">{r.art}</span><span className="gift-spark">🌟</span></div><h1>{title||r.title}</h1>{title&&<strong>{r.title}</strong>}<p>{r.note}</p><div className="pixel-land" aria-hidden="true"><span>🟩🟩🟩🟩🟩</span><span>🟫🟫🟫🟫🟫</span><small>Твой новый мир достижений!</small></div>{errors&&Object.keys(errors).length>0&&<div className="lesson-errors"><b>Что повторить:</b>{Object.entries(errors).map(([key,count])=><span key={key}>{key} · ошибок: {count}</span>)}</div>}<button className="big-button" onClick={onDone}>Готово <ArrowRight size={20}/></button></div>}
 
 function LessonPlay({lesson,onBack,onCorrect,onWrong,onLearn,onFinish}:{lesson:Lesson;onBack:()=>void;onCorrect:(w:Word)=>void;onWrong:(w:Word)=>void;onLearn:(w:Word)=>void;onFinish:()=>void}){
@@ -79,7 +81,7 @@ function LessonPlay({lesson,onBack,onCorrect,onWrong,onLearn,onFinish}:{lesson:L
 }
 
 function ReviewPlay({words,all,run,onBack,onCorrect,onWrong,onFinish}:{words:Word[];all:Word[];run:number;onBack:()=>void;onCorrect:(w:Word)=>void;onWrong:(w:Word)=>void;onFinish:()=>void}){
- const [questions]=useState(()=>{const pool=words.length?words:all;if(!pool.length)return [];const result:Word[]=[];while(result.length<20){if(pool.length===1){result.push(pool[0]);continue}result.push(...shuffle(pool).filter(w=>w.id!==result[result.length-1]?.id))}return result.slice(0,20)})
+ const [questions]=useState(()=>reviewQuestions(words.length?words:all))
  const [round,setRound]=useState(0),[score,setScore]=useState(0),[errors,setErrors]=useState<Record<string,number>>({})
  const [done,setDone]=useState(false)
  if(!questions.length)return <div className="empty">Сначала изучи слова! <button onClick={onBack}>Назад</button></div>
