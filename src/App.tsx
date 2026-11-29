@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, BookOpen, Check, Download, Import, RotateCcw, Vo
 import { allWords, lessons, sentences, type Lesson, type Word } from './data'
 import { exportProgress, loadProgress, markWord, markSentenceError, mergeProgress, refreshVoices, reward, saveProgress, shuffle, sound, speak, validateProgress, wordKey, uniqueWords, quizOptions, reviewQuestions, type Progress } from './engine'
 import './style.css'
+import { readDurable, writeDurable } from './durable-storage'
 
 type Screen='map'|'words'|'lesson'|'review'|'sentences'
 type Phase='card'|'picture'|'word'|'build'|'test'
@@ -15,10 +16,15 @@ function result(score:number,total:number,seed:number){const ratio=score/total;r
 export default function App(){
  const [progress,setProgress]=useState<Progress>(loadProgress)
  const [storageOkay,setStorageOkay]=useState(true)
+ const [storageReady,setStorageReady]=useState(false)
+ const [durableOkay,setDurableOkay]=useState(false)
+ const saving=useRef(Promise.resolve())
  const [screen,setScreen]=useState<Screen>('map'),[lesson,setLesson]=useState(lessons[0]),[message,setMessage]=useState('')
  const [reviewKind,setReviewKind]=useState<'all'|'hard'>('all'),[wordTab,setWordTab]=useState<'all'|'hard'>('all'),[session,setSession]=useState(0)
  const input=useRef<HTMLInputElement>(null)
- useEffect(()=>{setStorageOkay(saveProgress(progress))},[progress])
+ useEffect(()=>{let active=true;const fallback=window.setTimeout(()=>{if(active)setStorageReady(true)},4000);void readDurable().then(result=>{if(!active)return;window.clearTimeout(fallback);setProgress(p=>result.progress?mergeProgress(p,result.progress):p);setDurableOkay(result.okay);setStorageReady(true)});return()=>{active=false;window.clearTimeout(fallback)}},[])
+ useEffect(()=>{if(!storageReady)return;setStorageOkay(saveProgress(progress));saving.current=saving.current.then(async()=>{const result=await writeDurable(progress);setDurableOkay(result.okay)})},[progress,storageReady])
+ useEffect(()=>{const sync=(event:StorageEvent)=>{if(event.key!=='world-explorer-academy-progress'||!event.newValue)return;try{const incoming=validateProgress(JSON.parse(event.newValue));setProgress(p=>{const merged=mergeProgress(p,incoming);return JSON.stringify(merged)===JSON.stringify(p)?p:merged})}catch{/* Ignore malformed or newer incompatible messages */}};window.addEventListener('storage',sync);return()=>window.removeEventListener('storage',sync)},[])
  useEffect(()=>{refreshVoices();window.speechSynthesis?.addEventListener?.('voiceschanged',refreshVoices);return()=>window.speechSynthesis?.removeEventListener?.('voiceschanged',refreshVoices)},[])
  const learned=uniqueWords(allWords.filter(w=>!!progress.words[wordKey(0,w.en)]))
  const hard=uniqueWords(allWords.filter(w=>(progress.errorCounts[wordKey(0,w.en)]||0)>0)).sort((a,b)=>(progress.errorCounts[wordKey(0,b.en)]||0)-(progress.errorCounts[wordKey(0,a.en)]||0))
@@ -27,9 +33,11 @@ export default function App(){
  const wrong=(w:Word)=>{setProgress(p=>markWord(p,0,w.en,false));sound('error')}
  const importFile=async(file?:File)=>{if(!file)return;try{const data=validateProgress(JSON.parse(await file.text()));setProgress(p=>mergeProgress(p,data));setMessage('Готово! Все достижения на месте 🎉')}catch(e){setMessage(e instanceof Error?e.message:'Не удалось открыть файл')}if(input.current)input.current.value=''}
  const startReview=(kind:'all'|'hard')=>{setReviewKind(kind);setSession(s=>s+1);setScreen('review')}
+ if(!storageReady)return <div className="empty" role="status"><span>🌈</span><h1>Открываем твои достижения…</h1><p>Проверяем основное и резервное сохранение.</p></div>
  return <div className="app"><aside className="sidebar"><div className="logo"><span>🌈</span><div>English<br/><b>Adventure</b></div></div><nav aria-label="Главная навигация"><button className={screen==='map'||screen==='lesson'?'active':''} onClick={()=>setScreen('map')}><BookOpen size={27}/><span>Учить</span></button><button className={screen==='words'||screen==='review'?'active':''} onClick={()=>setScreen('words')}><span className="nav-emoji">📚</span><span>Мои слова</span></button><button className={screen==='sentences'?'active':''} onClick={()=>setScreen('sentences')}><span className="nav-emoji">💬</span><span>Предложения</span></button></nav><div className="side-mascot" aria-hidden="true">🐻<span>У тебя<br/>получится!</span></div></aside>
  <div className="main-area"><header className="topbar"><div className="top-stats"><span className="stat"><span className="stat-emoji">🔥</span><b>{progress.streakDays}</b><small>дней</small></span><span className="stat"><span className="stat-emoji">⭐</span><b>{learned.length}</b><small>слов</small></span></div><div className="save-actions"><button onClick={()=>{exportProgress(progress);setMessage('Файл сохранения скачан!')}}><Download size={18}/><span>Сохранить прогресс</span></button><button onClick={()=>input.current?.click()}><Import size={18}/><span>Загрузить прогресс</span></button><input ref={input} type="file" accept=".json,application/json" hidden onChange={e=>void importFile(e.target.files?.[0])}/></div></header>
-  {!storageOkay&&<div className="toast storage-warning" role="alert">⚠️ Браузер не сохранил прогресс. Нажми «Сохранить прогресс» и скачай файл.</div>}
+  <div className="save-status" role="status">{storageOkay&&durableOkay?'✓ Прогресс сохранён двумя способами':storageOkay||durableOkay?'⚠️ Работает одна копия сохранения. Скачай резервный файл.':'⚠️ Автосохранение недоступно. Скачай прогресс!'} <button onClick={()=>{void navigator.storage?.persist?.().then(granted=>setMessage(granted?'Браузер разрешил постоянное хранение. Файл всё равно полезен для переноса.':'Браузер сам решает срок хранения. Для надёжности скачивай прогресс.')).catch(()=>setMessage('Используй «Сохранить прогресс» для резервной копии.'))}}>Защитить сохранение</button></div>
+  {!storageOkay&&!durableOkay&&<div className="toast storage-warning" role="alert">⚠️ Браузер не сохранил прогресс. Нажми «Сохранить прогресс» и скачай файл.</div>}
   {message&&<div className="toast" role="status">{message}<button aria-label="Закрыть" onClick={()=>setMessage('')}><X size={17}/></button></div>}
  <main className="content"><div className="page-enter" key={screen}>
  {screen==='map'&&<><section className="welcome"><div><span className="eyebrow">УЧИМ АНГЛИЙСКИЙ ИГРАЯ</span><h1>Привет, исследователь! 👋</h1><p>Слушай, смотри на картинки и учи новые слова каждый день.</p><div className="welcome-bottom"><span className="progress-pill">🏆 {completed} из {lessons.length} уроков пройдено</span><span className="progress-track"><i style={{width:`${completed/lessons.length*100}%`}}/></span></div></div><div className="welcome-art" aria-hidden="true">🦊<span>HELLO!</span></div></section><div className="heading"><div><span className="eyebrow">ШАГ ЗА ШАГОМ</span><h2>Выбирай урок ✨</h2></div><span className="lesson-count">{lessons.length} уроков</span></div><div className="lesson-grid">{lessons.map((l,i)=><button key={l.id} className="lesson-tile" onClick={()=>{setLesson(l);setScreen('lesson');window.scrollTo(0,0)}} style={{'--tile':l.color} as CSSProperties}><span className="tile-image">{l.icon}</span><span className="tile-info"><small>УРОК {i+1}</small><b>{l.title}</b><span>{l.words.length} слов · Играть и учить</span></span><span className="tile-end">{progress.completed.includes(l.id)?<span className="tile-done"><Check size={20}/></span>:<ArrowRight size={21}/>}</span></button>)}</div></>}
