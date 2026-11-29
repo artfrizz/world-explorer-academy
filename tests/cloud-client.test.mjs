@@ -1,0 +1,26 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import vm from 'node:vm'
+import ts from 'typescript'
+
+function setup(){
+ const modules={},store=new Map();let failWrite=false,failRead=false,online=true,user='owner',calls=[],replies=[],progress
+ const cloud={auth:{getUser:async()=>({data:{user:user?{id:user}:null}})},rpc:async(_name,args)=>{calls.push(args);if(!online)throw Error('offline');if(replies.length)return replies.shift()(args);return {data:{progress:args.payload.progress},error:null}},from:()=>({select:()=>({eq:()=>({maybeSingle:async()=>({data:progress?{progress}:null,error:null})})})})}
+ const storage={getItem:k=>{if(failRead)throw Error('read denied');return store.get(k)??null},setItem:(k,v)=>{if(failWrite)throw Error('quota');store.set(k,v)}}
+ const load=name=>{if(modules[name])return modules[name];const box={module:{exports:{}},exports:{},localStorage:storage,crypto:{randomUUID:()=>crypto.randomUUID()},navigator:{},require:id=>id==='@supabase/supabase-js'?{createClient:()=>cloud}:id==='./cloud-config'?{CLOUD_KEY:'public',CLOUD_URL:'https://example.test'}:load(id.replace('./',''))};box.exports=box.module.exports;vm.runInNewContext(ts.transpileModule(readFileSync(`src/${name}.ts`,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText,box);return modules[name]=box.module.exports}
+ const engine=load('engine'),api=load('cloud-client')
+ return {...api,initial:engine.initial,store,calls,replies,setOffline:v=>online=!v,setUser:v=>user=v,setQuota:v=>failWrite=v,setReadFailure:v=>failRead=v,setRemote:p=>progress=p}
+}
+test('offline does not acknowledge queued operations; retry sends same ID',async()=>{const a=setup();const q=a.attachCloud('owner',a.initial);a.setOffline(true);await assert.rejects(a.flushCloud('owner'),/offline/);assert.equal(a.readQueue('owner').operations[0].id,q.operations[0].id);a.setOffline(false);await a.flushCloud('owner');assert.equal(a.calls[0].op_id,a.calls[1].op_id);assert.equal(a.readQueue('owner').operations.length,0)})
+test('expired authentication never calls write RPC',async()=>{const a=setup();a.attachCloud('owner',a.initial);a.setUser(null);await assert.rejects(a.flushCloud('owner'),/войти/);assert.equal(a.calls.length,0);assert.equal(a.readQueue('owner').operations.length,1)})
+test('switching account cannot upload another account local progress',async()=>{const a=setup();a.attachCloud('owner',a.initial);assert.throws(()=>a.attachCloud('other',a.initial),/другому/);await assert.rejects(a.flushCloud('other'),/Другой аккаунт/);assert.equal(a.calls.length,0)})
+test('server rejection preserves operation for retry',async()=>{const a=setup();a.attachCloud('owner',a.initial);a.replies.push(async()=>({data:null,error:Error('server rejected')}));await assert.rejects(a.flushCloud('owner'),/server rejected/);assert.equal(a.readQueue('owner').operations.length,1)})
+test('invalid server progress is not acknowledged',async()=>{const a=setup();a.attachCloud('owner',a.initial);a.replies.push(async()=>({data:{progress:{schemaVersion:99}},error:null}));await assert.rejects(a.flushCloud('owner'));assert.equal(a.readQueue('owner').operations.length,1)})
+test('quota on enqueue throws rather than silently dropping answer',()=>{const a=setup();a.attachCloud('owner',a.initial);a.setQuota(true);assert.throws(()=>a.queueProgress('owner',{...a.initial,xp:10}),/quota/);a.setQuota(false);assert.equal(a.readQueue('owner').last.xp,0)})
+test('quota after server success preserves stable retry ID',async()=>{const a=setup();const q=a.attachCloud('owner',a.initial);a.replies.push(async args=>{a.setQuota(true);return {data:{progress:args.payload.progress},error:null}});await assert.rejects(a.flushCloud('owner'),/quota/);a.setQuota(false);assert.equal(a.readQueue('owner').operations[0].id,q.operations[0].id)})
+test('answers arriving during upload remain pending',async()=>{const a=setup();a.attachCloud('owner',a.initial);a.replies.push(async args=>{a.queueProgress('owner',{...a.initial,xp:20});return {data:{progress:args.payload.progress},error:null}});const r=await a.flushCloud('owner');assert.equal(r.pending,1);assert.equal(a.readQueue('owner').operations[0].payload.delta.xp,20)})
+test('import uses baseline even when an old upload is still pending',()=>{const a=setup();a.attachCloud('owner',a.initial);a.queueImport('owner',{...a.initial,xp:200});const q=a.readQueue('owner');assert.equal(q.operations.length,2);assert.equal(q.operations[1].payload.mode,'baseline')})
+test('malformed local queue is not replaced by an empty one',()=>{const a=setup();a.store.set('academy-cloud-queue:owner','{');assert.throws(()=>a.attachCloud('owner',a.initial));assert.equal(a.store.get('academy-cloud-queue:owner'),'{')})
+test('storage read refusal is explicit',()=>{const a=setup();a.setReadFailure(true);assert.throws(()=>a.readQueue('owner'),/read denied/)})
+test('empty queue reads remote profile without resending counters',async()=>{const a=setup();a.attachCloud('owner',a.initial);await a.flushCloud('owner');a.setRemote({...a.initial,xp:200});const r=await a.flushCloud('owner');assert.equal(r.progress.xp,200);assert.equal(a.calls.length,1)})

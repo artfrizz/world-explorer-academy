@@ -5,6 +5,8 @@ import { allWords, lessons, sentences, type Lesson, type Word } from './data'
 import { exportProgress, loadProgress, markWord, markSentenceError, mergeProgress, refreshVoices, reward, saveProgress, shuffle, sound, speak, validateProgress, wordKey, uniqueWords, quizOptions, reviewQuestions, type Progress } from './engine'
 import './style.css'
 import { readDurable, writeDurable } from './durable-storage'
+import CloudPanel from './CloudPanel'
+import { cloud,queueImport } from './cloud-client'
 
 type Screen='map'|'words'|'lesson'|'review'|'sentences'
 type Phase='card'|'picture'|'word'|'build'|'test'
@@ -31,12 +33,13 @@ export default function App(){
  const completed=lessons.filter(l=>progress.completed.includes(l.id)).length
  const correct=(w:Word)=>{setProgress(p=>reward(markWord(p,0,w.en,true),10));cheer()}
  const wrong=(w:Word)=>{setProgress(p=>markWord(p,0,w.en,false));sound('error')}
- const importFile=async(file?:File)=>{if(!file)return;try{const data=validateProgress(JSON.parse(await file.text()));setProgress(p=>mergeProgress(p,data));setMessage('Готово! Все достижения на месте 🎉')}catch(e){setMessage(e instanceof Error?e.message:'Не удалось открыть файл')}if(input.current)input.current.value=''}
+ const importFile=async(file?:File)=>{if(!file)return;try{const data=validateProgress(JSON.parse(await file.text()));const merged=mergeProgress(progress,data);if(cloud){const {data:{session}}=await cloud.auth.getSession();if(session)queueImport(session.user.id,merged)}setProgress(merged);setMessage('Готово! Все достижения на месте 🎉')}catch(e){setMessage(e instanceof Error?e.message:'Не удалось открыть файл')}if(input.current)input.current.value=''}
  const startReview=(kind:'all'|'hard')=>{setReviewKind(kind);setSession(s=>s+1);setScreen('review')}
  if(!storageReady)return <div className="empty" role="status"><span>🌈</span><h1>Открываем твои достижения…</h1><p>Проверяем основное и резервное сохранение.</p></div>
  return <div className="app"><aside className="sidebar"><div className="logo"><span>🌈</span><div>English<br/><b>Adventure</b></div></div><nav aria-label="Главная навигация"><button className={screen==='map'||screen==='lesson'?'active':''} onClick={()=>setScreen('map')}><BookOpen size={27}/><span>Учить</span></button><button className={screen==='words'||screen==='review'?'active':''} onClick={()=>setScreen('words')}><span className="nav-emoji">📚</span><span>Мои слова</span></button><button className={screen==='sentences'?'active':''} onClick={()=>setScreen('sentences')}><span className="nav-emoji">💬</span><span>Предложения</span></button></nav><div className="side-mascot" aria-hidden="true">🐻<span>У тебя<br/>получится!</span></div></aside>
  <div className="main-area"><header className="topbar"><div className="top-stats"><span className="stat"><span className="stat-emoji">🔥</span><b>{progress.streakDays}</b><small>дней</small></span><span className="stat"><span className="stat-emoji">⭐</span><b>{learned.length}</b><small>слов</small></span></div><div className="save-actions"><button onClick={()=>{exportProgress(progress);setMessage('Файл сохранения скачан!')}}><Download size={18}/><span>Сохранить прогресс</span></button><button onClick={()=>input.current?.click()}><Import size={18}/><span>Загрузить прогресс</span></button><input ref={input} type="file" accept=".json,application/json" hidden onChange={e=>void importFile(e.target.files?.[0])}/></div></header>
   <div className="save-status" role="status">{storageOkay&&durableOkay?'✓ Прогресс сохранён двумя способами':storageOkay||durableOkay?'⚠️ Работает одна копия сохранения. Скачай резервный файл.':'⚠️ Автосохранение недоступно. Скачай прогресс!'} <button onClick={()=>{void navigator.storage?.persist?.().then(granted=>setMessage(granted?'Браузер разрешил постоянное хранение. Файл всё равно полезен для переноса.':'Браузер сам решает срок хранения. Для надёжности скачивай прогресс.')).catch(()=>setMessage('Используй «Сохранить прогресс» для резервной копии.'))}}>Защитить сохранение</button></div>
+  <CloudPanel progress={progress} onRestore={p=>setProgress(current=>JSON.stringify(current)===JSON.stringify(p)?current:p)}/>
   {!storageOkay&&!durableOkay&&<div className="toast storage-warning" role="alert">⚠️ Браузер не сохранил прогресс. Нажми «Сохранить прогресс» и скачай файл.</div>}
   {message&&<div className="toast" role="status">{message}<button aria-label="Закрыть" onClick={()=>setMessage('')}><X size={17}/></button></div>}
  <main className="content"><div className="page-enter" key={screen}>
