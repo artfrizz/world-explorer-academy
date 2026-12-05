@@ -21,13 +21,14 @@ export function validateProgress(data:unknown):Progress {
  if(!record(source.words)||!Array.isArray(source.completed)||typeof source.xp!=='number'||!Number.isFinite(source.xp))throw Error('Файл не содержит корректный прогресс')
  const version=source.schemaVersion===undefined?1:positive(source.schemaVersion)
  if(version>SCHEMA_VERSION)throw Error('Этот файл создан более новой версией Академии')
- const words:Record<string,WordState>={};for(const [id,value] of Object.entries(source.words))if(record(value))words[id]=normalWord(value)
+ const safeKey=(key:string)=>key!=='__proto__'&&key!=='constructor'&&key!=='prototype'
+ const words:Record<string,WordState>={};for(const [id,value] of Object.entries(source.words))if(record(value)&&safeKey(id))words[id]=normalWord(value)
  for(const [id,state] of Object.entries(words)){const old=/^\d+:(.+)$/.exec(id);if(old){const stable=stableWord(old[1]);words[stable]=words[stable]?combineWord(words[stable],state):state}}
  for(const [id,state] of Object.entries(words)){if(id.startsWith('word:')){const stable=stableWord(id.slice(5));if(stable!==id)words[stable]=words[stable]?combineWord(words[stable],state):state}}
  const completed=unique(source.completed.filter((v):v is number=>typeof v==='number'&&Number.isSafeInteger(v)&&v>0))
  const unlockedCountries=Math.max(1,positive(source.unlockedCountries,1))
  const unlockedCountryCodes=unique([...(Array.isArray(source.unlockedCountryCodes)?source.unlockedCountryCodes.filter((v):v is string=>typeof v==='string'):countries.slice(0,unlockedCountries).map(c=>c.code)),...countries.slice(0,Math.min(unlockedCountries,countries.length)).map(c=>c.code)])
- const errorCounts:Record<string,number>={};if(record(source.errorCounts))for(const [id,count] of Object.entries(source.errorCounts))errorCounts[id]=positive(count)
+ const errorCounts:Record<string,number>={};if(record(source.errorCounts))for(const [id,count] of Object.entries(source.errorCounts))if(safeKey(id))errorCounts[id]=positive(count)
  return {...initial,...source,schemaVersion:SCHEMA_VERSION,xp:positive(source.xp),totalCorrect:positive(source.totalCorrect),streakDays:positive(source.streakDays),lastDate:typeof source.lastDate==='string'?source.lastDate:'',words,completed,unlockedCountries,unlockedCountryCodes,errorCounts,reviewRuns:positive(source.reviewRuns),dark:typeof source.dark==='boolean'?source.dark:true,mentor:typeof source.mentor==='boolean'?source.mentor:true}
 }
 export function mergeProgress(current:Progress,incoming:Progress):Progress {
@@ -55,9 +56,11 @@ export function refreshVoices(){try{voiceCache=window.speechSynthesis.getVoices(
 export function speak(text:string,lang:'en'|'ru'='en',rate=1){try{const synth=window.speechSynthesis;synth.cancel();refreshVoices();const utterance=new SpeechSynthesisUtterance(text);utterance.lang=lang==='ru'?'ru-RU':'en-US';utterance.rate=rate;utterance.pitch=lang==='ru'?1.05:1;const candidates=voiceCache.filter(v=>v.lang.toLowerCase().startsWith(lang));candidates.sort((a,b)=>{const score=(v:SpeechSynthesisVoice)=>(v.localService?3:0)+(v.name.match(/natural|online|google|microsoft|aria|jenny|zira|svetlana/i)?2:0)+(v.lang.toLowerCase()===(lang==='ru'?'ru-ru':'en-us')?1:0);return score(b)-score(a)});if(candidates[0])utterance.voice=candidates[0];synth.speak(utterance)}catch{/* browser unsupported */}}
 export function shuffle<T>(items:T[]):T[]{const result=[...items];for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}return result}
 
-type QuizWord={id:string;en:string;ru:string;picture:string}
+type QuizWord={id:string;en:string;ru:string;picture:string;visual?:string}
 const label=(s:string)=>s.normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ')
 export function uniqueWords<T extends QuizWord>(words:T[]):T[]{const seen=new Set<string>();return words.filter(w=>{const key=wordKey(0,w.en);if(seen.has(key))return false;seen.add(key);return true})}
-// Never offer another copy, synonym, translation or identical illustration as a wrong answer.
-export function quizOptions<T extends QuizWord>(target:T,pool:T[]):T[]{const en=new Set([wordKey(0,target.en)]),ru=new Set([label(target.ru)]),art=new Set([target.picture]);const options=[target];for(const w of shuffle(pool)){const key=wordKey(0,w.en),translation=label(w.ru);if(en.has(key)||ru.has(translation)||art.has(w.picture))continue;options.push(w);en.add(key);ru.add(translation);art.add(w.picture);if(options.length===4)break}return shuffle(options)}
+// Text and word questions must not repeat a word or its translation. Picture
+// questions additionally must not repeat the same illustration, even when two
+// different words happen to share one drawing.
+export function quizOptions<T extends QuizWord>(target:T,pool:T[],mode:'text'|'picture'='text'):T[]{const en=new Set([wordKey(0,target.en)]),ru=new Set([label(target.ru)]),art=new Set(mode==='picture'?[target.visual||target.picture]:[]);const options=[target];for(const w of shuffle(pool)){const key=wordKey(0,w.en),translation=label(w.ru),visual=w.visual||w.picture;if(en.has(key)||ru.has(translation)||(mode==='picture'&&art.has(visual)))continue;options.push(w);en.add(key);ru.add(translation);if(mode==='picture')art.add(visual);if(options.length===4)break}return shuffle(options)}
 export function reviewQuestions<T extends QuizWord>(words:T[],count=20):T[]{const pool=uniqueWords(words);if(!pool.length)return [];const result:T[]=[];while(result.length<count){const batch=shuffle(pool);if(batch.length>1&&result.length&&wordKey(0,batch[0].en)===wordKey(0,result[result.length-1].en))[batch[0],batch[1]]=[batch[1],batch[0]];result.push(...batch)}return result.slice(0,count)}

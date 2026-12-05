@@ -1,0 +1,9653 @@
+{
+ "basic-1-yes": {
+  "en": "Yes",
+  "ru": "Да",
+  "term": "yes",
+  "id": 5584,
+  "keywords": [
+   "yes"
+  ],
+  "candidates": 4
+ },
+ "basic-1-no": {
+  "en": "No",
+  "ru": "Нет",
+  "term": "no",
+  "id": 34639,
+  "keywords": [
+   "no"
+  ],
+  "candidates": 7
+ },
+ "basic-2-cow": {
+  "en": "Cow",
+  "ru": "Корова",
+  "term": "cow",
+  "id": 2609,
+  "keywords": [
+   "cow"
+  ],
+  "candidates": 1
+ },
+ "basic-2-dog": {
+  "en": "Dog",
+  "ru": "Собака",
+  "term": "dog",
+  "id": 2517,
+  "keywords": [
+   "dog"
+  ],
+  "candidates": 3
+ },
+ "basic-2-cat": {
+  "en": "Cat",
+  "ru": "Кот",
+  "term": "cat",
+  "id": 2406,
+  "keywords": [
+   "cat",
+   "kitten",
+   "pussycat"
+  ],
+  "candidates": 5
+ },
+ "basic-2-pig": {
+  "en": "Pig",
+  "ru": "Свинья",
+  "term": "pig",
+  "id": 2327,
+  "keywords": [
+   "pig",
+   "hog"
+  ],
+  "candidates": 3
+ },
+ "basic-2-horse": {
+  "en": "Horse",
+  "ru": "Лошадь",
+  "term": "horse",
+  "id": 2294,
+  "keywords": [
+   "horse"
+  ],
+  "candidates": 2
+ },
+ "basic-2-chicken": {
+  "en": "Chicken",
+  "ru": "Курица",
+  "term": "chicken",
+  "id": 2403,
+  "keywords": [
+   "chicken"
+  ],
+  "candidates": 7
+ },
+ "basic-3-lion": {
+  "en": "Lion",
+  "ru": "Лев",
+  "term": "lion",
+  "id": 2449,
+  "keywords": [
+   "lion"
+  ],
+  "candidates": 2
+ },
+ "basic-3-tiger": {
+  "en": "Tiger",
+  "ru": "Тигр",
+  "term": "tiger",
+  "id": 2590,
+  "keywords": [
+   "tiger"
+  ],
+  "candidates": 1
+ },
+ "basic-3-elephant": {
+  "en": "Elephant",
+  "ru": "Слон",
+  "term": "elephant",
+  "id": 2372,
+  "keywords": [
+   "elephant"
+  ],
+  "candidates": 1
+ },
+ "basic-3-monkey": {
+  "en": "Monkey",
+  "ru": "Обезьяна",
+  "term": "monkey",
+  "id": 2477,
+  "keywords": [
+   "monkey"
+  ],
+  "candidates": 1
+ },
+ "basic-3-bear": {
+  "en": "Bear",
+  "ru": "Медведь",
+  "term": "bear",
+  "id": 2488,
+  "keywords": [
+   "bear"
+  ],
+  "candidates": 2
+ },
+ "basic-3-wolf": {
+  "en": "Wolf",
+  "ru": "Волк",
+  "term": "wolf",
+  "id": 5892,
+  "keywords": [
+   "wolf"
+  ],
+  "candidates": 2
+ },
+ "basic-4-bird": {
+  "en": "Bird",
+  "ru": "Птица",
+  "term": "bird",
+  "id": 2490,
+  "keywords": [
+   "bird"
+  ],
+  "candidates": 4
+ },
+ "basic-4-fish": {
+  "en": "Fish",
+  "ru": "Рыба",
+  "term": "fish",
+  "id": 2520,
+  "keywords": [
+   "fish"
+  ],
+  "candidates": 8
+ },
+ "basic-4-duck": {
+  "en": "Duck",
+  "ru": "Утка",
+  "term": "duck",
+  "id": 2563,
+  "keywords": [
+   "duck"
+  ],
+  "candidates": 3
+ },
+ "basic-4-frog": {
+  "en": "Frog",
+  "ru": "Лягушка",
+  "term": "frog",
+  "id": 2543,
+  "keywords": [
+   "frog"
+  ],
+  "candidates": 3
+ },
+ "basic-4-turtle": {
+  "en": "Turtle",
+  "ru": "Черепаха",
+  "term": "turtle",
+  "id": 10241,
+  "keywords": [
+   "turtle",
+   "sea turtle",
+   " marine turtle",
+   " green turtle"
+  ],
+  "candidates": 1
+ },
+ "basic-4-whale": {
+  "en": "Whale",
+  "ru": "Кит",
+  "term": "whale",
+  "id": 2268,
+  "keywords": [
+   "whale"
+  ],
+  "candidates": 1
+ },
+ "basic-5-apple": {
+  "en": "Apple",
+  "ru": "Яблоко",
+  "term": "apple",
+  "id": 2462,
+  "keywords": [
+   "apple"
+  ],
+  "candidates": 3
+ },
+ "basic-5-banana": {
+  "en": "Banana",
+  "ru": "Банан",
+  "term": "banana",
+  "id": 2530,
+  "keywords": [
+   "banana"
+  ],
+  "candidates": 3
+ },
+ "basic-5-bread": {
+  "en": "Bread",
+  "ru": "Хлеб",
+  "term": "bread",
+  "id": 2494,
+  "keywords": [
+   "bread",
+   "bread stick",
+   "French bread",
+   "baguette"
+  ],
+  "candidates": 5
+ },
+ "basic-5-milk": {
+  "en": "Milk",
+  "ru": "Молоко",
+  "term": "milk",
+  "id": 2445,
+  "keywords": [
+   "milk",
+   "cows' milk",
+   "pasteurized milk",
+   "whole milk"
+  ],
+  "candidates": 2
+ },
+ "basic-5-water": {
+  "en": "Water",
+  "ru": "Вода",
+  "term": "water",
+  "id": 2248,
+  "keywords": [
+   "water"
+  ],
+  "candidates": 8
+ },
+ "basic-5-cheese": {
+  "en": "Cheese",
+  "ru": "Сыр",
+  "term": "cheese",
+  "id": 2541,
+  "keywords": [
+   "cheese"
+  ],
+  "candidates": 3
+ },
+ "basic-6-orange": {
+  "en": "Orange",
+  "ru": "Апельсин",
+  "term": "orange",
+  "id": 2483,
+  "keywords": [
+   "orange"
+  ],
+  "candidates": 2
+ },
+ "basic-6-strawberry": {
+  "en": "Strawberry",
+  "ru": "Клубника",
+  "term": "strawberry",
+  "id": 2400,
+  "keywords": [
+   "strawberry"
+  ],
+  "candidates": 1
+ },
+ "basic-6-cake": {
+  "en": "Cake",
+  "ru": "Торт",
+  "term": "cake",
+  "id": 2502,
+  "keywords": [
+   "cake",
+   "chocolate cake"
+  ],
+  "candidates": 4
+ },
+ "basic-6-ice-cream": {
+  "en": "Ice cream",
+  "ru": "Мороженое",
+  "term": "ice cream",
+  "id": 2420,
+  "keywords": [
+   "ice cream"
+  ],
+  "candidates": 2
+ },
+ "basic-6-egg": {
+  "en": "Egg",
+  "ru": "Яйцо",
+  "term": "egg",
+  "id": 2427,
+  "keywords": [
+   "egg"
+  ],
+  "candidates": 2
+ },
+ "basic-6-juice": {
+  "en": "Juice",
+  "ru": "Сок",
+  "term": "juice",
+  "id": 11461,
+  "keywords": [
+   "juice"
+  ],
+  "candidates": 2
+ },
+ "basic-7-sun": {
+  "en": "Sun",
+  "ru": "Солнце",
+  "term": "sun",
+  "id": 2798,
+  "keywords": [
+   "Sun"
+  ],
+  "candidates": 2
+ },
+ "basic-7-moon": {
+  "en": "Moon",
+  "ru": "Луна",
+  "term": "moon",
+  "id": 2933,
+  "keywords": [
+   "Moon"
+  ],
+  "candidates": 1
+ },
+ "basic-7-star": {
+  "en": "Star",
+  "ru": "Звезда",
+  "term": "star",
+  "id": 2752,
+  "keywords": [
+   "star",
+   "celestial body"
+  ],
+  "candidates": 2
+ },
+ "basic-7-tree": {
+  "en": "Tree",
+  "ru": "Дерево",
+  "term": "tree",
+  "id": 2256,
+  "keywords": [
+   "tree"
+  ],
+  "candidates": 2
+ },
+ "basic-7-flower": {
+  "en": "Flower",
+  "ru": "Цветок",
+  "term": "flower",
+  "id": 3102,
+  "keywords": [
+   "flower"
+  ],
+  "candidates": 2
+ },
+ "basic-7-rain": {
+  "en": "Rain",
+  "ru": "Дождь",
+  "term": "rain",
+  "id": 3123,
+  "keywords": [
+   "rain",
+   "rainfall"
+  ],
+  "candidates": 2
+ },
+ "basic-8-house": {
+  "en": "House",
+  "ru": "Дом",
+  "term": "house",
+  "id": 2317,
+  "keywords": [
+   "house"
+  ],
+  "candidates": 3
+ },
+ "basic-8-mountain": {
+  "en": "Mountain",
+  "ru": "Гора",
+  "term": "mountain",
+  "id": 2909,
+  "keywords": [
+   "mountain",
+   "mount"
+  ],
+  "candidates": 1
+ },
+ "basic-8-river": {
+  "en": "River",
+  "ru": "Река",
+  "term": "river",
+  "id": 2811,
+  "keywords": [
+   "river"
+  ],
+  "candidates": 1
+ },
+ "basic-8-sea": {
+  "en": "Sea",
+  "ru": "Море",
+  "term": "sea",
+  "id": 2925,
+  "keywords": [
+   "sea",
+   "ocean"
+  ],
+  "candidates": 1
+ },
+ "basic-8-fire": {
+  "en": "Fire",
+  "ru": "Огонь",
+  "term": "fire",
+  "id": 4654,
+  "keywords": [
+   "fire",
+   "flame"
+  ],
+  "candidates": 9
+ },
+ "basic-8-snow": {
+  "en": "Snow",
+  "ru": "Снег",
+  "term": "snow",
+  "id": 3135,
+  "keywords": [
+   "snow",
+   "snowfall"
+  ],
+  "candidates": 2
+ },
+ "basic-9-red": {
+  "en": "Red",
+  "ru": "Красный",
+  "term": "red",
+  "id": 2808,
+  "keywords": [
+   "red"
+  ],
+  "candidates": 1
+ },
+ "basic-9-blue": {
+  "en": "Blue",
+  "ru": "Синий",
+  "term": "blue",
+  "id": 3355,
+  "keywords": [
+   "blue",
+   "bluish",
+   "blueish"
+  ],
+  "candidates": 2
+ },
+ "basic-9-green": {
+  "en": "Green",
+  "ru": "Зелёный",
+  "term": "green",
+  "id": 4886,
+  "keywords": [
+   "green",
+   "light green",
+   "light-green"
+  ],
+  "candidates": 2
+ },
+ "basic-9-yellow": {
+  "en": "Yellow",
+  "ru": "Жёлтый",
+  "term": "yellow",
+  "id": 2648,
+  "keywords": [
+   "yellow"
+  ],
+  "candidates": 1
+ },
+ "basic-9-black": {
+  "en": "Black",
+  "ru": "Чёрный",
+  "term": "black",
+  "id": 2886,
+  "keywords": [
+   "black"
+  ],
+  "candidates": 1
+ },
+ "basic-9-white": {
+  "en": "White",
+  "ru": "Белый",
+  "candidates": 4,
+  "term": "white",
+  "id": 2662,
+  "keywords": [
+   "white"
+  ]
+ },
+ "basic-10-one": {
+  "en": "One",
+  "ru": "Один",
+  "term": "one",
+  "id": 2627,
+  "keywords": [
+   "one",
+   "1"
+  ],
+  "candidates": 7
+ },
+ "basic-10-two": {
+  "en": "Two",
+  "ru": "Два",
+  "term": "two",
+  "id": 2628,
+  "keywords": [
+   "2",
+   "two"
+  ],
+  "candidates": 6
+ },
+ "basic-10-three": {
+  "en": "Three",
+  "ru": "Три",
+  "term": "three",
+  "id": 2629,
+  "keywords": [
+   "3",
+   "three"
+  ],
+  "candidates": 6
+ },
+ "basic-10-four": {
+  "en": "Four",
+  "ru": "Четыре",
+  "term": "four",
+  "id": 2630,
+  "keywords": [
+   "4",
+   "four"
+  ],
+  "candidates": 6
+ },
+ "basic-10-five": {
+  "en": "Five",
+  "ru": "Пять",
+  "candidates": 3,
+  "term": "five",
+  "id": 2631,
+  "keywords": [
+   "5",
+   "five",
+   "cinco"
+  ]
+ },
+ "basic-11-six": {
+  "en": "Six",
+  "ru": "Шесть",
+  "term": "six",
+  "id": 2632,
+  "keywords": [
+   "6",
+   "six"
+  ],
+  "candidates": 6
+ },
+ "basic-11-seven": {
+  "en": "Seven",
+  "ru": "Семь",
+  "term": "seven",
+  "id": 2633,
+  "keywords": [
+   "7",
+   "seven"
+  ],
+  "candidates": 6
+ },
+ "basic-11-eight": {
+  "en": "Eight",
+  "ru": "Восемь",
+  "term": "eight",
+  "id": 2634,
+  "keywords": [
+   "8",
+   "eight"
+  ],
+  "candidates": 6
+ },
+ "basic-11-nine": {
+  "en": "Nine",
+  "ru": "Девять",
+  "term": "nine",
+  "id": 2635,
+  "keywords": [
+   "9",
+   "nine"
+  ],
+  "candidates": 6
+ },
+ "basic-11-ten": {
+  "en": "Ten",
+  "ru": "Десять",
+  "term": "ten",
+  "id": 7025,
+  "keywords": [
+   "10",
+   "ten"
+  ],
+  "candidates": 5
+ },
+ "basic-12-mom": {
+  "en": "Mom",
+  "ru": "Мама",
+  "term": "mom",
+  "id": 2458,
+  "keywords": [
+   "mum",
+   "mom",
+   "mommy",
+   "mother"
+  ],
+  "candidates": 1
+ },
+ "basic-12-dad": {
+  "en": "Dad",
+  "ru": "Папа",
+  "term": "dad",
+  "id": 31146,
+  "keywords": [
+   "dad",
+   "daddy"
+  ],
+  "candidates": 1
+ },
+ "basic-12-brother": {
+  "en": "Brother",
+  "ru": "Брат",
+  "term": "brother",
+  "id": 2423,
+  "keywords": [
+   "brother"
+  ],
+  "candidates": 2
+ },
+ "basic-12-sister": {
+  "en": "Sister",
+  "ru": "Сестра",
+  "term": "sister",
+  "id": 2422,
+  "keywords": [
+   "sister"
+  ],
+  "candidates": 2
+ },
+ "basic-12-grandma": {
+  "en": "Grandma",
+  "ru": "Бабушка",
+  "term": "grandma",
+  "id": 2243,
+  "keywords": [
+   "grandmother",
+   "granny",
+   "grandma"
+  ],
+  "candidates": 4
+ },
+ "basic-12-grandpa": {
+  "en": "Grandpa",
+  "ru": "Дедушка",
+  "term": "grandpa",
+  "id": 2244,
+  "keywords": [
+   "grandfather",
+   "grandpa"
+  ],
+  "candidates": 4
+ },
+ "basic-13-hand": {
+  "en": "Hand",
+  "ru": "Рука",
+  "term": "hand",
+  "id": 2928,
+  "keywords": [
+   "hand",
+   "right hand"
+  ],
+  "candidates": 2
+ },
+ "basic-13-leg": {
+  "en": "Leg",
+  "ru": "Нога",
+  "term": "leg",
+  "id": 8666,
+  "keywords": [
+   "leg"
+  ],
+  "candidates": 4
+ },
+ "basic-13-head": {
+  "en": "Head",
+  "ru": "Голова",
+  "term": "head",
+  "id": 2673,
+  "keywords": [
+   "head"
+  ],
+  "candidates": 4
+ },
+ "basic-13-eyes": {
+  "en": "Eyes",
+  "ru": "Глаза",
+  "term": "eye",
+  "id": 6573,
+  "keywords": [
+   "eye",
+   "sight"
+  ],
+  "candidates": 1
+ },
+ "basic-13-nose": {
+  "en": "Nose",
+  "ru": "Нос",
+  "term": "nose",
+  "id": 2887,
+  "keywords": [
+   "nose"
+  ],
+  "candidates": 1
+ },
+ "basic-13-mouth": {
+  "en": "Mouth",
+  "ru": "Рот",
+  "term": "mouth",
+  "id": 2663,
+  "keywords": [
+   "mouth"
+  ],
+  "candidates": 2
+ },
+ "basic-14-hat": {
+  "en": "Hat",
+  "ru": "Шапка",
+  "term": "hat",
+  "id": 2572,
+  "keywords": [
+   "hat",
+   "fedora",
+   "felt hat"
+  ],
+  "candidates": 2
+ },
+ "basic-14-t-shirt": {
+  "en": "T-shirt",
+  "ru": "Футболка",
+  "term": "t-shirt",
+  "id": 2309,
+  "keywords": [
+   "T-shirt"
+  ],
+  "candidates": 1
+ },
+ "basic-14-pants": {
+  "en": "Pants",
+  "ru": "Штаны",
+  "term": "pant",
+  "id": 2565,
+  "keywords": [
+   "trousers",
+   "pant"
+  ],
+  "candidates": 4
+ },
+ "basic-14-shoes": {
+  "en": "Shoes",
+  "ru": "Ботинки",
+  "term": "shoe",
+  "id": 32922,
+  "keywords": [
+   "shoe"
+  ],
+  "candidates": 2
+ },
+ "basic-14-coat": {
+  "en": "Coat",
+  "ru": "Куртка",
+  "term": "coat",
+  "id": 2242,
+  "keywords": [
+   "coat",
+   "overcoat",
+   "greatcoat"
+  ],
+  "candidates": 3
+ },
+ "basic-14-socks": {
+  "en": "Socks",
+  "ru": "Носки",
+  "term": "sock",
+  "id": 8339,
+  "keywords": [
+   "sock"
+  ],
+  "candidates": 1
+ },
+ "basic-15-car": {
+  "en": "Car",
+  "ru": "Машина",
+  "term": "car",
+  "id": 2339,
+  "keywords": [
+   "car",
+   "family touring car",
+   "auto"
+  ],
+  "candidates": 2
+ },
+ "basic-15-bus": {
+  "en": "Bus",
+  "ru": "Автобус",
+  "term": "bus",
+  "id": 2262,
+  "keywords": [
+   "bus",
+   "coach",
+   "autobus",
+   "passenger vehicle"
+  ],
+  "candidates": 4
+ },
+ "basic-15-train": {
+  "en": "Train",
+  "ru": "Поезд",
+  "term": "train",
+  "id": 2603,
+  "keywords": [
+   "train",
+   "passenger train"
+  ],
+  "candidates": 4
+ },
+ "basic-15-plane": {
+  "en": "Plane",
+  "ru": "Самолёт",
+  "term": "plane",
+  "id": 6924,
+  "keywords": [
+   "plane"
+  ],
+  "candidates": 1
+ },
+ "basic-15-ship": {
+  "en": "Ship",
+  "ru": "Корабль",
+  "term": "ship",
+  "id": 10189,
+  "keywords": [
+   "travel",
+   "cover",
+   "boat",
+   "ship",
+   "journey"
+  ],
+  "candidates": 2
+ },
+ "basic-15-bike": {
+  "en": "Bike",
+  "ru": "Велосипед",
+  "term": "bike",
+  "id": 2277,
+  "keywords": [
+   "bicycle",
+   "bike"
+  ],
+  "candidates": 6
+ },
+ "basic-16-bed": {
+  "en": "Bed",
+  "ru": "Кровать",
+  "term": "bed",
+  "id": 2304,
+  "keywords": [
+   "bed"
+  ],
+  "candidates": 4
+ },
+ "basic-16-table": {
+  "en": "Table",
+  "ru": "Стол",
+  "term": "table",
+  "id": 3129,
+  "keywords": [
+   "table"
+  ],
+  "candidates": 3
+ },
+ "basic-16-chair": {
+  "en": "Chair",
+  "ru": "Стул",
+  "term": "chair",
+  "id": 3155,
+  "keywords": [
+   "chair"
+  ],
+  "candidates": 2
+ },
+ "basic-16-book": {
+  "en": "Book",
+  "ru": "Книга",
+  "term": "book",
+  "id": 2450,
+  "keywords": [
+   "book"
+  ],
+  "candidates": 2
+ },
+ "basic-16-ball": {
+  "en": "Ball",
+  "ru": "Мяч",
+  "term": "ball",
+  "id": 2269,
+  "keywords": [
+   "ball",
+   "soccer ball"
+  ],
+  "candidates": 2
+ },
+ "basic-16-toy": {
+  "en": "Toy",
+  "ru": "Игрушка",
+  "term": "toy",
+  "id": 9813,
+  "keywords": [
+   "toys",
+   "toy"
+  ],
+  "candidates": 2
+ },
+ "basic-17-run": {
+  "en": "Run",
+  "ru": "Бежать",
+  "term": "run",
+  "id": 2719,
+  "keywords": [
+   "run"
+  ],
+  "candidates": 9
+ },
+ "basic-17-jump": {
+  "en": "Jump",
+  "ru": "Прыгать",
+  "term": "jump",
+  "id": 2804,
+  "keywords": [
+   "jump",
+   "leap",
+   "hop"
+  ],
+  "candidates": 4
+ },
+ "basic-17-walk": {
+  "en": "Walk",
+  "ru": "Идти",
+  "term": "walk",
+  "id": 3251,
+  "keywords": [
+   "walk"
+  ],
+  "candidates": 18
+ },
+ "basic-17-sleep": {
+  "en": "Sleep",
+  "ru": "Спать",
+  "term": "sleep",
+  "id": 2369,
+  "keywords": [
+   "sleep"
+  ],
+  "candidates": 3
+ },
+ "basic-17-eat": {
+  "en": "Eat",
+  "ru": "Есть",
+  "term": "eat",
+  "id": 2349,
+  "keywords": [
+   "eat",
+   "have",
+   "take in",
+   "ingest",
+   "take"
+  ],
+  "candidates": 3
+ },
+ "basic-17-drink": {
+  "en": "Drink",
+  "ru": "Пить",
+  "term": "drink",
+  "id": 2276,
+  "keywords": [
+   "drink"
+  ],
+  "candidates": 6
+ },
+ "basic-18-play": {
+  "en": "Play",
+  "ru": "Играть",
+  "term": "play",
+  "id": 2439,
+  "keywords": [
+   "play"
+  ],
+  "candidates": 10
+ },
+ "basic-18-read": {
+  "en": "Read",
+  "ru": "Читать",
+  "term": "read",
+  "id": 5973,
+  "keywords": [
+   "narrate",
+   "tell",
+   "read"
+  ],
+  "candidates": 5
+ },
+ "basic-18-draw": {
+  "en": "Draw",
+  "ru": "Рисовать",
+  "term": "draw",
+  "id": 8088,
+  "keywords": [
+   "draw"
+  ],
+  "candidates": 2
+ },
+ "basic-18-sing": {
+  "en": "Sing",
+  "ru": "Петь",
+  "term": "sing",
+  "id": 2315,
+  "keywords": [
+   "sing"
+  ],
+  "candidates": 7
+ },
+ "basic-18-swim": {
+  "en": "Swim",
+  "ru": "Плавать",
+  "term": "swim",
+  "id": 6568,
+  "keywords": [
+   "swim"
+  ],
+  "candidates": 4
+ },
+ "basic-18-fly": {
+  "en": "Fly",
+  "ru": "Летать",
+  "term": "fly",
+  "id": 6924,
+  "keywords": [
+   "fly"
+  ],
+  "candidates": 6
+ },
+ "basic-19-big": {
+  "en": "Big",
+  "ru": "Большой",
+  "term": "big",
+  "id": 4658,
+  "keywords": [
+   "large",
+   "greater",
+   "greater than",
+   "big"
+  ],
+  "candidates": 1
+ },
+ "basic-19-small": {
+  "en": "Small",
+  "ru": "Маленький",
+  "term": "small",
+  "id": 4716,
+  "keywords": [
+   "small",
+   "smaller",
+   "tiny",
+   "little",
+   "littler"
+  ],
+  "candidates": 1
+ },
+ "basic-19-fast": {
+  "en": "Fast",
+  "ru": "Быстрый",
+  "term": "fast",
+  "id": 5306,
+  "keywords": [
+   "quick",
+   "swift",
+   "prompt",
+   "quickly",
+   "speedy",
+   "fast"
+  ],
+  "candidates": 3
+ },
+ "basic-19-slow": {
+  "en": "Slow",
+  "ru": "Медленный",
+  "term": "slow",
+  "id": 4676,
+  "keywords": [
+   "slow",
+   "slowly"
+  ],
+  "candidates": 1
+ },
+ "basic-19-good": {
+  "en": "Good",
+  "ru": "Хороший",
+  "term": "good",
+  "id": 4581,
+  "keywords": [
+   "good",
+   "saintly",
+   "blessed"
+  ],
+  "candidates": 3
+ },
+ "basic-19-bad": {
+  "en": "Bad",
+  "ru": "Плохой",
+  "term": "bad",
+  "id": 4690,
+  "keywords": [
+   "bad",
+   "wicked",
+   "evil"
+  ],
+  "candidates": 6
+ },
+ "basic-20-happy": {
+  "en": "Happy",
+  "ru": "Счастливый",
+  "term": "happy",
+  "id": 3245,
+  "keywords": [
+   "content",
+   "happy"
+  ],
+  "candidates": 11
+ },
+ "basic-20-sad": {
+  "en": "Sad",
+  "ru": "Грустный",
+  "term": "sad",
+  "id": 2606,
+  "keywords": [
+   "sad",
+   "depressed",
+   "unhappy"
+  ],
+  "candidates": 4
+ },
+ "basic-20-angry": {
+  "en": "Angry",
+  "ru": "Злой",
+  "term": "angry",
+  "id": 2374,
+  "keywords": [
+   "angry",
+   "irritated",
+   "annoyed"
+  ],
+  "candidates": 7
+ },
+ "basic-20-tired": {
+  "en": "Tired",
+  "ru": "Уставший",
+  "term": "tired",
+  "id": 2314,
+  "keywords": [
+   "tired",
+   "exhausted",
+   "fatigued"
+  ],
+  "candidates": 4
+ },
+ "basic-20-hungry": {
+  "en": "Hungry",
+  "ru": "Голодный",
+  "term": "hungry",
+  "id": 4962,
+  "keywords": [
+   "hungry"
+  ],
+  "candidates": 4
+ },
+ "basic-21-i": {
+  "en": "I",
+  "ru": "Я",
+  "term": "i",
+  "id": 2617,
+  "keywords": [
+   "I",
+   "me",
+   "for me"
+  ],
+  "candidates": 9
+ },
+ "basic-21-you": {
+  "en": "You",
+  "ru": "Ты",
+  "term": "you",
+  "id": 2608,
+  "keywords": [
+   "you"
+  ],
+  "candidates": 9
+ },
+ "basic-21-he": {
+  "en": "He",
+  "ru": "Он",
+  "term": "he",
+  "id": 6480,
+  "keywords": [
+   "he"
+  ],
+  "candidates": 2
+ },
+ "basic-21-she": {
+  "en": "She",
+  "ru": "Она",
+  "term": "she",
+  "id": 7028,
+  "keywords": [
+   "she"
+  ],
+  "candidates": 2
+ },
+ "basic-21-we": {
+  "en": "We",
+  "ru": "Мы",
+  "term": "we",
+  "id": 7185,
+  "keywords": [
+   "us",
+   "we",
+   "ourselves"
+  ],
+  "candidates": 7
+ },
+ "basic-21-they": {
+  "en": "They",
+  "ru": "Они",
+  "term": "they",
+  "id": 7032,
+  "keywords": [
+   "they",
+   "with them",
+   "them",
+   "themselves"
+  ],
+  "candidates": 6
+ },
+ "basic-26-school": {
+  "en": "School",
+  "ru": "Школа",
+  "term": "school",
+  "id": 3082,
+  "keywords": [
+   "school",
+   "schoolhouse"
+  ],
+  "candidates": 4
+ },
+ "basic-26-teacher": {
+  "en": "Teacher",
+  "ru": "Учитель",
+  "term": "teacher",
+  "id": 2457,
+  "keywords": [
+   "teacher",
+   "professor",
+   "schoolteacher"
+  ],
+  "candidates": 6
+ },
+ "basic-26-student": {
+  "en": "Student",
+  "ru": "Ученик",
+  "term": "student",
+  "id": 5899,
+  "keywords": [
+   "student",
+   "pupil"
+  ],
+  "candidates": 6
+ },
+ "basic-26-pencil": {
+  "en": "Pencil",
+  "ru": "Карандаш",
+  "term": "pencil",
+  "id": 2440,
+  "keywords": [
+   "pencil"
+  ],
+  "candidates": 1
+ },
+ "basic-26-notebook": {
+  "en": "Notebook",
+  "ru": "Тетрадь",
+  "term": "notebook",
+  "id": 2359,
+  "keywords": [
+   "logbook",
+   "notebook"
+  ],
+  "candidates": 3
+ },
+ "basic-27-doll": {
+  "en": "Doll",
+  "ru": "Кукла",
+  "term": "doll",
+  "id": 2482,
+  "keywords": [
+   "doll"
+  ],
+  "candidates": 4
+ },
+ "basic-27-robot": {
+  "en": "Robot",
+  "ru": "Робот",
+  "term": "robot",
+  "id": 6208,
+  "keywords": [
+   "robot"
+  ],
+  "candidates": 1
+ },
+ "basic-27-kite": {
+  "en": "Kite",
+  "ru": "Воздушный змей",
+  "term": "kite",
+  "id": 2350,
+  "keywords": [
+   "kite"
+  ],
+  "candidates": 1
+ },
+ "basic-27-puzzle": {
+  "en": "Puzzle",
+  "ru": "Пазл",
+  "term": "puzzle",
+  "id": 2540,
+  "keywords": [
+   "puzzle"
+  ],
+  "candidates": 4
+ },
+ "basic-27-teddy-bear": {
+  "en": "Teddy bear",
+  "ru": "Плюшевый мишка",
+  "term": "teddy bear",
+  "id": 4945,
+  "keywords": [
+   "teddy-bear",
+   "teddy bear",
+   "cuddly toy"
+  ],
+  "candidates": 1
+ },
+ "basic-28-grapes": {
+  "en": "Grapes",
+  "ru": "Виноград",
+  "term": "grape",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "basic-28-pear": {
+  "en": "Pear",
+  "ru": "Груша",
+  "term": "pear",
+  "id": 2561,
+  "keywords": [
+   "pear"
+  ],
+  "candidates": 1
+ },
+ "basic-28-peach": {
+  "en": "Peach",
+  "ru": "Персик",
+  "term": "peach",
+  "id": 2468,
+  "keywords": [
+   "peach"
+  ],
+  "candidates": 1
+ },
+ "basic-28-lemon": {
+  "en": "Lemon",
+  "ru": "Лимон",
+  "term": "lemon",
+  "id": 3022,
+  "keywords": [
+   "lemon"
+  ],
+  "candidates": 1
+ },
+ "basic-28-cherry": {
+  "en": "Cherry",
+  "ru": "Вишня",
+  "term": "cherry",
+  "id": 8303,
+  "keywords": [
+   "cherry"
+  ],
+  "candidates": 1
+ },
+ "basic-29-carrot": {
+  "en": "Carrot",
+  "ru": "Морковь",
+  "term": "carrot",
+  "id": 2619,
+  "keywords": [
+   "carrot"
+  ],
+  "candidates": 1
+ },
+ "basic-29-potato": {
+  "en": "Potato",
+  "ru": "Картофель",
+  "term": "potato",
+  "id": 2503,
+  "keywords": [
+   "potato"
+  ],
+  "candidates": 1
+ },
+ "basic-29-tomato": {
+  "en": "Tomato",
+  "ru": "Помидор",
+  "term": "tomato",
+  "id": 2594,
+  "keywords": [
+   "tomato"
+  ],
+  "candidates": 1
+ },
+ "basic-29-corn": {
+  "en": "Corn",
+  "ru": "Кукуруза",
+  "term": "corn",
+  "id": 7150,
+  "keywords": [
+   "corn"
+  ],
+  "candidates": 2
+ },
+ "basic-29-cucumber": {
+  "en": "Cucumber",
+  "ru": "Огурец",
+  "term": "cucumber",
+  "id": 2847,
+  "keywords": [
+   "cucumber"
+  ],
+  "candidates": 1
+ },
+ "basic-30-pancake": {
+  "en": "Pancake",
+  "ru": "Блинчик",
+  "term": "pancake",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "basic-30-butter": {
+  "en": "Butter",
+  "ru": "Масло",
+  "term": "butter",
+  "id": 2461,
+  "keywords": [
+   "butter"
+  ],
+  "candidates": 1
+ },
+ "basic-30-honey": {
+  "en": "Honey",
+  "ru": "Мёд",
+  "term": "honey",
+  "id": 2911,
+  "keywords": [
+   "honey"
+  ],
+  "candidates": 1
+ },
+ "basic-30-cereal": {
+  "en": "Cereal",
+  "ru": "Хлопья",
+  "term": "cereal",
+  "id": 2328,
+  "keywords": [
+   "cereal"
+  ],
+  "candidates": 1
+ },
+ "basic-30-tea": {
+  "en": "Tea",
+  "ru": "Чай",
+  "term": "tea",
+  "id": 29802,
+  "keywords": [
+   "instant tea",
+   "tea"
+  ],
+  "candidates": 1
+ },
+ "basic-31-soup": {
+  "en": "Soup",
+  "ru": "Суп",
+  "term": "soup",
+  "id": 2573,
+  "keywords": [
+   "soup"
+  ],
+  "candidates": 1
+ },
+ "basic-31-rice": {
+  "en": "Rice",
+  "ru": "Рис",
+  "term": "rice",
+  "id": 6911,
+  "keywords": [
+   "rice"
+  ],
+  "candidates": 3
+ },
+ "basic-31-pizza": {
+  "en": "Pizza",
+  "ru": "Пицца",
+  "term": "pizza",
+  "id": 2527,
+  "keywords": [
+   "pizza"
+  ],
+  "candidates": 1
+ },
+ "basic-31-sandwich": {
+  "en": "Sandwich",
+  "ru": "Бутерброд",
+  "term": "sandwich",
+  "id": 2281,
+  "keywords": [
+   "sandwich"
+  ],
+  "candidates": 3
+ },
+ "basic-31-salad": {
+  "en": "Salad",
+  "ru": "Салат",
+  "term": "salad",
+  "id": 2377,
+  "keywords": [
+   "salad"
+  ],
+  "candidates": 1
+ },
+ "basic-32-dolphin": {
+  "en": "Dolphin",
+  "ru": "Дельфин",
+  "term": "dolphin",
+  "id": 2732,
+  "keywords": [
+   "dolphin"
+  ],
+  "candidates": 1
+ },
+ "basic-32-shark": {
+  "en": "Shark",
+  "ru": "Акула",
+  "term": "shark",
+  "id": 2589,
+  "keywords": [
+   "shark"
+  ],
+  "candidates": 1
+ },
+ "basic-32-crab": {
+  "en": "Crab",
+  "ru": "Краб",
+  "term": "crab",
+  "id": 2312,
+  "keywords": [
+   "crab"
+  ],
+  "candidates": 2
+ },
+ "basic-32-octopus": {
+  "en": "Octopus",
+  "ru": "Осьминог",
+  "term": "octopu",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "basic-32-seal": {
+  "en": "Seal",
+  "ru": "Тюлень",
+  "term": "seal",
+  "id": 2397,
+  "keywords": [
+   "seal"
+  ],
+  "candidates": 3
+ },
+ "basic-33-butterfly": {
+  "en": "Butterfly",
+  "ru": "Бабочка",
+  "term": "butterfly",
+  "id": 2465,
+  "keywords": [
+   "butterfly"
+  ],
+  "candidates": 3
+ },
+ "basic-33-bee": {
+  "en": "Bee",
+  "ru": "Пчела",
+  "term": "bee",
+  "id": 2239,
+  "keywords": [
+   "bee"
+  ],
+  "candidates": 2
+ },
+ "basic-33-ant": {
+  "en": "Ant",
+  "ru": "Муравей",
+  "term": "ant",
+  "id": 2425,
+  "keywords": [
+   "ant"
+  ],
+  "candidates": 1
+ },
+ "basic-33-spider": {
+  "en": "Spider",
+  "ru": "Паук",
+  "term": "spider",
+  "id": 2254,
+  "keywords": [
+   "spider"
+  ],
+  "candidates": 2
+ },
+ "basic-33-ladybug": {
+  "en": "Ladybug",
+  "ru": "Божья коровка",
+  "term": "ladybug",
+  "id": 2924,
+  "keywords": [
+   "ladybug",
+   "ladybird"
+  ],
+  "candidates": 1
+ },
+ "basic-34-sheep": {
+  "en": "Sheep",
+  "ru": "Овца",
+  "term": "sheep",
+  "id": 2489,
+  "keywords": [
+   "sheep",
+   "lamb"
+  ],
+  "candidates": 1
+ },
+ "basic-34-goat": {
+  "en": "Goat",
+  "ru": "Коза",
+  "term": "goat",
+  "id": 2295,
+  "keywords": [
+   "goat",
+   "billy goat",
+   "domestic goat"
+  ],
+  "candidates": 2
+ },
+ "basic-34-rabbit": {
+  "en": "Rabbit",
+  "ru": "Кролик",
+  "term": "rabbit",
+  "id": 2351,
+  "keywords": [
+   "rabbit"
+  ],
+  "candidates": 3
+ },
+ "basic-34-donkey": {
+  "en": "Donkey",
+  "ru": "Осёл",
+  "term": "donkey",
+  "id": 2291,
+  "keywords": [
+   "donkey",
+   "ass"
+  ],
+  "candidates": 1
+ },
+ "basic-34-rooster": {
+  "en": "Rooster",
+  "ru": "Петух",
+  "term": "rooster",
+  "id": 2404,
+  "keywords": [
+   "chicken",
+   "rooster"
+  ],
+  "candidates": 2
+ },
+ "basic-35-fox": {
+  "en": "Fox",
+  "ru": "Лиса",
+  "term": "fox",
+  "id": 2623,
+  "keywords": [
+   "fox"
+  ],
+  "candidates": 1
+ },
+ "basic-35-deer": {
+  "en": "Deer",
+  "ru": "Олень",
+  "term": "deer",
+  "id": 3263,
+  "keywords": [
+   "deer",
+   "stag"
+  ],
+  "candidates": 1
+ },
+ "basic-35-owl": {
+  "en": "Owl",
+  "ru": "Сова",
+  "term": "owl",
+  "id": 2671,
+  "keywords": [
+   "owl"
+  ],
+  "candidates": 3
+ },
+ "basic-35-squirrel": {
+  "en": "Squirrel",
+  "ru": "Белка",
+  "term": "squirrel",
+  "id": 2257,
+  "keywords": [
+   "squirrel"
+  ],
+  "candidates": 2
+ },
+ "basic-35-hedgehog": {
+  "en": "Hedgehog",
+  "ru": "Ёж",
+  "term": "hedgehog",
+  "id": 26829,
+  "keywords": [
+   "hedgehog"
+  ],
+  "candidates": 1
+ },
+ "basic-36-cloud": {
+  "en": "Cloud",
+  "ru": "Облако",
+  "term": "cloud",
+  "id": 2883,
+  "keywords": [
+   "cloud"
+  ],
+  "candidates": 3
+ },
+ "basic-36-wind": {
+  "en": "Wind",
+  "ru": "Ветер",
+  "term": "wind",
+  "id": 7259,
+  "keywords": [
+   "wind"
+  ],
+  "candidates": 2
+ },
+ "basic-36-storm": {
+  "en": "Storm",
+  "ru": "Гроза",
+  "term": "storm",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "basic-36-rainbow": {
+  "en": "Rainbow",
+  "ru": "Радуга",
+  "term": "rainbow",
+  "id": 2986,
+  "keywords": [
+   "rainbow"
+  ],
+  "candidates": 1
+ },
+ "basic-36-ice": {
+  "en": "Ice",
+  "ru": "Лёд",
+  "term": "ice",
+  "id": 7128,
+  "keywords": [
+   "ice",
+   "ice cube",
+   "icecube"
+  ],
+  "candidates": 1
+ },
+ "basic-37-spring": {
+  "en": "Spring",
+  "ru": "Весна",
+  "term": "spring",
+  "id": 5553,
+  "keywords": [
+   "spring"
+  ],
+  "candidates": 3
+ },
+ "basic-37-summer": {
+  "en": "Summer",
+  "ru": "Лето",
+  "term": "summer",
+  "id": 5604,
+  "keywords": [
+   "summer"
+  ],
+  "candidates": 1
+ },
+ "basic-37-autumn": {
+  "en": "Autumn",
+  "ru": "Осень",
+  "term": "autumn",
+  "id": 5531,
+  "keywords": [
+   "autumn",
+   "fall"
+  ],
+  "candidates": 1
+ },
+ "basic-37-winter": {
+  "en": "Winter",
+  "ru": "Зима",
+  "term": "winter",
+  "id": 5493,
+  "keywords": [
+   "winter"
+  ],
+  "candidates": 1
+ },
+ "basic-37-season": {
+  "en": "Season",
+  "ru": "Время года",
+  "term": "season",
+  "id": 5464,
+  "keywords": [
+   "seasons",
+   "season"
+  ],
+  "candidates": 2
+ },
+ "basic-38-monday": {
+  "en": "Monday",
+  "ru": "Понедельник",
+  "term": "monday",
+  "id": 3071,
+  "keywords": [
+   "monday"
+  ],
+  "candidates": 2
+ },
+ "basic-38-tuesday": {
+  "en": "Tuesday",
+  "ru": "Вторник",
+  "term": "tuesday",
+  "id": 3071,
+  "keywords": [
+   "tuesday"
+  ],
+  "candidates": 2
+ },
+ "basic-38-wednesday": {
+  "en": "Wednesday",
+  "ru": "Среда",
+  "term": "wednesday",
+  "id": 3071,
+  "keywords": [
+   "wednesday"
+  ],
+  "candidates": 2
+ },
+ "basic-38-thursday": {
+  "en": "Thursday",
+  "ru": "Четверг",
+  "term": "thursday",
+  "id": 3071,
+  "keywords": [
+   "thursday"
+  ],
+  "candidates": 2
+ },
+ "basic-38-friday": {
+  "en": "Friday",
+  "ru": "Пятница",
+  "term": "friday",
+  "id": 3071,
+  "keywords": [
+   "friday"
+  ],
+  "candidates": 2
+ },
+ "basic-39-saturday": {
+  "en": "Saturday",
+  "ru": "Суббота",
+  "term": "saturday",
+  "id": 3071,
+  "keywords": [
+   "saturday"
+  ],
+  "candidates": 2
+ },
+ "basic-39-sunday": {
+  "en": "Sunday",
+  "ru": "Воскресенье",
+  "term": "sunday",
+  "id": 3071,
+  "keywords": [
+   "sunday"
+  ],
+  "candidates": 2
+ },
+ "basic-39-weekend": {
+  "en": "Weekend",
+  "ru": "Выходные",
+  "term": "weekend",
+  "id": 37732,
+  "keywords": [
+   "weekend"
+  ],
+  "candidates": 3
+ },
+ "basic-39-today": {
+  "en": "Today",
+  "ru": "Сегодня",
+  "term": "today",
+  "id": 7131,
+  "keywords": [
+   "today"
+  ],
+  "candidates": 2
+ },
+ "basic-39-tomorrow": {
+  "en": "Tomorrow",
+  "ru": "Завтра",
+  "term": "tomorrow",
+  "id": 7152,
+  "keywords": [
+   "tomorrow"
+  ],
+  "candidates": 2
+ },
+ "basic-40-door": {
+  "en": "Door",
+  "ru": "Дверь",
+  "term": "door",
+  "id": 3244,
+  "keywords": [
+   "door"
+  ],
+  "candidates": 2
+ },
+ "basic-40-window": {
+  "en": "Window",
+  "ru": "Окно",
+  "term": "window",
+  "id": 2611,
+  "keywords": [
+   "window"
+  ],
+  "candidates": 3
+ },
+ "basic-40-lamp": {
+  "en": "Lamp",
+  "ru": "Лампа",
+  "term": "lamp",
+  "id": 4937,
+  "keywords": [
+   "lamp",
+   "floor lamp",
+   "standing lamp"
+  ],
+  "candidates": 4
+ },
+ "basic-40-clock": {
+  "en": "Clock",
+  "ru": "Часы",
+  "term": "clock",
+  "id": 5561,
+  "keywords": [
+   "clock",
+   "pendulum watch"
+  ],
+  "candidates": 3
+ },
+ "basic-40-mirror": {
+  "en": "Mirror",
+  "ru": "Зеркало",
+  "term": "mirror",
+  "id": 2385,
+  "keywords": [
+   "mirror"
+  ],
+  "candidates": 3
+ },
+ "basic-41-plate": {
+  "en": "Plate",
+  "ru": "Тарелка",
+  "term": "plate",
+  "id": 2532,
+  "keywords": [
+   "plate"
+  ],
+  "candidates": 2
+ },
+ "basic-41-spoon": {
+  "en": "Spoon",
+  "ru": "Ложка",
+  "term": "spoon",
+  "id": 2362,
+  "keywords": [
+   "spoon"
+  ],
+  "candidates": 2
+ },
+ "basic-41-fork": {
+  "en": "Fork",
+  "ru": "Вилка",
+  "term": "fork",
+  "id": 2588,
+  "keywords": [
+   "fork"
+  ],
+  "candidates": 1
+ },
+ "basic-41-cup": {
+  "en": "Cup",
+  "ru": "Чашка",
+  "term": "cup",
+  "id": 2582,
+  "keywords": [
+   "cup"
+  ],
+  "candidates": 3
+ },
+ "basic-41-bottle": {
+  "en": "Bottle",
+  "ru": "Бутылка",
+  "term": "bottle",
+  "id": 2288,
+  "keywords": [
+   "bottle"
+  ],
+  "candidates": 3
+ },
+ "basic-42-street": {
+  "en": "Street",
+  "ru": "Улица",
+  "term": "street",
+  "id": 2299,
+  "keywords": [
+   "street",
+   "avenue",
+   "boulevard"
+  ],
+  "candidates": 1
+ },
+ "basic-42-park": {
+  "en": "Park",
+  "ru": "Парк",
+  "term": "park",
+  "id": 2434,
+  "keywords": [
+   "park"
+  ],
+  "candidates": 1
+ },
+ "basic-42-shop": {
+  "en": "Shop",
+  "ru": "Магазин",
+  "term": "shop",
+  "id": 8986,
+  "keywords": [
+   "buy",
+   "go shopping",
+   "do the shopping",
+   "shop"
+  ],
+  "candidates": 7
+ },
+ "basic-42-hospital": {
+  "en": "Hospital",
+  "ru": "Больница",
+  "term": "hospital",
+  "id": 3116,
+  "keywords": [
+   "hospital",
+   "clinic"
+  ],
+  "candidates": 8
+ },
+ "basic-42-library": {
+  "en": "Library",
+  "ru": "Библиотека",
+  "term": "library",
+  "id": 3065,
+  "keywords": [
+   "library"
+  ],
+  "candidates": 4
+ },
+ "basic-43-zoo": {
+  "en": "Zoo",
+  "ru": "Зоопарк",
+  "term": "zoo",
+  "id": 4773,
+  "keywords": [
+   "zoological garden",
+   "zoo"
+  ],
+  "candidates": 2
+ },
+ "basic-43-beach": {
+  "en": "Beach",
+  "ru": "Пляж",
+  "term": "beach",
+  "id": 2826,
+  "keywords": [
+   "beach",
+   "coast",
+   "seacoast",
+   "seashore"
+  ],
+  "candidates": 2
+ },
+ "basic-43-airport": {
+  "en": "Airport",
+  "ru": "Аэропорт",
+  "term": "airport",
+  "id": 3053,
+  "keywords": [
+   "airport"
+  ],
+  "candidates": 3
+ },
+ "basic-43-museum": {
+  "en": "Museum",
+  "ru": "Музей",
+  "term": "museum",
+  "id": 3132,
+  "keywords": [
+   "museum"
+  ],
+  "candidates": 3
+ },
+ "basic-43-playground": {
+  "en": "Playground",
+  "ru": "Площадка",
+  "term": "playground",
+  "id": 2859,
+  "keywords": [
+   "playground",
+   "playpark"
+  ],
+  "candidates": 7
+ },
+ "basic-44-space": {
+  "en": "Space",
+  "ru": "Космос",
+  "term": "space",
+  "id": 25074,
+  "keywords": [
+   "space",
+   "outer space"
+  ],
+  "candidates": 1
+ },
+ "basic-44-rocket": {
+  "en": "Rocket",
+  "ru": "Ракета",
+  "term": "rocket",
+  "id": 2344,
+  "keywords": [
+   "rocket",
+   "space rocket"
+  ],
+  "candidates": 2
+ },
+ "basic-44-planet": {
+  "en": "Planet",
+  "ru": "Планета",
+  "term": "planet",
+  "id": 2829,
+  "keywords": [
+   "planet"
+  ],
+  "candidates": 2
+ },
+ "basic-44-earth": {
+  "en": "Earth",
+  "ru": "Земля",
+  "term": "earth",
+  "id": 27798,
+  "keywords": [
+   "earth"
+  ],
+  "candidates": 2
+ },
+ "basic-44-astronaut": {
+  "en": "Astronaut",
+  "ru": "Космонавт",
+  "term": "astronaut",
+  "id": 4569,
+  "keywords": [
+   "astronaut",
+   "cosmonaut",
+   "spaceman"
+  ],
+  "candidates": 1
+ },
+ "basic-45-circle": {
+  "en": "Circle",
+  "ru": "Круг",
+  "term": "circle",
+  "id": 4603,
+  "keywords": [
+   "circle"
+  ],
+  "candidates": 2
+ },
+ "basic-45-square": {
+  "en": "Square",
+  "ru": "Квадрат",
+  "term": "square",
+  "id": 4616,
+  "keywords": [
+   "square"
+  ],
+  "candidates": 3
+ },
+ "basic-45-triangle": {
+  "en": "Triangle",
+  "ru": "Треугольник",
+  "term": "triangle",
+  "id": 2604,
+  "keywords": [
+   "triangle"
+  ],
+  "candidates": 2
+ },
+ "basic-45-heart": {
+  "en": "Heart",
+  "ru": "Сердце",
+  "term": "heart",
+  "id": 4613,
+  "keywords": [
+   "heart"
+  ],
+  "candidates": 2
+ },
+ "basic-45-diamond": {
+  "en": "Diamond",
+  "ru": "Ромб",
+  "term": "diamond",
+  "id": 6475,
+  "keywords": [
+   "brilliant",
+   "diamond",
+   "sparkle"
+  ],
+  "candidates": 1
+ },
+ "basic-46-pink": {
+  "en": "Pink",
+  "ru": "Розовый",
+  "term": "pink",
+  "id": 2807,
+  "keywords": [
+   "pink"
+  ],
+  "candidates": 1
+ },
+ "basic-46-purple": {
+  "en": "Purple",
+  "ru": "Фиолетовый",
+  "term": "purple",
+  "id": 2907,
+  "keywords": [
+   "purple"
+  ],
+  "candidates": 1
+ },
+ "basic-46-brown": {
+  "en": "Brown",
+  "ru": "Коричневый",
+  "term": "brown",
+  "id": 2923,
+  "keywords": [
+   "brown"
+  ],
+  "candidates": 2
+ },
+ "basic-46-gray": {
+  "en": "Gray",
+  "ru": "Серый",
+  "term": "gray",
+  "id": 3340,
+  "keywords": [
+   "grey",
+   "gray"
+  ],
+  "candidates": 1
+ },
+ "basic-46-gold": {
+  "en": "Gold",
+  "ru": "Золотой",
+  "term": "gold",
+  "id": 6161,
+  "keywords": [
+   "gold"
+  ],
+  "candidates": 1
+ },
+ "basic-47-dance": {
+  "en": "Dance",
+  "ru": "Танцевать",
+  "term": "dance",
+  "id": 2652,
+  "keywords": [
+   "dance",
+   "dance",
+   "dancing"
+  ],
+  "candidates": 8
+ },
+ "basic-47-clap": {
+  "en": "Clap",
+  "ru": "Хлопать",
+  "term": "clap",
+  "id": 4563,
+  "keywords": [
+   "applaud",
+   "clap"
+  ],
+  "candidates": 4
+ },
+ "basic-47-smile": {
+  "en": "Smile",
+  "ru": "Улыбаться",
+  "term": "smile",
+  "id": 13354,
+  "keywords": [
+   "laugh",
+   "smile",
+   "smile"
+  ],
+  "candidates": 1
+ },
+ "basic-47-laugh": {
+  "en": "Laugh",
+  "ru": "Смеяться",
+  "term": "laugh",
+  "id": 30393,
+  "keywords": [
+   "laugh"
+  ],
+  "candidates": 5
+ },
+ "basic-47-listen": {
+  "en": "Listen",
+  "ru": "Слушать",
+  "term": "listen",
+  "id": 2381,
+  "keywords": [
+   "hear",
+   "listen"
+  ],
+  "candidates": 3
+ },
+ "basic-48-wash": {
+  "en": "Wash",
+  "ru": "Мыть",
+  "term": "wash",
+  "id": 8977,
+  "keywords": [
+   "wash"
+  ],
+  "candidates": 6
+ },
+ "basic-48-clean": {
+  "en": "Clean",
+  "ru": "Убирать",
+  "term": "clean",
+  "id": 3351,
+  "keywords": [
+   "clean"
+  ],
+  "candidates": 6
+ },
+ "basic-48-cook": {
+  "en": "Cook",
+  "ru": "Готовить",
+  "term": "cook",
+  "id": 2342,
+  "keywords": [
+   "cook",
+   "stew"
+  ],
+  "candidates": 5
+ },
+ "basic-48-open": {
+  "en": "Open",
+  "ru": "Открывать",
+  "term": "open",
+  "id": 4549,
+  "keywords": [
+   "open"
+  ],
+  "candidates": 5
+ },
+ "basic-48-close": {
+  "en": "Close",
+  "ru": "Закрывать",
+  "term": "close",
+  "id": 2697,
+  "keywords": [
+   "close",
+   "shut"
+  ],
+  "candidates": 7
+ },
+ "basic-49-hot": {
+  "en": "Hot",
+  "ru": "Горячий",
+  "term": "hot",
+  "id": 2300,
+  "keywords": [
+   "hot"
+  ],
+  "candidates": 5
+ },
+ "basic-49-cold": {
+  "en": "Cold",
+  "ru": "Холодный",
+  "term": "cold",
+  "id": 4652,
+  "keywords": [
+   "cold"
+  ],
+  "candidates": 5
+ },
+ "basic-49-new": {
+  "en": "New",
+  "ru": "Новый",
+  "term": "new",
+  "id": 4705,
+  "keywords": [
+   "new"
+  ],
+  "candidates": 3
+ },
+ "basic-49-old": {
+  "en": "Old",
+  "ru": "Старый",
+  "term": "old",
+  "id": 4770,
+  "keywords": [
+   "old",
+   "worn",
+   "used",
+   "age-worn"
+  ],
+  "candidates": 2
+ },
+ "basic-49-long": {
+  "en": "Long",
+  "ru": "Длинный",
+  "term": "long",
+  "id": 4675,
+  "keywords": [
+   "long"
+  ],
+  "candidates": 3
+ },
+ "basic-50-here": {
+  "en": "Here",
+  "ru": "Здесь",
+  "term": "here",
+  "id": 5382,
+  "keywords": [
+   "here"
+  ],
+  "candidates": 1
+ },
+ "basic-50-there": {
+  "en": "There",
+  "ru": "Там",
+  "term": "there",
+  "id": 5375,
+  "keywords": [
+   "there"
+  ],
+  "candidates": 1
+ },
+ "basic-50-please": {
+  "en": "Please",
+  "ru": "Пожалуйста",
+  "term": "please",
+  "id": 8194,
+  "keywords": [
+   "please",
+   "beg",
+   "beseech"
+  ],
+  "candidates": 3
+ },
+ "basic-50-sorry": {
+  "en": "Sorry",
+  "ru": "Извини",
+  "term": "sorry",
+  "id": 11625,
+  "keywords": [
+   "sorry",
+   "forgive",
+   "I'm sorry!",
+   "sorry!",
+   "I'm so sorry!"
+  ],
+  "candidates": 3
+ },
+ "basic-50-help": {
+  "en": "Help",
+  "ru": "Помоги",
+  "term": "help",
+  "id": 4570,
+  "keywords": [
+   "help",
+   "cooperate",
+   "aid"
+  ],
+  "candidates": 10
+ },
+ "extra-1-mouse": {
+  "en": "Mouse",
+  "ru": "Мышь",
+  "term": "mouse",
+  "id": 2546,
+  "keywords": [
+   "mouse"
+  ],
+  "candidates": 5
+ },
+ "extra-1-hamster": {
+  "en": "Hamster",
+  "ru": "Хомяк",
+  "term": "hamster",
+  "id": 3346,
+  "keywords": [
+   "hamster",
+   "guinea pig"
+  ],
+  "candidates": 1
+ },
+ "extra-1-guinea-pig": {
+  "en": "Guinea pig",
+  "ru": "Морская свинка",
+  "candidates": 1,
+  "term": "guinea pig",
+  "id": 3346,
+  "keywords": [
+   "hamster",
+   "guinea pig"
+  ]
+ },
+ "extra-1-ferret": {
+  "en": "Ferret",
+  "ru": "Хорёк",
+  "term": "ferret",
+  "id": 37251,
+  "keywords": [
+   "ferret",
+   "polecat"
+  ],
+  "candidates": 1
+ },
+ "extra-1-bat": {
+  "en": "Bat",
+  "ru": "Летучая мышь",
+  "term": "bat",
+  "id": 2903,
+  "keywords": [
+   "bat"
+  ],
+  "candidates": 4
+ },
+ "extra-1-mole": {
+  "en": "Mole",
+  "ru": "Крот",
+  "term": "mole",
+  "id": 9070,
+  "keywords": [
+   "mole"
+  ],
+  "candidates": 1
+ },
+ "extra-1-raccoon": {
+  "en": "Raccoon",
+  "ru": "Енот",
+  "term": "raccoon",
+  "id": 10239,
+  "keywords": [
+   "racoon",
+   "raccoon"
+  ],
+  "candidates": 1
+ },
+ "extra-1-skunk": {
+  "en": "Skunk",
+  "ru": "Скунс",
+  "term": "skunk",
+  "id": 8632,
+  "keywords": [
+   "skunk"
+  ],
+  "candidates": 1
+ },
+ "extra-1-otter": {
+  "en": "Otter",
+  "ru": "Выдра",
+  "term": "otter",
+  "id": 6158,
+  "keywords": [
+   "otter"
+  ],
+  "candidates": 1
+ },
+ "extra-1-beaver": {
+  "en": "Beaver",
+  "ru": "Бобр",
+  "term": "beaver",
+  "id": 7055,
+  "keywords": [
+   "beaver"
+  ],
+  "candidates": 1
+ },
+ "extra-1-badger": {
+  "en": "Badger",
+  "ru": "Барсук",
+  "term": "badger",
+  "id": 37493,
+  "keywords": [
+   "badger"
+  ],
+  "candidates": 1
+ },
+ "extra-1-porcupine": {
+  "en": "Porcupine",
+  "ru": "Дикобраз",
+  "term": "porcupine",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-1-chipmunk": {
+  "en": "Chipmunk",
+  "ru": "Бурундук",
+  "term": "chipmunk",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-1-weasel": {
+  "en": "Weasel",
+  "ru": "Ласка",
+  "term": "weasel",
+  "id": 5969,
+  "keywords": [
+   "weasel"
+  ],
+  "candidates": 1
+ },
+ "extra-1-marmot": {
+  "en": "Marmot",
+  "ru": "Сурок",
+  "term": "marmot",
+  "id": 39794,
+  "keywords": [
+   "marmot"
+  ],
+  "candidates": 1
+ },
+ "extra-1-puppy": {
+  "en": "Puppy",
+  "ru": "Щенок",
+  "term": "puppy",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-2-elephant": {
+  "en": "Elephant",
+  "ru": "Слон",
+  "term": "elephant",
+  "id": 2372,
+  "keywords": [
+   "elephant"
+  ],
+  "candidates": 1
+ },
+ "extra-2-giraffe": {
+  "en": "Giraffe",
+  "ru": "Жираф",
+  "term": "giraffe",
+  "id": 2437,
+  "keywords": [
+   "giraffe"
+  ],
+  "candidates": 1
+ },
+ "extra-2-zebra": {
+  "en": "Zebra",
+  "ru": "Зебра",
+  "term": "zebra",
+  "id": 2324,
+  "keywords": [
+   "zebra"
+  ],
+  "candidates": 1
+ },
+ "extra-2-hippo": {
+  "en": "Hippo",
+  "ru": "Бегемот",
+  "term": "hippo",
+  "id": 2424,
+  "keywords": [
+   "hippopotamus",
+   "hippo"
+  ],
+  "candidates": 1
+ },
+ "extra-2-rhino": {
+  "en": "Rhino",
+  "ru": "Носорог",
+  "term": "rhino",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-2-camel": {
+  "en": "Camel",
+  "ru": "Верблюд",
+  "term": "camel",
+  "id": 8522,
+  "keywords": [
+   "camel"
+  ],
+  "candidates": 1
+ },
+ "extra-2-buffalo": {
+  "en": "Buffalo",
+  "ru": "Буйвол",
+  "term": "buffalo",
+  "id": 8507,
+  "keywords": [
+   "bison",
+   "buffalo"
+  ],
+  "candidates": 1
+ },
+ "extra-2-bison": {
+  "en": "Bison",
+  "ru": "Бизон",
+  "candidates": 1,
+  "term": "bison",
+  "id": 8507,
+  "keywords": [
+   "bison",
+   "buffalo"
+  ]
+ },
+ "extra-2-gorilla": {
+  "en": "Gorilla",
+  "ru": "Горилла",
+  "term": "gorilla",
+  "id": 2410,
+  "keywords": [
+   "gorilla"
+  ],
+  "candidates": 1
+ },
+ "extra-2-kangaroo": {
+  "en": "Kangaroo",
+  "ru": "Кенгуру",
+  "term": "kangaroo",
+  "id": 2313,
+  "keywords": [
+   "kangaroo",
+   "wallaby"
+  ],
+  "candidates": 1
+ },
+ "extra-2-panda": {
+  "en": "Panda",
+  "ru": "Панда",
+  "term": "panda",
+  "id": 2869,
+  "keywords": [
+   "panda bear",
+   "panda"
+  ],
+  "candidates": 1
+ },
+ "extra-2-polar-bear": {
+  "en": "Polar bear",
+  "ru": "Белый медведь",
+  "term": "polar bear",
+  "id": 2868,
+  "keywords": [
+   "bear",
+   "polar bear"
+  ],
+  "candidates": 1
+ },
+ "extra-2-tiger": {
+  "en": "Tiger",
+  "ru": "Тигр",
+  "term": "tiger",
+  "id": 2590,
+  "keywords": [
+   "tiger"
+  ],
+  "candidates": 1
+ },
+ "extra-2-leopard": {
+  "en": "Leopard",
+  "ru": "Леопард",
+  "term": "leopard",
+  "id": 2942,
+  "keywords": [
+   "leopard"
+  ],
+  "candidates": 1
+ },
+ "extra-2-crocodile": {
+  "en": "Crocodile",
+  "ru": "Крокодил",
+  "term": "crocodile",
+  "id": 2343,
+  "keywords": [
+   "crocodile"
+  ],
+  "candidates": 2
+ },
+ "extra-2-moose": {
+  "en": "Moose",
+  "ru": "Лось",
+  "term": "moose",
+  "id": 8010,
+  "keywords": [
+   "elk",
+   "moose"
+  ],
+  "candidates": 1
+ },
+ "extra-3-parrot": {
+  "en": "Parrot",
+  "ru": "Попугай",
+  "term": "parrot",
+  "id": 2934,
+  "keywords": [
+   "parrot"
+  ],
+  "candidates": 2
+ },
+ "extra-3-penguin": {
+  "en": "Penguin",
+  "ru": "Пингвин",
+  "term": "penguin",
+  "id": 3243,
+  "keywords": [
+   "penguin"
+  ],
+  "candidates": 1
+ },
+ "extra-3-flamingo": {
+  "en": "Flamingo",
+  "ru": "Фламинго",
+  "term": "flamingo",
+  "id": 3316,
+  "keywords": [
+   "flamingo"
+  ],
+  "candidates": 1
+ },
+ "extra-3-peacock": {
+  "en": "Peacock",
+  "ru": "Павлин",
+  "term": "peacock",
+  "id": 13348,
+  "keywords": [
+   "peacock"
+  ],
+  "candidates": 1
+ },
+ "extra-3-eagle": {
+  "en": "Eagle",
+  "ru": "Орёл",
+  "term": "eagle",
+  "id": 2638,
+  "keywords": [
+   "eagle",
+   "golden eagle"
+  ],
+  "candidates": 1
+ },
+ "extra-3-swan": {
+  "en": "Swan",
+  "ru": "Лебедь",
+  "term": "swan",
+  "id": 2337,
+  "keywords": [
+   "swan"
+  ],
+  "candidates": 1
+ },
+ "extra-3-goose": {
+  "en": "Goose",
+  "ru": "Гусь",
+  "term": "goose",
+  "id": 2878,
+  "keywords": [
+   "goose"
+  ],
+  "candidates": 2
+ },
+ "extra-3-turkey": {
+  "en": "Turkey",
+  "ru": "Индюк",
+  "term": "turkey",
+  "id": 2509,
+  "keywords": [
+   "turkey"
+  ],
+  "candidates": 2
+ },
+ "extra-3-pigeon": {
+  "en": "Pigeon",
+  "ru": "Голубь",
+  "term": "pigeon",
+  "id": 2493,
+  "keywords": [
+   "pigeon"
+  ],
+  "candidates": 2
+ },
+ "extra-3-chick": {
+  "en": "Chick",
+  "ru": "Цыплёнок",
+  "term": "chick",
+  "id": 2533,
+  "keywords": [
+   "chicken",
+   "chick"
+  ],
+  "candidates": 2
+ },
+ "extra-3-crow": {
+  "en": "Crow",
+  "ru": "Ворона",
+  "term": "crow",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-3-sparrow": {
+  "en": "Sparrow",
+  "ru": "Воробей",
+  "term": "sparrow",
+  "id": 4657,
+  "keywords": [
+   "sparrow"
+  ],
+  "candidates": 1
+ },
+ "extra-3-woodpecker": {
+  "en": "Woodpecker",
+  "ru": "Дятел",
+  "term": "woodpecker",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-3-pelican": {
+  "en": "Pelican",
+  "ru": "Пеликан",
+  "term": "pelican",
+  "id": 6174,
+  "keywords": [
+   "pelican"
+  ],
+  "candidates": 1
+ },
+ "extra-3-stork": {
+  "en": "Stork",
+  "ru": "Аист",
+  "term": "stork",
+  "id": 3015,
+  "keywords": [
+   "stork"
+  ],
+  "candidates": 1
+ },
+ "extra-3-seagull": {
+  "en": "Seagull",
+  "ru": "Чайка",
+  "term": "seagull",
+  "id": 3334,
+  "keywords": [
+   "seagull",
+   "gull"
+  ],
+  "candidates": 1
+ },
+ "extra-4-fish": {
+  "en": "Fish",
+  "ru": "Рыба",
+  "term": "fish",
+  "id": 2520,
+  "keywords": [
+   "fish"
+  ],
+  "candidates": 8
+ },
+ "extra-4-goldfish": {
+  "en": "Goldfish",
+  "ru": "Золотая рыбка",
+  "term": "goldfish",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-4-whale": {
+  "en": "Whale",
+  "ru": "Кит",
+  "term": "whale",
+  "id": 2268,
+  "keywords": [
+   "whale"
+  ],
+  "candidates": 1
+ },
+ "extra-4-jellyfish": {
+  "en": "Jellyfish",
+  "ru": "Медуза",
+  "term": "jellyfish",
+  "id": 2920,
+  "keywords": [
+   "jellyfish"
+  ],
+  "candidates": 1
+ },
+ "extra-4-starfish": {
+  "en": "Starfish",
+  "ru": "Морская звезда",
+  "term": "starfish",
+  "id": 3310,
+  "keywords": [
+   "starfish",
+   "sea star"
+  ],
+  "candidates": 1
+ },
+ "extra-4-turtle": {
+  "en": "Turtle",
+  "ru": "Черепаха",
+  "term": "turtle",
+  "id": 10241,
+  "keywords": [
+   "turtle",
+   "sea turtle",
+   " marine turtle",
+   " green turtle"
+  ],
+  "candidates": 1
+ },
+ "extra-4-lobster": {
+  "en": "Lobster",
+  "ru": "Омар",
+  "term": "lobster",
+  "id": 2947,
+  "keywords": [
+   "lobster"
+  ],
+  "candidates": 2
+ },
+ "extra-4-shrimp": {
+  "en": "Shrimp",
+  "ru": "Креветка",
+  "term": "shrimp",
+  "id": 8350,
+  "keywords": [
+   "shrimp",
+   "prawn"
+  ],
+  "candidates": 2
+ },
+ "extra-4-squid": {
+  "en": "Squid",
+  "ru": "Кальмар",
+  "term": "squid",
+  "id": 5418,
+  "keywords": [
+   "squid"
+  ],
+  "candidates": 2
+ },
+ "extra-4-coral": {
+  "en": "Coral",
+  "ru": "Коралл",
+  "term": "coral",
+  "id": 35269,
+  "keywords": [
+   "coral",
+   "red coral"
+  ],
+  "candidates": 1
+ },
+ "extra-4-shell": {
+  "en": "Shell",
+  "ru": "Ракушка",
+  "term": "shell",
+  "id": 34625,
+  "keywords": [
+   "shell",
+   "shells"
+  ],
+  "candidates": 2
+ },
+ "extra-4-clam": {
+  "en": "Clam",
+  "ru": "Моллюск",
+  "term": "clam",
+  "id": 2645,
+  "keywords": [
+   "clam"
+  ],
+  "candidates": 1
+ },
+ "extra-4-seahorse": {
+  "en": "Seahorse",
+  "ru": "Морской конёк",
+  "term": "seahorse",
+  "id": 2672,
+  "keywords": [
+   "seahorse"
+  ],
+  "candidates": 1
+ },
+ "extra-4-eel": {
+  "en": "Eel",
+  "ru": "Угорь",
+  "term": "eel",
+  "id": 5378,
+  "keywords": [
+   "eel"
+  ],
+  "candidates": 1
+ },
+ "extra-4-swordfish": {
+  "en": "Swordfish",
+  "ru": "Рыба-меч",
+  "term": "swordfish",
+  "id": 2843,
+  "keywords": [
+   "swordfish"
+  ],
+  "candidates": 1
+ },
+ "extra-4-orca": {
+  "en": "Orca",
+  "ru": "Косатка",
+  "term": "orca",
+  "id": 8642,
+  "keywords": [
+   "orca",
+   "killer whale"
+  ],
+  "candidates": 1
+ },
+ "extra-5-tree": {
+  "en": "Tree",
+  "ru": "Дерево",
+  "term": "tree",
+  "id": 2256,
+  "keywords": [
+   "tree"
+  ],
+  "candidates": 2
+ },
+ "extra-5-flower": {
+  "en": "Flower",
+  "ru": "Цветок",
+  "term": "flower",
+  "id": 3102,
+  "keywords": [
+   "flower"
+  ],
+  "candidates": 2
+ },
+ "extra-5-grass": {
+  "en": "Grass",
+  "ru": "Трава",
+  "term": "grass",
+  "id": 3113,
+  "keywords": [
+   "grass"
+  ],
+  "candidates": 2
+ },
+ "extra-5-leaf": {
+  "en": "Leaf",
+  "ru": "Лист",
+  "term": "leaf",
+  "id": 3114,
+  "keywords": [
+   "leaf"
+  ],
+  "candidates": 3
+ },
+ "extra-5-rose": {
+  "en": "Rose",
+  "ru": "Роза",
+  "term": "rose",
+  "id": 3151,
+  "keywords": [
+   "rose"
+  ],
+  "candidates": 1
+ },
+ "extra-5-tulip": {
+  "en": "Tulip",
+  "ru": "Тюльпан",
+  "term": "tulip",
+  "id": 3163,
+  "keywords": [
+   "tulip"
+  ],
+  "candidates": 1
+ },
+ "extra-5-sunflower": {
+  "en": "Sunflower",
+  "ru": "Подсолнух",
+  "term": "sunflower",
+  "id": 11274,
+  "keywords": [
+   "sunflower"
+  ],
+  "candidates": 1
+ },
+ "extra-5-cactus": {
+  "en": "Cactus",
+  "ru": "Кактус",
+  "term": "cactu",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-5-mushroom": {
+  "en": "Mushroom",
+  "ru": "Гриб",
+  "term": "mushroom",
+  "id": 8328,
+  "keywords": [
+   "fungus",
+   "mushroom"
+  ],
+  "candidates": 2
+ },
+ "extra-5-bamboo": {
+  "en": "Bamboo",
+  "ru": "Бамбук",
+  "term": "bamboo",
+  "id": 21413,
+  "keywords": [
+   "bamboo"
+  ],
+  "candidates": 1
+ },
+ "extra-5-palm": {
+  "en": "Palm",
+  "ru": "Пальма",
+  "term": "palm",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-5-pine": {
+  "en": "Pine",
+  "ru": "Сосна",
+  "term": "pine",
+  "id": 3216,
+  "keywords": [
+   "pine tree",
+   "pine"
+  ],
+  "candidates": 1
+ },
+ "extra-5-seed": {
+  "en": "Seed",
+  "ru": "Семечко",
+  "term": "seed",
+  "id": 7245,
+  "keywords": [
+   "sow",
+   "sowing",
+   "seed",
+   "plant "
+  ],
+  "candidates": 3
+ },
+ "extra-5-root": {
+  "en": "Root",
+  "ru": "Корень",
+  "term": "root",
+  "id": 3148,
+  "keywords": [
+   "root"
+  ],
+  "candidates": 1
+ },
+ "extra-5-branch": {
+  "en": "Branch",
+  "ru": "Ветка",
+  "term": "branch",
+  "id": 7224,
+  "keywords": [
+   "branch"
+  ],
+  "candidates": 1
+ },
+ "extra-5-bouquet": {
+  "en": "Bouquet",
+  "ru": "Букет",
+  "term": "bouquet",
+  "id": 7804,
+  "keywords": [
+   "bouquet"
+  ],
+  "candidates": 1
+ },
+ "extra-6-strawberry": {
+  "en": "Strawberry",
+  "ru": "Клубника",
+  "term": "strawberry",
+  "id": 2400,
+  "keywords": [
+   "strawberry"
+  ],
+  "candidates": 1
+ },
+ "extra-6-watermelon": {
+  "en": "Watermelon",
+  "ru": "Арбуз",
+  "term": "watermelon",
+  "id": 2557,
+  "keywords": [
+   "water melon",
+   "watermelon"
+  ],
+  "candidates": 1
+ },
+ "extra-6-pumpkin": {
+  "en": "Pumpkin",
+  "ru": "Тыква",
+  "term": "pumpkin",
+  "id": 2679,
+  "keywords": [
+   "pumpkin"
+  ],
+  "candidates": 3
+ },
+ "extra-6-eggplant": {
+  "en": "Eggplant",
+  "ru": "Баклажан",
+  "term": "eggplant",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-6-pepper": {
+  "en": "Pepper",
+  "ru": "Перец",
+  "term": "pepper",
+  "id": 2838,
+  "keywords": [
+   "pepper",
+   "green pepper",
+   "bell pepper"
+  ],
+  "candidates": 4
+ },
+ "extra-6-onion": {
+  "en": "Onion",
+  "ru": "Лук",
+  "term": "onion",
+  "id": 2323,
+  "keywords": [
+   "onion"
+  ],
+  "candidates": 2
+ },
+ "extra-6-garlic": {
+  "en": "Garlic",
+  "ru": "Чеснок",
+  "term": "garlic",
+  "id": 2641,
+  "keywords": [
+   "garlic"
+  ],
+  "candidates": 1
+ },
+ "extra-6-broccoli": {
+  "en": "Broccoli",
+  "ru": "Брокколи",
+  "term": "broccoli",
+  "id": 23853,
+  "keywords": [
+   "broccoli"
+  ],
+  "candidates": 1
+ },
+ "extra-6-lettuce": {
+  "en": "Lettuce",
+  "ru": "Салат-латук",
+  "term": "lettuce",
+  "id": 2446,
+  "keywords": [
+   "lettuce"
+  ],
+  "candidates": 1
+ },
+ "extra-6-peas": {
+  "en": "Peas",
+  "ru": "Горох",
+  "term": "pea",
+  "id": 23847,
+  "keywords": [
+   "peas",
+   "pea"
+  ],
+  "candidates": 1
+ },
+ "extra-6-bean": {
+  "en": "Bean",
+  "ru": "Фасоль",
+  "term": "bean",
+  "id": 8337,
+  "keywords": [
+   "bean"
+  ],
+  "candidates": 1
+ },
+ "extra-6-radish": {
+  "en": "Radish",
+  "ru": "Редис",
+  "term": "radish",
+  "id": 8678,
+  "keywords": [
+   "radish"
+  ],
+  "candidates": 2
+ },
+ "extra-6-zucchini": {
+  "en": "Zucchini",
+  "ru": "Кабачок",
+  "term": "zucchini",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-6-beet": {
+  "en": "Beet",
+  "ru": "Свёкла",
+  "term": "beet",
+  "id": 26370,
+  "keywords": [
+   "beetroot",
+   "beet"
+  ],
+  "candidates": 1
+ },
+ "extra-6-cabbage": {
+  "en": "Cabbage",
+  "ru": "Капуста",
+  "term": "cabbage",
+  "id": 2708,
+  "keywords": [
+   "cabbage"
+  ],
+  "candidates": 1
+ },
+ "extra-6-garden": {
+  "en": "Garden",
+  "ru": "Сад",
+  "term": "garden",
+  "id": 2434,
+  "keywords": [
+   "garden"
+  ],
+  "candidates": 6
+ },
+ "extra-7-banana": {
+  "en": "Banana",
+  "ru": "Банан",
+  "term": "banana",
+  "id": 2530,
+  "keywords": [
+   "banana"
+  ],
+  "candidates": 3
+ },
+ "extra-7-orange": {
+  "en": "Orange",
+  "ru": "Апельсин",
+  "term": "orange",
+  "id": 2483,
+  "keywords": [
+   "orange"
+  ],
+  "candidates": 2
+ },
+ "extra-7-pineapple": {
+  "en": "Pineapple",
+  "ru": "Ананас",
+  "term": "pineapple",
+  "id": 2525,
+  "keywords": [
+   "pineapple"
+  ],
+  "candidates": 1
+ },
+ "extra-7-mango": {
+  "en": "Mango",
+  "ru": "Манго",
+  "term": "mango",
+  "id": 16813,
+  "keywords": [
+   "mango"
+  ],
+  "candidates": 1
+ },
+ "extra-7-kiwi": {
+  "en": "Kiwi",
+  "ru": "Киви",
+  "term": "kiwi",
+  "id": 2955,
+  "keywords": [
+   "kiwi",
+   "kiwi fruit"
+  ],
+  "candidates": 1
+ },
+ "extra-7-coconut": {
+  "en": "Coconut",
+  "ru": "Кокос",
+  "term": "coconut",
+  "id": 10224,
+  "keywords": [
+   "coconut"
+  ],
+  "candidates": 1
+ },
+ "extra-7-melon": {
+  "en": "Melon",
+  "ru": "Дыня",
+  "term": "melon",
+  "id": 2469,
+  "keywords": [
+   "melon"
+  ],
+  "candidates": 2
+ },
+ "extra-7-avocado": {
+  "en": "Avocado",
+  "ru": "Авокадо",
+  "term": "avocado",
+  "id": 8009,
+  "keywords": [
+   "avocado",
+   "aguacate"
+  ],
+  "candidates": 1
+ },
+ "extra-7-blueberry": {
+  "en": "Blueberry",
+  "ru": "Черника",
+  "term": "blueberry",
+  "id": 36488,
+  "keywords": [
+   "blueberry"
+  ],
+  "candidates": 1
+ },
+ "extra-7-raspberry": {
+  "en": "Raspberry",
+  "ru": "Малина",
+  "term": "raspberry",
+  "id": 36540,
+  "keywords": [
+   "raspberry"
+  ],
+  "candidates": 1
+ },
+ "extra-7-plum": {
+  "en": "Plum",
+  "ru": "Слива",
+  "term": "plum",
+  "id": 8305,
+  "keywords": [
+   "plum"
+  ],
+  "candidates": 1
+ },
+ "extra-7-apricot": {
+  "en": "Apricot",
+  "ru": "Абрикос",
+  "term": "apricot",
+  "id": 2983,
+  "keywords": [
+   "apricot"
+  ],
+  "candidates": 1
+ },
+ "extra-7-lime": {
+  "en": "Lime",
+  "ru": "Лайм",
+  "term": "lime",
+  "id": 15453,
+  "keywords": [
+   "lime"
+  ],
+  "candidates": 1
+ },
+ "extra-7-pomegranate": {
+  "en": "Pomegranate",
+  "ru": "Гранат",
+  "term": "pomegranate",
+  "id": 8594,
+  "keywords": [
+   "grenade",
+   "pomegranate"
+  ],
+  "candidates": 2
+ },
+ "extra-7-papaya": {
+  "en": "Papaya",
+  "ru": "Папайя",
+  "term": "papaya",
+  "id": 16829,
+  "keywords": [
+   "papaya",
+   "pawpaw"
+  ],
+  "candidates": 1
+ },
+ "extra-7-fig": {
+  "en": "Fig",
+  "ru": "Инжир",
+  "term": "fig",
+  "id": 2979,
+  "keywords": [
+   "fig"
+  ],
+  "candidates": 1
+ },
+ "extra-8-water": {
+  "en": "Water",
+  "ru": "Вода",
+  "term": "water",
+  "id": 2248,
+  "keywords": [
+   "water"
+  ],
+  "candidates": 8
+ },
+ "extra-8-milk": {
+  "en": "Milk",
+  "ru": "Молоко",
+  "term": "milk",
+  "id": 2445,
+  "keywords": [
+   "milk",
+   "cows' milk",
+   "pasteurized milk",
+   "whole milk"
+  ],
+  "candidates": 2
+ },
+ "extra-8-juice": {
+  "en": "Juice",
+  "ru": "Сок",
+  "term": "juice",
+  "id": 11461,
+  "keywords": [
+   "juice"
+  ],
+  "candidates": 2
+ },
+ "extra-8-lemonade": {
+  "en": "Lemonade",
+  "ru": "Лимонад",
+  "term": "lemonade",
+  "id": 6551,
+  "keywords": [
+   "lemonade"
+  ],
+  "candidates": 1
+ },
+ "extra-8-cocoa": {
+  "en": "Cocoa",
+  "ru": "Какао",
+  "term": "cocoa",
+  "id": 4940,
+  "keywords": [
+   "Cola-Cao",
+   "cocoa",
+   "chocolate milk",
+   "drinking chocolate"
+  ],
+  "candidates": 1
+ },
+ "extra-8-smoothie": {
+  "en": "Smoothie",
+  "ru": "Смузи",
+  "term": "smoothie",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-8-bread": {
+  "en": "Bread",
+  "ru": "Хлеб",
+  "term": "bread",
+  "id": 2494,
+  "keywords": [
+   "bread",
+   "bread stick",
+   "French bread",
+   "baguette"
+  ],
+  "candidates": 5
+ },
+ "extra-8-cheese": {
+  "en": "Cheese",
+  "ru": "Сыр",
+  "term": "cheese",
+  "id": 2541,
+  "keywords": [
+   "cheese"
+  ],
+  "candidates": 3
+ },
+ "extra-8-egg": {
+  "en": "Egg",
+  "ru": "Яйцо",
+  "term": "egg",
+  "id": 2427,
+  "keywords": [
+   "egg"
+  ],
+  "candidates": 2
+ },
+ "extra-8-meat": {
+  "en": "Meat",
+  "ru": "Мясо",
+  "term": "meat",
+  "id": 2316,
+  "keywords": [
+   "meat"
+  ],
+  "candidates": 3
+ },
+ "extra-8-chicken-soup": {
+  "en": "Chicken soup",
+  "ru": "Куриный суп",
+  "term": "chicken soup",
+  "id": 16049,
+  "keywords": [
+   "chicken soup"
+  ],
+  "candidates": 1
+ },
+ "extra-8-noodles": {
+  "en": "Noodles",
+  "ru": "Лапша",
+  "term": "noodle",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-8-pasta": {
+  "en": "Pasta",
+  "ru": "Макароны",
+  "term": "pasta",
+  "id": 8652,
+  "keywords": [
+   "pasta"
+  ],
+  "candidates": 2
+ },
+ "extra-8-fish-soup": {
+  "en": "Fish soup",
+  "ru": "Рыбный суп",
+  "term": "fish soup",
+  "id": 16047,
+  "keywords": [
+   "fish soup"
+  ],
+  "candidates": 1
+ },
+ "extra-8-yogurt": {
+  "en": "Yogurt",
+  "ru": "Йогурт",
+  "term": "yogurt",
+  "id": 2618,
+  "keywords": [
+   "yogurt"
+  ],
+  "candidates": 2
+ },
+ "extra-8-cookie": {
+  "en": "Cookie",
+  "ru": "Печенье",
+  "term": "cookie",
+  "id": 8312,
+  "keywords": [
+   "biscuit",
+   "cookie"
+  ],
+  "candidates": 1
+ },
+ "extra-9-cake": {
+  "en": "Cake",
+  "ru": "Торт",
+  "term": "cake",
+  "id": 2502,
+  "keywords": [
+   "cake",
+   "chocolate cake"
+  ],
+  "candidates": 4
+ },
+ "extra-9-cupcake": {
+  "en": "Cupcake",
+  "ru": "Кекс",
+  "term": "cupcake",
+  "id": 8623,
+  "keywords": [
+   "cupcake",
+   "muffin"
+  ],
+  "candidates": 2
+ },
+ "extra-9-candy": {
+  "en": "Candy",
+  "ru": "Конфета",
+  "term": "candy",
+  "id": 2686,
+  "keywords": [
+   "sweet",
+   "candy",
+   "hard candy",
+   "sugar candy"
+  ],
+  "candidates": 1
+ },
+ "extra-9-chocolate": {
+  "en": "Chocolate",
+  "ru": "Шоколад",
+  "term": "chocolate",
+  "id": 2334,
+  "keywords": [
+   "chocolate",
+   "chocolate bar"
+  ],
+  "candidates": 5
+ },
+ "extra-9-ice-cream": {
+  "en": "Ice cream",
+  "ru": "Мороженое",
+  "term": "ice cream",
+  "id": 2420,
+  "keywords": [
+   "ice cream"
+  ],
+  "candidates": 2
+ },
+ "extra-9-donut": {
+  "en": "Donut",
+  "ru": "Пончик",
+  "term": "donut",
+  "id": 2368,
+  "keywords": [
+   "donut",
+   "doughnut"
+  ],
+  "candidates": 4
+ },
+ "extra-9-lollipop": {
+  "en": "Lollipop",
+  "ru": "Леденец",
+  "term": "lollipop",
+  "id": 2832,
+  "keywords": [
+   "lollipop"
+  ],
+  "candidates": 1
+ },
+ "extra-9-pie": {
+  "en": "Pie",
+  "ru": "Пирог",
+  "term": "pie",
+  "id": 9057,
+  "keywords": [
+   "apple pie",
+   "pie"
+  ],
+  "candidates": 2
+ },
+ "extra-9-waffle": {
+  "en": "Waffle",
+  "ru": "Вафля",
+  "term": "waffle",
+  "id": 34227,
+  "keywords": [
+   "waffle"
+  ],
+  "candidates": 1
+ },
+ "extra-9-popcorn": {
+  "en": "Popcorn",
+  "ru": "Попкорн",
+  "term": "popcorn",
+  "id": 5534,
+  "keywords": [
+   "popcorn"
+  ],
+  "candidates": 1
+ },
+ "extra-9-jam": {
+  "en": "Jam",
+  "ru": "Варенье",
+  "term": "jam",
+  "id": 2470,
+  "keywords": [
+   "jam",
+   "strawberry jam"
+  ],
+  "candidates": 2
+ },
+ "extra-9-muffin": {
+  "en": "Muffin",
+  "ru": "Маффин",
+  "term": "muffin",
+  "id": 27903,
+  "keywords": [
+   "muffin"
+  ],
+  "candidates": 4
+ },
+ "extra-9-biscuit": {
+  "en": "Biscuit",
+  "ru": "Бисквит",
+  "term": "biscuit",
+  "id": 8312,
+  "keywords": [
+   "biscuit",
+   "cookie"
+  ],
+  "candidates": 1
+ },
+ "extra-9-marshmallow": {
+  "en": "Marshmallow",
+  "ru": "Зефир",
+  "term": "marshmallow",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-9-pudding": {
+  "en": "Pudding",
+  "ru": "Пудинг",
+  "term": "pudding",
+  "id": 9055,
+  "keywords": [
+   "pudding"
+  ],
+  "candidates": 2
+ },
+ "extra-9-pretzel": {
+  "en": "Pretzel",
+  "ru": "Крендель",
+  "term": "pretzel",
+  "id": 39058,
+  "keywords": [
+   "pretzel"
+  ],
+  "candidates": 1
+ },
+ "extra-10-kitchen": {
+  "en": "Kitchen",
+  "ru": "Кухня",
+  "term": "kitchen",
+  "id": 5965,
+  "keywords": [
+   "kitchen"
+  ],
+  "candidates": 4
+ },
+ "extra-10-bedroom": {
+  "en": "Bedroom",
+  "ru": "Спальня",
+  "term": "bedroom",
+  "id": 5988,
+  "keywords": [
+   "bedroom"
+  ],
+  "candidates": 4
+ },
+ "extra-10-bathroom": {
+  "en": "Bathroom",
+  "ru": "Ванная",
+  "term": "bathroom",
+  "id": 5921,
+  "keywords": [
+   "toilet",
+   "W.C. ",
+   "bathroom",
+   "washroom",
+   "restroom",
+   "lavatory"
+  ],
+  "candidates": 23
+ },
+ "extra-10-living-room": {
+  "en": "Living room",
+  "ru": "Гостиная",
+  "term": "living room",
+  "id": 6211,
+  "keywords": [
+   "living room",
+   "sitting room"
+  ],
+  "candidates": 3
+ },
+ "extra-10-hallway": {
+  "en": "Hallway",
+  "ru": "Коридор",
+  "term": "hallway",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-10-balcony": {
+  "en": "Balcony",
+  "ru": "Балкон",
+  "term": "balcony",
+  "id": 8254,
+  "keywords": [
+   "balcony"
+  ],
+  "candidates": 3
+ },
+ "extra-10-attic": {
+  "en": "Attic",
+  "ru": "Чердак",
+  "term": "attic",
+  "id": 8047,
+  "keywords": [
+   "attic",
+   "loft"
+  ],
+  "candidates": 2
+ },
+ "extra-10-basement": {
+  "en": "Basement",
+  "ru": "Подвал",
+  "term": "basement",
+  "id": 8223,
+  "keywords": [
+   "basement"
+  ],
+  "candidates": 2
+ },
+ "extra-10-stairs": {
+  "en": "Stairs",
+  "ru": "Лестница",
+  "term": "stair",
+  "id": 35489,
+  "keywords": [
+   "stair"
+  ],
+  "candidates": 1
+ },
+ "extra-10-floor": {
+  "en": "Floor",
+  "ru": "Пол",
+  "term": "floor",
+  "id": 2575,
+  "keywords": [
+   "floor"
+  ],
+  "candidates": 3
+ },
+ "extra-10-ceiling": {
+  "en": "Ceiling",
+  "ru": "Потолок",
+  "term": "ceiling",
+  "id": 2583,
+  "keywords": [
+   "ceiling"
+  ],
+  "candidates": 1
+ },
+ "extra-10-roof": {
+  "en": "Roof",
+  "ru": "Крыша",
+  "term": "roof",
+  "id": 2584,
+  "keywords": [
+   "roof"
+  ],
+  "candidates": 1
+ },
+ "extra-10-wall": {
+  "en": "Wall",
+  "ru": "Стена",
+  "term": "wall",
+  "id": 2860,
+  "keywords": [
+   "wall"
+  ],
+  "candidates": 4
+ },
+ "extra-10-garage": {
+  "en": "Garage",
+  "ru": "Гараж",
+  "term": "garage",
+  "id": 6003,
+  "keywords": [
+   "garage"
+  ],
+  "candidates": 4
+ },
+ "extra-10-yard": {
+  "en": "Yard",
+  "ru": "Двор",
+  "term": "yard",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-10-fence": {
+  "en": "Fence",
+  "ru": "Забор",
+  "term": "fence",
+  "id": 6651,
+  "keywords": [
+   "fence",
+   " fencing"
+  ],
+  "candidates": 6
+ },
+ "extra-11-sofa": {
+  "en": "Sofa",
+  "ru": "Диван",
+  "term": "sofa",
+  "id": 2571,
+  "keywords": [
+   "sofa",
+   "couch"
+  ],
+  "candidates": 2
+ },
+ "extra-11-armchair": {
+  "en": "Armchair",
+  "ru": "Кресло",
+  "term": "armchair",
+  "id": 2570,
+  "keywords": [
+   "armchair"
+  ],
+  "candidates": 2
+ },
+ "extra-11-desk": {
+  "en": "Desk",
+  "ru": "Письменный стол",
+  "term": "desk",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-11-shelf": {
+  "en": "Shelf",
+  "ru": "Полка",
+  "term": "shelf",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-11-wardrobe": {
+  "en": "Wardrobe",
+  "ru": "Шкаф",
+  "term": "wardrobe",
+  "id": 2258,
+  "keywords": [
+   "wardrobe",
+   "closet"
+  ],
+  "candidates": 2
+ },
+ "extra-11-drawer": {
+  "en": "Drawer",
+  "ru": "Ящик",
+  "term": "drawer",
+  "id": 6070,
+  "keywords": [
+   "drawer"
+  ],
+  "candidates": 5
+ },
+ "extra-11-carpet": {
+  "en": "Carpet",
+  "ru": "Ковёр",
+  "term": "carpet",
+  "id": 2249,
+  "keywords": [
+   "carpet",
+   "rug"
+  ],
+  "candidates": 1
+ },
+ "extra-11-pillow": {
+  "en": "Pillow",
+  "ru": "Подушка",
+  "term": "pillow",
+  "id": 2250,
+  "keywords": [
+   "pillow"
+  ],
+  "candidates": 1
+ },
+ "extra-11-blanket": {
+  "en": "Blanket",
+  "ru": "Одеяло",
+  "term": "blanket",
+  "id": 2459,
+  "keywords": [
+   "blanket"
+  ],
+  "candidates": 2
+ },
+ "extra-11-curtain": {
+  "en": "Curtain",
+  "ru": "Штора",
+  "term": "curtain",
+  "id": 8344,
+  "keywords": [
+   "curtain"
+  ],
+  "candidates": 1
+ },
+ "extra-11-mat": {
+  "en": "Mat",
+  "ru": "Коврик",
+  "term": "mat",
+  "id": 2346,
+  "keywords": [
+   "mat",
+   "gym mat"
+  ],
+  "candidates": 6
+ },
+ "extra-11-cabinet": {
+  "en": "Cabinet",
+  "ru": "Шкафчик",
+  "term": "cabinet",
+  "id": 36766,
+  "keywords": [
+   "cabinet",
+   "cupboard",
+   "closet"
+  ],
+  "candidates": 3
+ },
+ "extra-11-bench": {
+  "en": "Bench",
+  "ru": "Скамейка",
+  "term": "bench",
+  "id": 3255,
+  "keywords": [
+   "bench"
+  ],
+  "candidates": 3
+ },
+ "extra-11-stool": {
+  "en": "Stool",
+  "ru": "Табурет",
+  "term": "stool",
+  "id": 3291,
+  "keywords": [
+   "stool"
+  ],
+  "candidates": 1
+ },
+ "extra-11-crib": {
+  "en": "Crib",
+  "ru": "Детская кроватка",
+  "term": "crib",
+  "id": 5980,
+  "keywords": [
+   "crib"
+  ],
+  "candidates": 3
+ },
+ "extra-11-hammock": {
+  "en": "Hammock",
+  "ru": "Гамак",
+  "term": "hammock",
+  "id": 24563,
+  "keywords": [
+   "hammock"
+  ],
+  "candidates": 4
+ },
+ "extra-12-cap": {
+  "en": "Cap",
+  "ru": "Кепка",
+  "term": "cap",
+  "id": 2412,
+  "keywords": [
+   "cap",
+   "ski cap"
+  ],
+  "candidates": 6
+ },
+ "extra-12-scarf": {
+  "en": "Scarf",
+  "ru": "Шарф",
+  "term": "scarf",
+  "id": 2290,
+  "keywords": [
+   "scarf"
+  ],
+  "candidates": 1
+ },
+ "extra-12-gloves": {
+  "en": "Gloves",
+  "ru": "Перчатки",
+  "term": "glove",
+  "id": 8353,
+  "keywords": [
+   "glove"
+  ],
+  "candidates": 1
+ },
+ "extra-12-mittens": {
+  "en": "Mittens",
+  "ru": "Варежки",
+  "term": "mitten",
+  "id": 8314,
+  "keywords": [
+   "mitten"
+  ],
+  "candidates": 2
+ },
+ "extra-12-dress": {
+  "en": "Dress",
+  "ru": "Платье",
+  "term": "dress",
+  "id": 2613,
+  "keywords": [
+   "dress"
+  ],
+  "candidates": 6
+ },
+ "extra-12-skirt": {
+  "en": "Skirt",
+  "ru": "Юбка",
+  "term": "skirt",
+  "id": 2391,
+  "keywords": [
+   "skirt"
+  ],
+  "candidates": 1
+ },
+ "extra-12-shirt": {
+  "en": "Shirt",
+  "ru": "Рубашка",
+  "term": "shirt",
+  "id": 2308,
+  "keywords": [
+   "shirt"
+  ],
+  "candidates": 2
+ },
+ "extra-12-sweater": {
+  "en": "Sweater",
+  "ru": "Свитер",
+  "term": "sweater",
+  "id": 2436,
+  "keywords": [
+   "jersey",
+   "sweater",
+   "jumper"
+  ],
+  "candidates": 2
+ },
+ "extra-12-jacket": {
+  "en": "Jacket",
+  "ru": "Куртка",
+  "term": "jacket",
+  "id": 2319,
+  "keywords": [
+   "jacket"
+  ],
+  "candidates": 4
+ },
+ "extra-12-boots": {
+  "en": "Boots",
+  "ru": "Сапоги",
+  "term": "boot",
+  "id": 8299,
+  "keywords": [
+   "boot"
+  ],
+  "candidates": 3
+ },
+ "extra-12-sandals": {
+  "en": "Sandals",
+  "ru": "Сандалии",
+  "term": "sandal",
+  "id": 8368,
+  "keywords": [
+   "sandal"
+  ],
+  "candidates": 1
+ },
+ "extra-12-slippers": {
+  "en": "Slippers",
+  "ru": "Тапочки",
+  "term": "slipper",
+  "id": 8333,
+  "keywords": [
+   "slipper"
+  ],
+  "candidates": 1
+ },
+ "extra-12-belt": {
+  "en": "Belt",
+  "ru": "Ремень",
+  "term": "belt",
+  "id": 2336,
+  "keywords": [
+   "belt"
+  ],
+  "candidates": 4
+ },
+ "extra-12-tie": {
+  "en": "Tie",
+  "ru": "Галстук",
+  "term": "tie",
+  "id": 2716,
+  "keywords": [
+   "tie",
+   "necktie"
+  ],
+  "candidates": 3
+ },
+ "extra-12-raincoat": {
+  "en": "Raincoat",
+  "ru": "Дождевик",
+  "term": "raincoat",
+  "id": 4927,
+  "keywords": [
+   "raincoat",
+   "waterproof"
+  ],
+  "candidates": 2
+ },
+ "extra-12-uniform": {
+  "en": "Uniform",
+  "ru": "Форма",
+  "term": "uniform",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-13-bus": {
+  "en": "Bus",
+  "ru": "Автобус",
+  "term": "bus",
+  "id": 2262,
+  "keywords": [
+   "bus",
+   "coach",
+   "autobus",
+   "passenger vehicle"
+  ],
+  "candidates": 4
+ },
+ "extra-13-train": {
+  "en": "Train",
+  "ru": "Поезд",
+  "term": "train",
+  "id": 2603,
+  "keywords": [
+   "train",
+   "passenger train"
+  ],
+  "candidates": 4
+ },
+ "extra-13-plane": {
+  "en": "Plane",
+  "ru": "Самолёт",
+  "term": "plane",
+  "id": 6924,
+  "keywords": [
+   "plane"
+  ],
+  "candidates": 1
+ },
+ "extra-13-ship": {
+  "en": "Ship",
+  "ru": "Корабль",
+  "term": "ship",
+  "id": 10189,
+  "keywords": [
+   "travel",
+   "cover",
+   "boat",
+   "ship",
+   "journey"
+  ],
+  "candidates": 2
+ },
+ "extra-13-bicycle": {
+  "en": "Bicycle",
+  "ru": "Велосипед",
+  "term": "bicycle",
+  "id": 2277,
+  "keywords": [
+   "bicycle",
+   "bike"
+  ],
+  "candidates": 2
+ },
+ "extra-13-motorcycle": {
+  "en": "Motorcycle",
+  "ru": "Мотоцикл",
+  "term": "motorcycle",
+  "id": 2480,
+  "keywords": [
+   "motorbike",
+   "motorcycle"
+  ],
+  "candidates": 3
+ },
+ "extra-13-taxi": {
+  "en": "Taxi",
+  "ru": "Такси",
+  "term": "taxi",
+  "id": 2580,
+  "keywords": [
+   "taxi",
+   "taxicab"
+  ],
+  "candidates": 1
+ },
+ "extra-13-tram": {
+  "en": "Tram",
+  "ru": "Трамвай",
+  "term": "tram",
+  "id": 2602,
+  "keywords": [
+   "tram",
+   "tramcar",
+   "trolley car"
+  ],
+  "candidates": 3
+ },
+ "extra-13-subway": {
+  "en": "Subway",
+  "ru": "Метро",
+  "term": "subway",
+  "id": 2472,
+  "keywords": [
+   "metro",
+   "underground train",
+   "subway",
+   "tube"
+  ],
+  "candidates": 2
+ },
+ "extra-13-helicopter": {
+  "en": "Helicopter",
+  "ru": "Вертолёт",
+  "term": "helicopter",
+  "id": 2421,
+  "keywords": [
+   "helicopter"
+  ],
+  "candidates": 2
+ },
+ "extra-13-scooter": {
+  "en": "Scooter",
+  "ru": "Самокат",
+  "term": "scooter",
+  "id": 2508,
+  "keywords": [
+   "scooter"
+  ],
+  "candidates": 2
+ },
+ "extra-13-ambulance": {
+  "en": "Ambulance",
+  "ru": "Скорая помощь",
+  "term": "ambulance",
+  "id": 2251,
+  "keywords": [
+   "ambulance"
+  ],
+  "candidates": 6
+ },
+ "extra-13-fire-truck": {
+  "en": "Fire truck",
+  "ru": "Пожарная машина",
+  "term": "fire truck",
+  "id": 4925,
+  "keywords": [
+   "fire-engine",
+   "fire truck",
+   "fire engine"
+  ],
+  "candidates": 2
+ },
+ "extra-13-truck": {
+  "en": "Truck",
+  "ru": "Грузовик",
+  "term": "truck",
+  "id": 3232,
+  "keywords": [
+   "truck",
+   "dump truck",
+   "tip truck"
+  ],
+  "candidates": 1
+ },
+ "extra-13-boat": {
+  "en": "Boat",
+  "ru": "Лодка",
+  "term": "boat",
+  "id": 2273,
+  "keywords": [
+   "boat",
+   "ocean liner"
+  ],
+  "candidates": 6
+ },
+ "extra-13-tractor": {
+  "en": "Tractor",
+  "ru": "Трактор",
+  "term": "tractor",
+  "id": 2600,
+  "keywords": [
+   "tractor"
+  ],
+  "candidates": 1
+ },
+ "extra-14-traffic-light": {
+  "en": "Traffic light",
+  "ru": "Светофор",
+  "term": "traffic light",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-14-crosswalk": {
+  "en": "Crosswalk",
+  "ru": "Пешеходный переход",
+  "term": "crosswalk",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-14-sidewalk": {
+  "en": "Sidewalk",
+  "ru": "Тротуар",
+  "term": "sidewalk",
+  "id": 2247,
+  "keywords": [
+   "pavement",
+   "sidewalk"
+  ],
+  "candidates": 1
+ },
+ "extra-14-bridge": {
+  "en": "Bridge",
+  "ru": "Мост",
+  "term": "bridge",
+  "id": 5557,
+  "keywords": [
+   "bridge",
+   "Stonebridge"
+  ],
+  "candidates": 3
+ },
+ "extra-14-tunnel": {
+  "en": "Tunnel",
+  "ru": "Тоннель",
+  "term": "tunnel",
+  "id": 8972,
+  "keywords": [
+   "tunnel"
+  ],
+  "candidates": 1
+ },
+ "extra-14-traffic-sign": {
+  "en": "Traffic sign",
+  "ru": "Дорожный знак",
+  "term": "traffic sign",
+  "id": 25315,
+  "keywords": [
+   "traffic sign"
+  ],
+  "candidates": 0,
+  "via": "sign"
+ },
+ "extra-14-stop-sign": {
+  "en": "Stop sign",
+  "ru": "Знак стоп",
+  "term": "stop sign",
+  "id": 8289,
+  "keywords": [
+   "stop sign"
+  ],
+  "candidates": 0,
+  "via": "stop"
+ },
+ "extra-14-bus-stop": {
+  "en": "Bus stop",
+  "ru": "Остановка",
+  "term": "bus stop",
+  "id": 2499,
+  "keywords": [
+   "stop",
+   "bus stop"
+  ],
+  "candidates": 2
+ },
+ "extra-14-station": {
+  "en": "Station",
+  "ru": "Станция",
+  "term": "station",
+  "id": 3099,
+  "keywords": [
+   "train station",
+   "station",
+   "railroad station",
+   "railway station"
+  ],
+  "candidates": 3
+ },
+ "extra-14-road": {
+  "en": "Road",
+  "ru": "Дорога",
+  "term": "road",
+  "id": 2302,
+  "keywords": [
+   "road",
+   "road surface",
+   "route"
+  ],
+  "candidates": 3
+ },
+ "extra-14-riverbank": {
+  "en": "Riverbank",
+  "ru": "Берег реки",
+  "term": "riverbank",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-14-square": {
+  "en": "Square",
+  "ru": "Площадь",
+  "term": "square",
+  "id": 6184,
+  "keywords": [
+   "square"
+  ],
+  "candidates": 3
+ },
+ "extra-14-fountain": {
+  "en": "Fountain",
+  "ru": "Фонтан",
+  "term": "fountain",
+  "id": 3274,
+  "keywords": [
+   "ornamental fountain",
+   "fountain"
+  ],
+  "candidates": 3
+ },
+ "extra-14-mailbox": {
+  "en": "Mailbox",
+  "ru": "Почтовый ящик",
+  "term": "mailbox",
+  "id": 2292,
+  "keywords": [
+   "post-box",
+   "letter box",
+   "mailbox"
+  ],
+  "candidates": 3
+ },
+ "extra-14-streetlight": {
+  "en": "Streetlight",
+  "ru": "Фонарь",
+  "term": "streetlight",
+  "id": 2393,
+  "keywords": [
+   "light post",
+   "streetlight"
+  ],
+  "candidates": 2
+ },
+ "extra-15-eraser": {
+  "en": "Eraser",
+  "ru": "Ластик",
+  "term": "eraser",
+  "id": 16341,
+  "keywords": [
+   "blackboard eraser",
+   "eraser",
+   "board rubber"
+  ],
+  "candidates": 1
+ },
+ "extra-15-ruler": {
+  "en": "Ruler",
+  "ru": "Линейка",
+  "term": "ruler",
+  "id": 2815,
+  "keywords": [
+   "ruler"
+  ],
+  "candidates": 1
+ },
+ "extra-15-backpack": {
+  "en": "Backpack",
+  "ru": "Рюкзак",
+  "term": "backpack",
+  "id": 2475,
+  "keywords": [
+   "rucksack",
+   "backpack"
+  ],
+  "candidates": 2
+ },
+ "extra-15-pen": {
+  "en": "Pen",
+  "ru": "Ручка",
+  "term": "pen",
+  "id": 10313,
+  "keywords": [
+   "pen",
+   "fountain pen"
+  ],
+  "candidates": 2
+ },
+ "extra-15-marker": {
+  "en": "Marker",
+  "ru": "Маркер",
+  "term": "marker",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-15-crayon": {
+  "en": "Crayon",
+  "ru": "Мелок",
+  "term": "crayon",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-15-glue": {
+  "en": "Glue",
+  "ru": "Клей",
+  "term": "glue",
+  "id": 2511,
+  "keywords": [
+   "paste",
+   "glue"
+  ],
+  "candidates": 5
+ },
+ "extra-15-scissors": {
+  "en": "Scissors",
+  "ru": "Ножницы",
+  "term": "scissor",
+  "id": 2547,
+  "keywords": [
+   "cut out",
+   "scissor"
+  ],
+  "candidates": 1
+ },
+ "extra-15-paper": {
+  "en": "Paper",
+  "ru": "Бумага",
+  "term": "paper",
+  "id": 2398,
+  "keywords": [
+   "paper",
+   "sheets"
+  ],
+  "candidates": 2
+ },
+ "extra-15-chalk": {
+  "en": "Chalk",
+  "ru": "Мел",
+  "term": "chalk",
+  "id": 8107,
+  "keywords": [
+   "write",
+   "writing",
+   "chalk"
+  ],
+  "candidates": 2
+ },
+ "extra-15-blackboard": {
+  "en": "Blackboard",
+  "ru": "Доска",
+  "term": "blackboard",
+  "id": 2526,
+  "keywords": [
+   "blackboard",
+   "chalkboard"
+  ],
+  "candidates": 2
+ },
+ "extra-15-map": {
+  "en": "Map",
+  "ru": "Карта",
+  "term": "map",
+  "id": 5505,
+  "keywords": [
+   "map"
+  ],
+  "candidates": 4
+ },
+ "extra-15-globe": {
+  "en": "Globe",
+  "ru": "Глобус",
+  "term": "globe",
+  "id": 27798,
+  "keywords": [
+   "globe"
+  ],
+  "candidates": 1
+ },
+ "extra-15-calculator": {
+  "en": "Calculator",
+  "ru": "Калькулятор",
+  "term": "calculator",
+  "id": 5419,
+  "keywords": [
+   "calculator"
+  ],
+  "candidates": 1
+ },
+ "extra-15-desk-lamp": {
+  "en": "Desk lamp",
+  "ru": "Настольная лампа",
+  "term": "desk lamp",
+  "id": 7103,
+  "keywords": [
+   "reading light",
+   "desk lamp"
+  ],
+  "candidates": 1
+ },
+ "extra-15-lunchbox": {
+  "en": "Lunchbox",
+  "ru": "Коробка с обедом",
+  "term": "lunchbox",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-16-blocks": {
+  "en": "Blocks",
+  "ru": "Кубики",
+  "term": "block",
+  "id": 21387,
+  "keywords": [
+   "block",
+   "get blocked "
+  ],
+  "candidates": 2
+ },
+ "extra-16-marbles": {
+  "en": "Marbles",
+  "ru": "Шарики",
+  "term": "marble",
+  "id": 36507,
+  "keywords": [
+   "marble"
+  ],
+  "candidates": 1
+ },
+ "extra-16-dice": {
+  "en": "Dice",
+  "ru": "Кубик для игры",
+  "term": "dice",
+  "id": 2731,
+  "keywords": [
+   "die",
+   "dice"
+  ],
+  "candidates": 1
+ },
+ "extra-16-board-game": {
+  "en": "Board game",
+  "ru": "Настольная игра",
+  "term": "board game",
+  "id": 3054,
+  "keywords": [
+   "board game"
+  ],
+  "candidates": 0,
+  "via": "board games"
+ },
+ "extra-16-yo-yo": {
+  "en": "Yo-yo",
+  "ru": "Йо-йо",
+  "term": "yo-yo",
+  "id": 8734,
+  "keywords": [
+   "yo-yo"
+  ],
+  "candidates": 1
+ },
+ "extra-16-toy-car": {
+  "en": "Toy car",
+  "ru": "Игрушечная машина",
+  "term": "toy car",
+  "id": 2340,
+  "keywords": [
+   "toy car"
+  ],
+  "candidates": 1
+ },
+ "extra-16-toy-train": {
+  "en": "Toy train",
+  "ru": "Игрушечный поезд",
+  "term": "toy train",
+  "id": 5094,
+  "keywords": [
+   "train",
+   "toy train"
+  ],
+  "candidates": 1
+ },
+ "extra-16-swing": {
+  "en": "Swing",
+  "ru": "Качели",
+  "term": "swing",
+  "id": 4608,
+  "keywords": [
+   "swing"
+  ],
+  "candidates": 11
+ },
+ "extra-16-slide": {
+  "en": "Slide",
+  "ru": "Горка",
+  "term": "slide",
+  "id": 4759,
+  "keywords": [
+   "slide",
+   "playground slide"
+  ],
+  "candidates": 2
+ },
+ "extra-16-seesaw": {
+  "en": "Seesaw",
+  "ru": "Качели-доска",
+  "term": "seesaw",
+  "id": 4572,
+  "keywords": [
+   "seesaw"
+  ],
+  "candidates": 2
+ },
+ "extra-16-trampoline": {
+  "en": "Trampoline",
+  "ru": "Батут",
+  "term": "trampoline",
+  "id": 23891,
+  "keywords": [
+   "trampoline"
+  ],
+  "candidates": 4
+ },
+ "extra-16-bubbles": {
+  "en": "Bubbles",
+  "ru": "Мыльные пузыри",
+  "term": "bubble",
+  "id": 8389,
+  "keywords": [
+   "bubble"
+  ],
+  "candidates": 1
+ },
+ "extra-16-balloon": {
+  "en": "Balloon",
+  "ru": "Воздушный шарик",
+  "term": "balloon",
+  "id": 8313,
+  "keywords": [
+   "balloon"
+  ],
+  "candidates": 3
+ },
+ "extra-16-skateboard": {
+  "en": "Skateboard",
+  "ru": "Скейтборд",
+  "term": "skateboard",
+  "id": 2507,
+  "keywords": [
+   "skateboard"
+  ],
+  "candidates": 1
+ },
+ "extra-16-roller-skates": {
+  "en": "Roller skates",
+  "ru": "Ролики",
+  "term": "roller skates",
+  "id": 2506,
+  "keywords": [
+   "skates",
+   "roller skates"
+  ],
+  "candidates": 5
+ },
+ "extra-17-football": {
+  "en": "Football",
+  "ru": "Футбол",
+  "term": "football",
+  "id": 7137,
+  "keywords": [
+   "soccer",
+   "football"
+  ],
+  "candidates": 6
+ },
+ "extra-17-basketball": {
+  "en": "Basketball",
+  "ru": "Баскетбол",
+  "term": "basketball",
+  "id": 4918,
+  "keywords": [
+   "basket ball",
+   "basketball"
+  ],
+  "candidates": 2
+ },
+ "extra-17-tennis": {
+  "en": "Tennis",
+  "ru": "Теннис",
+  "term": "tenni",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-17-volleyball": {
+  "en": "Volleyball",
+  "ru": "Волейбол",
+  "term": "volleyball",
+  "id": 10167,
+  "keywords": [
+   "volleyball"
+  ],
+  "candidates": 2
+ },
+ "extra-17-hockey": {
+  "en": "Hockey",
+  "ru": "Хоккей",
+  "term": "hockey",
+  "id": 10161,
+  "keywords": [
+   "hockey",
+   "field hockey"
+  ],
+  "candidates": 6
+ },
+ "extra-17-skating": {
+  "en": "Skating",
+  "ru": "Катание на коньках",
+  "term": "skating",
+  "id": 7198,
+  "keywords": [
+   "skating",
+   "ice skating",
+   "figure skating"
+  ],
+  "candidates": 1
+ },
+ "extra-17-skiing": {
+  "en": "Skiing",
+  "ru": "Катание на лыжах",
+  "term": "skiing",
+  "id": 16701,
+  "keywords": [
+   "ski",
+   "skiing"
+  ],
+  "candidates": 1
+ },
+ "extra-17-cycling": {
+  "en": "Cycling",
+  "ru": "Велоспорт",
+  "term": "cycling",
+  "id": 9699,
+  "keywords": [
+   "cycling"
+  ],
+  "candidates": 2
+ },
+ "extra-17-swimming": {
+  "en": "Swimming",
+  "ru": "Плавание",
+  "term": "swimming",
+  "id": 25038,
+  "keywords": [
+   "swimming",
+   "crawl"
+  ],
+  "candidates": 1
+ },
+ "extra-17-running": {
+  "en": "Running",
+  "ru": "Бег",
+  "term": "running",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-17-jumping": {
+  "en": "Jumping",
+  "ru": "Прыжки",
+  "term": "jumping",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-17-gymnastics": {
+  "en": "Gymnastics",
+  "ru": "Гимнастика",
+  "term": "gymnastic",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-17-boxing": {
+  "en": "Boxing",
+  "ru": "Бокс",
+  "term": "boxing",
+  "id": 8981,
+  "keywords": [
+   "boxing",
+   "box"
+  ],
+  "candidates": 1
+ },
+ "extra-17-badminton": {
+  "en": "Badminton",
+  "ru": "Бадминтон",
+  "term": "badminton",
+  "id": 4969,
+  "keywords": [
+   "badminton",
+   "shuttelcock"
+  ],
+  "candidates": 2
+ },
+ "extra-17-baseball": {
+  "en": "Baseball",
+  "ru": "Бейсбол",
+  "term": "baseball",
+  "id": 8660,
+  "keywords": [
+   "baseball"
+  ],
+  "candidates": 2
+ },
+ "extra-17-bowling": {
+  "en": "Bowling",
+  "ru": "Боулинг",
+  "term": "bowling",
+  "id": 2283,
+  "keywords": [
+   "bowls",
+   "bowling"
+  ],
+  "candidates": 5
+ },
+ "extra-18-drum": {
+  "en": "Drum",
+  "ru": "Барабан",
+  "term": "drum",
+  "id": 2578,
+  "keywords": [
+   "drum"
+  ],
+  "candidates": 4
+ },
+ "extra-18-piano": {
+  "en": "Piano",
+  "ru": "Пианино",
+  "term": "piano",
+  "id": 2521,
+  "keywords": [
+   "piano",
+   "grand piano"
+  ],
+  "candidates": 1
+ },
+ "extra-18-guitar": {
+  "en": "Guitar",
+  "ru": "Гитара",
+  "term": "guitar",
+  "id": 2417,
+  "keywords": [
+   "guitar"
+  ],
+  "candidates": 1
+ },
+ "extra-18-violin": {
+  "en": "Violin",
+  "ru": "Скрипка",
+  "term": "violin",
+  "id": 2615,
+  "keywords": [
+   "violin"
+  ],
+  "candidates": 1
+ },
+ "extra-18-trumpet": {
+  "en": "Trumpet",
+  "ru": "Труба",
+  "term": "trumpet",
+  "id": 2607,
+  "keywords": [
+   "trumpet"
+  ],
+  "candidates": 2
+ },
+ "extra-18-flute": {
+  "en": "Flute",
+  "ru": "Флейта",
+  "term": "flute",
+  "id": 2396,
+  "keywords": [
+   "flute",
+   "vertical flute"
+  ],
+  "candidates": 2
+ },
+ "extra-18-bell": {
+  "en": "Bell",
+  "ru": "Колокольчик",
+  "term": "bell",
+  "id": 5938,
+  "keywords": [
+   "bell"
+  ],
+  "candidates": 3
+ },
+ "extra-18-microphone": {
+  "en": "Microphone",
+  "ru": "Микрофон",
+  "term": "microphone",
+  "id": 2912,
+  "keywords": [
+   "microphone",
+   "mic"
+  ],
+  "candidates": 2
+ },
+ "extra-18-song": {
+  "en": "Song",
+  "ru": "Песня",
+  "term": "song",
+  "id": 24795,
+  "keywords": [
+   "music",
+   "composition",
+   "staff",
+   "score",
+   "stave",
+   "song"
+  ],
+  "candidates": 3
+ },
+ "extra-18-music": {
+  "en": "Music",
+  "ru": "Музыка",
+  "term": "music",
+  "id": 24795,
+  "keywords": [
+   "music",
+   "composition",
+   "staff",
+   "score",
+   "stave",
+   "song"
+  ],
+  "candidates": 2
+ },
+ "extra-18-note": {
+  "en": "Note",
+  "ru": "Нота",
+  "term": "note",
+  "id": 9127,
+  "keywords": [
+   "note"
+  ],
+  "candidates": 4
+ },
+ "extra-18-concert": {
+  "en": "Concert",
+  "ru": "Концерт",
+  "term": "concert",
+  "id": 11584,
+  "keywords": [
+   "concert"
+  ],
+  "candidates": 5
+ },
+ "extra-18-singer": {
+  "en": "Singer",
+  "ru": "Певец",
+  "term": "singer",
+  "id": 4585,
+  "keywords": [
+   "singer",
+   "vocalist"
+  ],
+  "candidates": 2
+ },
+ "extra-18-band": {
+  "en": "Band",
+  "ru": "Группа",
+  "term": "band",
+  "id": 32701,
+  "keywords": [
+   "band"
+  ],
+  "candidates": 7
+ },
+ "extra-18-harp": {
+  "en": "Harp",
+  "ru": "Арфа",
+  "term": "harp",
+  "id": 8493,
+  "keywords": [
+   "harp"
+  ],
+  "candidates": 1
+ },
+ "extra-18-accordion": {
+  "en": "Accordion",
+  "ru": "Аккордеон",
+  "term": "accordion",
+  "id": 5895,
+  "keywords": [
+   "accordion"
+  ],
+  "candidates": 1
+ },
+ "extra-19-paintbrush": {
+  "en": "Paintbrush",
+  "ru": "Кисточка",
+  "term": "paintbrush",
+  "id": 2523,
+  "keywords": [
+   "paintbrush"
+  ],
+  "candidates": 3
+ },
+ "extra-19-paint": {
+  "en": "Paint",
+  "ru": "Краска",
+  "term": "paint",
+  "id": 2348,
+  "keywords": [
+   "paint",
+   "colour",
+   "colorize",
+   "colorise"
+  ],
+  "candidates": 10
+ },
+ "extra-19-canvas": {
+  "en": "Canvas",
+  "ru": "Холст",
+  "term": "canva",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-19-clay": {
+  "en": "Clay",
+  "ru": "Глина",
+  "term": "clay",
+  "id": 5908,
+  "keywords": [
+   "mud",
+   "clay"
+  ],
+  "candidates": 2
+ },
+ "extra-19-sticker": {
+  "en": "Sticker",
+  "ru": "Наклейка",
+  "term": "sticker",
+  "id": 35425,
+  "keywords": [
+   "sticker"
+  ],
+  "candidates": 1
+ },
+ "extra-19-drawing": {
+  "en": "Drawing",
+  "ru": "Рисунок",
+  "term": "drawing",
+  "id": 11238,
+  "keywords": [
+   "drawing"
+  ],
+  "candidates": 2
+ },
+ "extra-19-origami": {
+  "en": "Origami",
+  "ru": "Оригами",
+  "term": "origami",
+  "id": 9099,
+  "keywords": [
+   "origami",
+   "origami bird"
+  ],
+  "candidates": 1
+ },
+ "extra-19-craft": {
+  "en": "Craft",
+  "ru": "Поделка",
+  "term": "craft",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-19-coloring-book": {
+  "en": "Coloring book",
+  "ru": "Раскраска",
+  "term": "coloring book",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-19-palette": {
+  "en": "Palette",
+  "ru": "Палитра",
+  "term": "palette",
+  "id": 8644,
+  "keywords": [
+   "palette"
+  ],
+  "candidates": 1
+ },
+ "extra-19-ribbon": {
+  "en": "Ribbon",
+  "ru": "Лента",
+  "term": "ribbon",
+  "id": 36360,
+  "keywords": [
+   "gift tape",
+   "gift ribbon",
+   "ribbon"
+  ],
+  "candidates": 1
+ },
+ "extra-19-bead": {
+  "en": "Bead",
+  "ru": "Бусина",
+  "term": "bead",
+  "id": 8334,
+  "keywords": [
+   "glass bead",
+   "bead"
+  ],
+  "candidates": 1
+ },
+ "extra-19-thread": {
+  "en": "Thread",
+  "ru": "Нитка",
+  "term": "thread",
+  "id": 2978,
+  "keywords": [
+   "thread",
+   "reel"
+  ],
+  "candidates": 7
+ },
+ "extra-19-needle": {
+  "en": "Needle",
+  "ru": "Иголка",
+  "term": "needle",
+  "id": 2639,
+  "keywords": [
+   "needle",
+   "needle and thread",
+   "sewing needle"
+  ],
+  "candidates": 2
+ },
+ "extra-19-camera": {
+  "en": "Camera",
+  "ru": "Фотоаппарат",
+  "term": "camera",
+  "id": 2680,
+  "keywords": [
+   "camera",
+   "photographic camera",
+   "reflex camera"
+  ],
+  "candidates": 3
+ },
+ "extra-19-photo": {
+  "en": "Photo",
+  "ru": "Фотография",
+  "term": "photo",
+  "id": 7107,
+  "keywords": [
+   "pic",
+   "photo",
+   "photography"
+  ],
+  "candidates": 2
+ },
+ "extra-20-head": {
+  "en": "Head",
+  "ru": "Голова",
+  "term": "head",
+  "id": 2673,
+  "keywords": [
+   "head"
+  ],
+  "candidates": 4
+ },
+ "extra-20-hair": {
+  "en": "Hair",
+  "ru": "Волосы",
+  "term": "hair",
+  "id": 2851,
+  "keywords": [
+   "hair"
+  ],
+  "candidates": 2
+ },
+ "extra-20-eye": {
+  "en": "Eye",
+  "ru": "Глаз",
+  "term": "eye",
+  "id": 6573,
+  "keywords": [
+   "eye",
+   "sight"
+  ],
+  "candidates": 1
+ },
+ "extra-20-ear": {
+  "en": "Ear",
+  "ru": "Ухо",
+  "term": "ear",
+  "id": 2871,
+  "keywords": [
+   "ear"
+  ],
+  "candidates": 4
+ },
+ "extra-20-nose": {
+  "en": "Nose",
+  "ru": "Нос",
+  "term": "nose",
+  "id": 2887,
+  "keywords": [
+   "nose"
+  ],
+  "candidates": 1
+ },
+ "extra-20-mouth": {
+  "en": "Mouth",
+  "ru": "Рот",
+  "term": "mouth",
+  "id": 2663,
+  "keywords": [
+   "mouth"
+  ],
+  "candidates": 2
+ },
+ "extra-20-tooth": {
+  "en": "Tooth",
+  "ru": "Зуб",
+  "term": "tooth",
+  "id": 10267,
+  "keywords": [
+   "tooth"
+  ],
+  "candidates": 1
+ },
+ "extra-20-tongue": {
+  "en": "Tongue",
+  "ru": "Язык",
+  "term": "tongue",
+  "id": 2944,
+  "keywords": [
+   "tongue"
+  ],
+  "candidates": 1
+ },
+ "extra-20-hand": {
+  "en": "Hand",
+  "ru": "Рука",
+  "term": "hand",
+  "id": 2928,
+  "keywords": [
+   "hand",
+   "right hand"
+  ],
+  "candidates": 2
+ },
+ "extra-20-finger": {
+  "en": "Finger",
+  "ru": "Палец",
+  "term": "finger",
+  "id": 3298,
+  "keywords": [
+   "finger"
+  ],
+  "candidates": 2
+ },
+ "extra-20-arm": {
+  "en": "Arm",
+  "ru": "Рука от плеча",
+  "term": "arm",
+  "id": 2669,
+  "keywords": [
+   "arm"
+  ],
+  "candidates": 3
+ },
+ "extra-20-leg": {
+  "en": "Leg",
+  "ru": "Нога",
+  "term": "leg",
+  "id": 8666,
+  "keywords": [
+   "leg"
+  ],
+  "candidates": 4
+ },
+ "extra-20-foot": {
+  "en": "Foot",
+  "ru": "Стопа",
+  "term": "foot",
+  "id": 2841,
+  "keywords": [
+   "foot"
+  ],
+  "candidates": 3
+ },
+ "extra-20-knee": {
+  "en": "Knee",
+  "ru": "Колено",
+  "term": "knee",
+  "id": 2810,
+  "keywords": [
+   "knee"
+  ],
+  "candidates": 1
+ },
+ "extra-20-elbow": {
+  "en": "Elbow",
+  "ru": "Локоть",
+  "term": "elbow",
+  "id": 2707,
+  "keywords": [
+   "elbow"
+  ],
+  "candidates": 1
+ },
+ "extra-20-back": {
+  "en": "Back",
+  "ru": "Спина",
+  "term": "back",
+  "id": 2748,
+  "keywords": [
+   "back"
+  ],
+  "candidates": 1
+ },
+ "extra-21-excited": {
+  "en": "Excited",
+  "ru": "В восторге",
+  "term": "excited",
+  "id": 39090,
+  "keywords": [
+   "excited",
+   "thrilled"
+  ],
+  "candidates": 1
+ },
+ "extra-21-tired": {
+  "en": "Tired",
+  "ru": "Уставший",
+  "term": "tired",
+  "id": 2314,
+  "keywords": [
+   "tired",
+   "exhausted",
+   "fatigued"
+  ],
+  "candidates": 4
+ },
+ "extra-21-sleepy": {
+  "en": "Sleepy",
+  "ru": "Сонный",
+  "term": "sleepy",
+  "id": 32174,
+  "keywords": [
+   "sleepy"
+  ],
+  "candidates": 0,
+  "via": "tired"
+ },
+ "extra-21-hungry": {
+  "en": "Hungry",
+  "ru": "Голодный",
+  "term": "hungry",
+  "id": 4962,
+  "keywords": [
+   "hungry"
+  ],
+  "candidates": 4
+ },
+ "extra-21-thirsty": {
+  "en": "Thirsty",
+  "ru": "Хочу пить",
+  "term": "thirsty",
+  "id": 4963,
+  "keywords": [
+   "thirsty"
+  ],
+  "candidates": 4
+ },
+ "extra-21-scared": {
+  "en": "Scared",
+  "ru": "Испуганный",
+  "term": "scared",
+  "id": 2261,
+  "keywords": [
+   "scared",
+   "frightened"
+  ],
+  "candidates": 6
+ },
+ "extra-21-surprised": {
+  "en": "Surprised",
+  "ru": "Удивлённый",
+  "term": "surprised",
+  "id": 2574,
+  "keywords": [
+   "surprised"
+  ],
+  "candidates": 4
+ },
+ "extra-21-proud": {
+  "en": "Proud",
+  "ru": "Гордый",
+  "term": "proud",
+  "id": 31408,
+  "keywords": [
+   "proud"
+  ],
+  "candidates": 1
+ },
+ "extra-21-calm": {
+  "en": "Calm",
+  "ru": "Спокойный",
+  "term": "calm",
+  "id": 31310,
+  "keywords": [
+   "calm",
+   "tranquil",
+   "serene",
+   "unagitated"
+  ],
+  "candidates": 7
+ },
+ "extra-21-sick": {
+  "en": "Sick",
+  "ru": "Больной",
+  "term": "sick",
+  "id": 3308,
+  "keywords": [
+   "ill",
+   "sick"
+  ],
+  "candidates": 7
+ },
+ "extra-21-shy": {
+  "en": "Shy",
+  "ru": "Стеснительный",
+  "term": "shy",
+  "id": 8707,
+  "keywords": [
+   "shy",
+   "timid"
+  ],
+  "candidates": 4
+ },
+ "extra-21-brave": {
+  "en": "Brave",
+  "ru": "Храбрый",
+  "term": "brave",
+  "id": 36163,
+  "keywords": [
+   "brave"
+  ],
+  "candidates": 1
+ },
+ "extra-21-bored": {
+  "en": "Bored",
+  "ru": "Скучающий",
+  "term": "bored",
+  "id": 35531,
+  "keywords": [
+   "bored"
+  ],
+  "candidates": 1
+ },
+ "extra-21-curious": {
+  "en": "Curious",
+  "ru": "Любопытный",
+  "term": "curiou",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-21-kind": {
+  "en": "Kind",
+  "ru": "Добрый",
+  "term": "kind",
+  "id": 33994,
+  "keywords": [
+   "kind"
+  ],
+  "candidates": 1
+ },
+ "extra-21-friendly": {
+  "en": "Friendly",
+  "ru": "Дружелюбный",
+  "term": "friendly",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-22-mountain": {
+  "en": "Mountain",
+  "ru": "Гора",
+  "term": "mountain",
+  "id": 2909,
+  "keywords": [
+   "mountain",
+   "mount"
+  ],
+  "candidates": 1
+ },
+ "extra-22-hill": {
+  "en": "Hill",
+  "ru": "Холм",
+  "term": "hill",
+  "id": 38728,
+  "keywords": [
+   "hill"
+  ],
+  "candidates": 1
+ },
+ "extra-22-river": {
+  "en": "River",
+  "ru": "Река",
+  "term": "river",
+  "id": 2811,
+  "keywords": [
+   "river"
+  ],
+  "candidates": 1
+ },
+ "extra-22-lake": {
+  "en": "Lake",
+  "ru": "Озеро",
+  "term": "lake",
+  "id": 6022,
+  "keywords": [
+   "lake"
+  ],
+  "candidates": 1
+ },
+ "extra-22-sea": {
+  "en": "Sea",
+  "ru": "Море",
+  "term": "sea",
+  "id": 2925,
+  "keywords": [
+   "sea",
+   "ocean"
+  ],
+  "candidates": 1
+ },
+ "extra-22-ocean": {
+  "en": "Ocean",
+  "ru": "Океан",
+  "term": "ocean",
+  "id": 2925,
+  "keywords": [
+   "sea",
+   "ocean"
+  ],
+  "candidates": 2
+ },
+ "extra-22-island": {
+  "en": "Island",
+  "ru": "Остров",
+  "term": "island",
+  "id": 2966,
+  "keywords": [
+   "island",
+   "islet"
+  ],
+  "candidates": 2
+ },
+ "extra-22-desert": {
+  "en": "Desert",
+  "ru": "Пустыня",
+  "term": "desert",
+  "id": 2734,
+  "keywords": [
+   "desert"
+  ],
+  "candidates": 1
+ },
+ "extra-22-forest": {
+  "en": "Forest",
+  "ru": "Лес",
+  "term": "forest",
+  "id": 2666,
+  "keywords": [
+   "forest",
+   "woodland"
+  ],
+  "candidates": 1
+ },
+ "extra-22-cave": {
+  "en": "Cave",
+  "ru": "Пещера",
+  "term": "cave",
+  "id": 2729,
+  "keywords": [
+   "cave",
+   "cavern"
+  ],
+  "candidates": 1
+ },
+ "extra-22-waterfall": {
+  "en": "Waterfall",
+  "ru": "Водопад",
+  "term": "waterfall",
+  "id": 5951,
+  "keywords": [
+   "waterfall",
+   "falls"
+  ],
+  "candidates": 1
+ },
+ "extra-22-volcano": {
+  "en": "Volcano",
+  "ru": "Вулкан",
+  "term": "volcano",
+  "id": 6247,
+  "keywords": [
+   "volcano"
+  ],
+  "candidates": 1
+ },
+ "extra-22-valley": {
+  "en": "Valley",
+  "ru": "Долина",
+  "term": "valley",
+  "id": 6238,
+  "keywords": [
+   "valley"
+  ],
+  "candidates": 1
+ },
+ "extra-22-cliff": {
+  "en": "Cliff",
+  "ru": "Скала",
+  "term": "cliff",
+  "id": 8007,
+  "keywords": [
+   "cliff",
+   "coast",
+   " seashore"
+  ],
+  "candidates": 1
+ },
+ "extra-22-field": {
+  "en": "Field",
+  "ru": "Поле",
+  "term": "field",
+  "id": 2683,
+  "keywords": [
+   "countryside",
+   "field"
+  ],
+  "candidates": 2
+ },
+ "extra-22-pond": {
+  "en": "Pond",
+  "ru": "Пруд",
+  "term": "pond",
+  "id": 39264,
+  "keywords": [
+   "pond"
+  ],
+  "candidates": 1
+ },
+ "extra-23-sunrise": {
+  "en": "Sunrise",
+  "ru": "Рассвет",
+  "term": "sunrise",
+  "id": 11477,
+  "keywords": [
+   "dawn",
+   "dawn",
+   "daybreak",
+   "get light",
+   "sunrise",
+   "sunup"
+  ],
+  "candidates": 1
+ },
+ "extra-23-sunset": {
+  "en": "Sunset",
+  "ru": "Закат",
+  "term": "sunset",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-23-moon": {
+  "en": "Moon",
+  "ru": "Луна",
+  "term": "moon",
+  "id": 2933,
+  "keywords": [
+   "Moon"
+  ],
+  "candidates": 1
+ },
+ "extra-23-star": {
+  "en": "Star",
+  "ru": "Звезда",
+  "term": "star",
+  "id": 2752,
+  "keywords": [
+   "star",
+   "celestial body"
+  ],
+  "candidates": 2
+ },
+ "extra-23-sky": {
+  "en": "Sky",
+  "ru": "Небо",
+  "term": "sky",
+  "id": 6978,
+  "keywords": [
+   "stars",
+   "sky",
+   "firmament"
+  ],
+  "candidates": 2
+ },
+ "extra-23-rain": {
+  "en": "Rain",
+  "ru": "Дождь",
+  "term": "rain",
+  "id": 3123,
+  "keywords": [
+   "rain",
+   "rainfall"
+  ],
+  "candidates": 2
+ },
+ "extra-23-snow": {
+  "en": "Snow",
+  "ru": "Снег",
+  "term": "snow",
+  "id": 3135,
+  "keywords": [
+   "snow",
+   "snowfall"
+  ],
+  "candidates": 2
+ },
+ "extra-23-fog": {
+  "en": "Fog",
+  "ru": "Туман",
+  "term": "fog",
+  "id": 35049,
+  "keywords": [
+   "fog"
+  ],
+  "candidates": 1
+ },
+ "extra-23-thunder": {
+  "en": "Thunder",
+  "ru": "Гром",
+  "term": "thunder",
+  "id": 3225,
+  "keywords": [
+   "thunderclap",
+   "thunder",
+   "clap of thunder"
+  ],
+  "candidates": 2
+ },
+ "extra-23-lightning": {
+  "en": "Lightning",
+  "ru": "Молния",
+  "term": "lightning",
+  "id": 2819,
+  "keywords": [
+   "lightning"
+  ],
+  "candidates": 2
+ },
+ "extra-23-snowflake": {
+  "en": "Snowflake",
+  "ru": "Снежинка",
+  "term": "snowflake",
+  "id": 38027,
+  "keywords": [
+   "snowflake"
+  ],
+  "candidates": 1
+ },
+ "extra-23-raindrop": {
+  "en": "Raindrop",
+  "ru": "Капля дождя",
+  "term": "raindrop",
+  "id": 8592,
+  "keywords": [
+   "raindrop"
+  ],
+  "candidates": 0,
+  "via": "rain"
+ },
+ "extra-23-umbrella": {
+  "en": "Umbrella",
+  "ru": "Зонт",
+  "term": "umbrella",
+  "id": 2500,
+  "keywords": [
+   "umbrella"
+  ],
+  "candidates": 2
+ },
+ "extra-23-snowman": {
+  "en": "Snowman",
+  "ru": "Снеговик",
+  "term": "snowman",
+  "id": 3131,
+  "keywords": [
+   "snowman"
+  ],
+  "candidates": 1
+ },
+ "extra-23-hail": {
+  "en": "Hail",
+  "ru": "Град",
+  "term": "hail",
+  "id": 3110,
+  "keywords": [
+   "hail"
+  ],
+  "candidates": 2
+ },
+ "extra-23-breeze": {
+  "en": "Breeze",
+  "ru": "Лёгкий ветер",
+  "term": "breeze",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-24-birthday": {
+  "en": "Birthday",
+  "ru": "День рождения",
+  "term": "birthday",
+  "id": 3087,
+  "keywords": [
+   "birthday"
+  ],
+  "candidates": 2
+ },
+ "extra-24-present": {
+  "en": "Present",
+  "ru": "Подарок",
+  "term": "present",
+  "id": 3149,
+  "keywords": [
+   "gift",
+   "present"
+  ],
+  "candidates": 12
+ },
+ "extra-24-party": {
+  "en": "Party",
+  "ru": "Вечеринка",
+  "term": "party",
+  "id": 7099,
+  "keywords": [
+   "party",
+   "celebration"
+  ],
+  "candidates": 4
+ },
+ "extra-24-candle": {
+  "en": "Candle",
+  "ru": "Свеча",
+  "term": "candle",
+  "id": 6242,
+  "keywords": [
+   "candle"
+  ],
+  "candidates": 2
+ },
+ "extra-24-invitation": {
+  "en": "Invitation",
+  "ru": "Приглашение",
+  "term": "invitation",
+  "id": 37535,
+  "keywords": [
+   "invitation",
+   "birthday invitation",
+   "birthday invitation card"
+  ],
+  "candidates": 1
+ },
+ "extra-24-confetti": {
+  "en": "Confetti",
+  "ru": "Конфетти",
+  "term": "confetti",
+  "id": 24990,
+  "keywords": [
+   "confetti"
+  ],
+  "candidates": 1
+ },
+ "extra-24-fireworks": {
+  "en": "Fireworks",
+  "ru": "Фейерверк",
+  "term": "firework",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-24-costume": {
+  "en": "Costume",
+  "ru": "Костюм",
+  "term": "costume",
+  "id": 5985,
+  "keywords": [
+   "costume"
+  ],
+  "candidates": 2
+ },
+ "extra-24-mask": {
+  "en": "Mask",
+  "ru": "Маска",
+  "term": "mask",
+  "id": 5904,
+  "keywords": [
+   "mask"
+  ],
+  "candidates": 19
+ },
+ "extra-24-parade": {
+  "en": "Parade",
+  "ru": "Парад",
+  "term": "parade",
+  "id": 26708,
+  "keywords": [
+   "parade"
+  ],
+  "candidates": 2
+ },
+ "extra-24-wish": {
+  "en": "Wish",
+  "ru": "Желание",
+  "term": "wish",
+  "id": 5441,
+  "keywords": [
+   "want",
+   "wish for",
+   "I want",
+   "I want that one",
+   "wish",
+   "feel like"
+  ],
+  "candidates": 2
+ },
+ "extra-24-christmas-tree": {
+  "en": "Christmas tree",
+  "ru": "Новогодняя ёлка",
+  "term": "christmas tree",
+  "id": 3058,
+  "keywords": [
+   "Christmas tree"
+  ],
+  "candidates": 2
+ },
+ "extra-24-snow-globe": {
+  "en": "Snow globe",
+  "ru": "Снежный шар",
+  "term": "snow globe",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-24-decoration": {
+  "en": "Decoration",
+  "ru": "Украшение",
+  "term": "decoration",
+  "id": 7008,
+  "keywords": [
+   "decorate",
+   "decoration",
+   "adorn"
+  ],
+  "candidates": 4
+ },
+ "extra-24-greeting-card": {
+  "en": "Greeting card",
+  "ru": "Открытка",
+  "term": "greeting card",
+  "id": 7269,
+  "keywords": [
+   "Christmas card",
+   "greeting card"
+  ],
+  "candidates": 1
+ },
+ "extra-24-celebration": {
+  "en": "Celebration",
+  "ru": "Праздник",
+  "term": "celebration",
+  "id": 6969,
+  "keywords": [
+   "celebrate",
+   "celebration"
+  ],
+  "candidates": 3
+ },
+ "extra-25-eleven": {
+  "en": "Eleven",
+  "ru": "Одиннадцать",
+  "term": "eleven",
+  "id": 29260,
+  "keywords": [
+   "11",
+   "eleven"
+  ],
+  "candidates": 3
+ },
+ "extra-25-twelve": {
+  "en": "Twelve",
+  "ru": "Двенадцать",
+  "term": "twelve",
+  "id": 29262,
+  "keywords": [
+   "12",
+   "twelve"
+  ],
+  "candidates": 3
+ },
+ "extra-25-thirteen": {
+  "en": "Thirteen",
+  "ru": "Тринадцать",
+  "term": "thirteen",
+  "id": 29264,
+  "keywords": [
+   "13",
+   "thirteen"
+  ],
+  "candidates": 1
+ },
+ "extra-25-fourteen": {
+  "en": "Fourteen",
+  "ru": "Четырнадцать",
+  "term": "fourteen",
+  "id": 29266,
+  "keywords": [
+   "14",
+   "fourteen"
+  ],
+  "candidates": 1
+ },
+ "extra-25-fifteen": {
+  "en": "Fifteen",
+  "ru": "Пятнадцать",
+  "term": "fifteen",
+  "id": 29268,
+  "keywords": [
+   "15",
+   "fifteen"
+  ],
+  "candidates": 1
+ },
+ "extra-25-sixteen": {
+  "en": "Sixteen",
+  "ru": "Шестнадцать",
+  "term": "sixteen",
+  "id": 29270,
+  "keywords": [
+   "16",
+   "sixteen"
+  ],
+  "candidates": 1
+ },
+ "extra-25-seventeen": {
+  "en": "Seventeen",
+  "ru": "Семнадцать",
+  "term": "seventeen",
+  "id": 29272,
+  "keywords": [
+   "17",
+   "seventeen"
+  ],
+  "candidates": 1
+ },
+ "extra-25-eighteen": {
+  "en": "Eighteen",
+  "ru": "Восемнадцать",
+  "term": "eighteen",
+  "id": 29274,
+  "keywords": [
+   "18",
+   "eighteen"
+  ],
+  "candidates": 1
+ },
+ "extra-25-nineteen": {
+  "en": "Nineteen",
+  "ru": "Девятнадцать",
+  "term": "nineteen",
+  "id": 29276,
+  "keywords": [
+   "19",
+   "nineteen"
+  ],
+  "candidates": 1
+ },
+ "extra-25-twenty": {
+  "en": "Twenty",
+  "ru": "Двадцать",
+  "term": "twenty",
+  "id": 29550,
+  "keywords": [
+   "20",
+   "twenty"
+  ],
+  "candidates": 1
+ },
+ "extra-25-morning": {
+  "en": "Morning",
+  "ru": "Утро",
+  "term": "morning",
+  "id": 25704,
+  "keywords": [
+   "morning",
+   "morning time"
+  ],
+  "candidates": 1
+ },
+ "extra-25-afternoon": {
+  "en": "Afternoon",
+  "ru": "День",
+  "term": "afternoon",
+  "id": 7268,
+  "keywords": [
+   "afternoon"
+  ],
+  "candidates": 1
+ },
+ "extra-25-evening": {
+  "en": "Evening",
+  "ru": "Вечер",
+  "term": "evening",
+  "id": 3176,
+  "keywords": [
+   "evening"
+  ],
+  "candidates": 0,
+  "via": "night"
+ },
+ "extra-25-night": {
+  "en": "Night",
+  "ru": "Ночь",
+  "term": "night",
+  "id": 7181,
+  "keywords": [
+   "night",
+   "nighttime"
+  ],
+  "candidates": 3
+ },
+ "extra-25-hour": {
+  "en": "Hour",
+  "ru": "Час",
+  "term": "hour",
+  "id": 7129,
+  "keywords": [
+   "hour",
+   "60 minutes",
+   "hr"
+  ],
+  "candidates": 1
+ },
+ "extra-25-minute": {
+  "en": "Minute",
+  "ru": "Минута",
+  "term": "minute",
+  "id": 37374,
+  "keywords": [
+   "minute"
+  ],
+  "candidates": 1
+ },
+ "discover-1-1-1": {
+  "en": "In",
+  "ru": "Внутри",
+  "term": "in",
+  "id": 7034,
+  "keywords": [
+   "in",
+   "on",
+   "at",
+   "into",
+   "by"
+  ],
+  "candidates": 1
+ },
+ "discover-1-1-2": {
+  "en": "On",
+  "ru": "На поверхности",
+  "term": "on",
+  "id": 7814,
+  "keywords": [
+   "on"
+  ],
+  "candidates": 2
+ },
+ "discover-1-1-3": {
+  "en": "Under",
+  "ru": "Под",
+  "term": "under",
+  "id": 5437,
+  "keywords": [
+   "under",
+   "underneath",
+   "below"
+  ],
+  "candidates": 2
+ },
+ "discover-1-1-4": {
+  "en": "Near",
+  "ru": "Рядом",
+  "term": "near",
+  "id": 5367,
+  "keywords": [
+   "next to",
+   "together",
+   "near",
+   "both",
+   "joint",
+   "beside",
+   "alongside"
+  ],
+  "candidates": 3
+ },
+ "discover-1-2-1": {
+  "en": "Behind",
+  "ru": "Позади",
+  "term": "behind",
+  "id": 5443,
+  "keywords": [
+   "behind",
+   "at the back of"
+  ],
+  "candidates": 2
+ },
+ "discover-1-2-2": {
+  "en": "Between",
+  "ru": "Между",
+  "term": "between",
+  "id": 5449,
+  "keywords": [
+   "middle",
+   "between",
+   "betwixt",
+   " in-between",
+   "in the middle of",
+   "among"
+  ],
+  "candidates": 3
+ },
+ "discover-1-2-3": {
+  "en": "Above",
+  "ru": "Выше",
+  "term": "above",
+  "id": 5451,
+  "keywords": [
+   "above",
+   "over",
+   "on top of",
+   "onto"
+  ],
+  "candidates": 2
+ },
+ "discover-1-2-4": {
+  "en": "Below",
+  "ru": "Ниже",
+  "term": "below",
+  "id": 5355,
+  "keywords": [
+   "below",
+   "beneath",
+   "down"
+  ],
+  "candidates": 2
+ },
+ "discover-1-3-1": {
+  "en": "Inside",
+  "ru": "Внутри чего-то",
+  "term": "inside",
+  "id": 5439,
+  "keywords": [
+   "inside",
+   "content",
+   "within",
+   "inside of"
+  ],
+  "candidates": 1
+ },
+ "discover-1-3-2": {
+  "en": "Outside",
+  "ru": "Снаружи",
+  "term": "outside",
+  "id": 5475,
+  "keywords": [
+   "outside",
+   "outside of",
+   "out of"
+  ],
+  "candidates": 1
+ },
+ "discover-1-3-3": {
+  "en": "Up",
+  "ru": "Вверх",
+  "term": "up",
+  "id": 5388,
+  "keywords": [
+   "up",
+   "upward",
+   "upwards"
+  ],
+  "candidates": 1
+ },
+ "discover-1-3-4": {
+  "en": "Down",
+  "ru": "Вниз",
+  "term": "down",
+  "id": 5355,
+  "keywords": [
+   "below",
+   "beneath",
+   "down"
+  ],
+  "candidates": 1
+ },
+ "discover-1-4-1": {
+  "en": "Left",
+  "ru": "Слева",
+  "term": "left",
+  "id": 4672,
+  "keywords": [
+   "left",
+   "left-handed",
+   "left",
+   "left hand"
+  ],
+  "candidates": 2
+ },
+ "discover-1-4-2": {
+  "en": "Right",
+  "ru": "Справа",
+  "term": "right",
+  "id": 4624,
+  "keywords": [
+   "right",
+   "right-handed",
+   "right hand",
+   "right"
+  ],
+  "candidates": 5
+ },
+ "discover-6-2-4": {
+  "en": "Study",
+  "ru": "Учиться",
+  "term": "study",
+  "id": 2387,
+  "keywords": [
+   "study"
+  ],
+  "candidates": 5
+ },
+ "discover-6-5-1": {
+  "en": "First",
+  "ru": "Сначала",
+  "term": "first",
+  "id": 4726,
+  "keywords": [
+   "first"
+  ],
+  "candidates": 8
+ },
+ "discover-6-5-2": {
+  "en": "Then",
+  "ru": "Потом",
+  "term": "then",
+  "id": 13080,
+  "keywords": [
+   "after",
+   "then",
+   "later on",
+   "later",
+   "afterwards",
+   "so",
+   "following"
+  ],
+  "candidates": 2
+ },
+ "discover-6-5-3": {
+  "en": "Before",
+  "ru": "До",
+  "term": "before",
+  "id": 5438,
+  "keywords": [
+   "in front",
+   "ahead",
+   "before"
+  ],
+  "candidates": 4
+ },
+ "discover-6-5-4": {
+  "en": "After",
+  "ru": "После",
+  "term": "after",
+  "id": 7818,
+  "keywords": [
+   "after",
+   "behind",
+   "following"
+  ],
+  "candidates": 3
+ },
+ "discover-8-1-1": {
+  "en": "Doctor",
+  "ru": "Врач",
+  "term": "doctor",
+  "id": 2467,
+  "keywords": [
+   "doctor"
+  ],
+  "candidates": 5
+ },
+ "discover-8-1-2": {
+  "en": "Nurse",
+  "ru": "Медсестра или медбрат",
+  "term": "nurse",
+  "id": 2375,
+  "keywords": [
+   "nurse",
+   "RGN",
+   "nurse clinician"
+  ],
+  "candidates": 9
+ },
+ "discover-8-1-3": {
+  "en": "Dentist",
+  "ru": "Стоматолог",
+  "term": "dentist",
+  "id": 2733,
+  "keywords": [
+   "dentist",
+   "dental surgeon"
+  ],
+  "candidates": 5
+ },
+ "discover-8-1-4": {
+  "en": "Vet",
+  "ru": "Ветеринар",
+  "term": "vet",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "discover-8-2-1": {
+  "en": "Firefighter",
+  "ru": "Пожарный",
+  "term": "firefighter",
+  "id": 2664,
+  "keywords": [
+   "firefighter",
+   "fireman"
+  ],
+  "candidates": 3
+ },
+ "discover-8-2-2": {
+  "en": "Police officer",
+  "ru": "Полицейский",
+  "term": "police officer",
+  "id": 2824,
+  "keywords": [
+   "police",
+   "policeman",
+   "police officer"
+  ],
+  "candidates": 5
+ },
+ "discover-8-2-3": {
+  "en": "Pilot",
+  "ru": "Пилот",
+  "term": "pilot",
+  "id": 3370,
+  "keywords": [
+   "pilot",
+   "airplane pilot"
+  ],
+  "candidates": 2
+ },
+ "discover-8-2-4": {
+  "en": "Driver",
+  "ru": "Водитель",
+  "term": "driver",
+  "id": 3019,
+  "keywords": [
+   "driver"
+  ],
+  "candidates": 6
+ },
+ "discover-8-3-1": {
+  "en": "Farmer",
+  "ru": "Фермер",
+  "term": "farmer",
+  "id": 2982,
+  "keywords": [
+   "farmer",
+   "peasant",
+   "farmworker",
+   "farmhand"
+  ],
+  "candidates": 6
+ },
+ "discover-8-3-2": {
+  "en": "Baker",
+  "ru": "Пекарь",
+  "term": "baker",
+  "id": 3358,
+  "keywords": [
+   "baker",
+   "bread maker"
+  ],
+  "candidates": 6
+ },
+ "discover-8-3-3": {
+  "en": "Chef",
+  "ru": "Шеф-повар",
+  "term": "chef",
+  "id": 6985,
+  "keywords": [
+   "chef",
+   "cook"
+  ],
+  "candidates": 4
+ },
+ "discover-8-3-4": {
+  "en": "Waiter",
+  "ru": "Официант",
+  "term": "waiter",
+  "id": 6072,
+  "keywords": [
+   "waiter"
+  ],
+  "candidates": 2
+ },
+ "discover-8-4-1": {
+  "en": "Builder",
+  "ru": "Строитель",
+  "term": "builder",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "discover-8-4-2": {
+  "en": "Painter",
+  "ru": "Маляр",
+  "term": "painter",
+  "id": 2835,
+  "keywords": [
+   "painter",
+   "house painter"
+  ],
+  "candidates": 6
+ },
+ "discover-8-4-3": {
+  "en": "Plumber",
+  "ru": "Сантехник",
+  "term": "plumber",
+  "id": 3321,
+  "keywords": [
+   "plumber"
+  ],
+  "candidates": 3
+ },
+ "discover-8-4-4": {
+  "en": "Mechanic",
+  "ru": "Механик",
+  "term": "mechanic",
+  "id": 2921,
+  "keywords": [
+   "mechanic",
+   "car-mechanic",
+   "auto-mechanic"
+  ],
+  "candidates": 3
+ },
+ "discover-8-5-1": {
+  "en": "Artist",
+  "ru": "Художник",
+  "term": "artist",
+  "id": 2834,
+  "keywords": [
+   "painter",
+   "artist"
+  ],
+  "candidates": 3
+ },
+ "discover-8-5-2": {
+  "en": "Dancer",
+  "ru": "Танцор",
+  "term": "dancer",
+  "id": 11186,
+  "keywords": [
+   "dancer",
+   "ballet dancer"
+  ],
+  "candidates": 3
+ },
+ "discover-8-5-3": {
+  "en": "Actor",
+  "ru": "Актёр",
+  "term": "actor",
+  "id": 4554,
+  "keywords": [
+   "actor"
+  ],
+  "candidates": 2
+ },
+ "discover-8-5-4": {
+  "en": "Scientist",
+  "ru": "Учёный",
+  "term": "scientist",
+  "id": 8076,
+  "keywords": [
+   "scientist",
+   "research"
+  ],
+  "candidates": 2
+ },
+ "discover-9-1-1": {
+  "en": "Suitcase",
+  "ru": "Чемодан",
+  "term": "suitcase",
+  "id": 2931,
+  "keywords": [
+   "suitcase"
+  ],
+  "candidates": 2
+ },
+ "discover-9-1-2": {
+  "en": "Ticket",
+  "ru": "Билет",
+  "term": "ticket",
+  "id": 35016,
+  "keywords": [
+   "ticket"
+  ],
+  "candidates": 7
+ },
+ "discover-9-1-3": {
+  "en": "Passport",
+  "ru": "Паспорт",
+  "term": "passport",
+  "id": 6171,
+  "keywords": [
+   "passport"
+  ],
+  "candidates": 1
+ },
+ "discover-9-1-4": {
+  "en": "Journey",
+  "ru": "Путешествие",
+  "term": "journey",
+  "id": 10186,
+  "keywords": [
+   "travel",
+   "cover",
+   "trip",
+   "journey"
+  ],
+  "candidates": 5
+ },
+ "discover-9-2-1": {
+  "en": "Hotel",
+  "ru": "Гостиница",
+  "term": "hotel",
+  "id": 9895,
+  "keywords": [
+   "hotel"
+  ],
+  "candidates": 4
+ },
+ "discover-9-2-2": {
+  "en": "Room key",
+  "ru": "Ключ от номера",
+  "term": "room key",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "discover-9-2-3": {
+  "en": "Reception",
+  "ru": "Стойка регистрации",
+  "term": "reception",
+  "id": 34298,
+  "keywords": [
+   "reception"
+  ],
+  "candidates": 1
+ },
+ "discover-9-2-4": {
+  "en": "Elevator",
+  "ru": "Лифт",
+  "term": "elevator",
+  "id": 2260,
+  "keywords": [
+   "lift",
+   "elevator"
+  ],
+  "candidates": 1
+ },
+ "discover-9-3-1": {
+  "en": "Tent",
+  "ru": "Палатка",
+  "term": "tent",
+  "id": 4756,
+  "keywords": [
+   "tent"
+  ],
+  "candidates": 2
+ },
+ "discover-9-3-2": {
+  "en": "Sleeping bag",
+  "ru": "Спальный мешок",
+  "term": "sleeping bag",
+  "id": 4738,
+  "keywords": [
+   "sleeping bag"
+  ],
+  "candidates": 1
+ },
+ "discover-9-3-3": {
+  "en": "Flashlight",
+  "ru": "Фонарик",
+  "term": "flashlight",
+  "id": 6138,
+  "keywords": [
+   "torch",
+   "flashlight"
+  ],
+  "candidates": 1
+ },
+ "discover-9-3-4": {
+  "en": "Campfire",
+  "ru": "Костёр",
+  "term": "campfire",
+  "id": 4664,
+  "keywords": [
+   "bonfire",
+   "campfire",
+   "fire"
+  ],
+  "candidates": 1
+ },
+ "discover-9-4-1": {
+  "en": "Sand",
+  "ru": "Песок",
+  "term": "sand",
+  "id": 4565,
+  "keywords": [
+   "sand"
+  ],
+  "candidates": 2
+ },
+ "discover-9-4-2": {
+  "en": "Wave",
+  "ru": "Волна",
+  "term": "wave",
+  "id": 4706,
+  "keywords": [
+   "wave"
+  ],
+  "candidates": 2
+ },
+ "discover-9-4-3": {
+  "en": "Bucket",
+  "ru": "Ведёрко",
+  "term": "bucket",
+  "id": 2725,
+  "keywords": [
+   "bucket"
+  ],
+  "candidates": 2
+ },
+ "discover-9-4-4": {
+  "en": "Shovel",
+  "ru": "Лопатка",
+  "term": "shovel",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "discover-9-5-1": {
+  "en": "Compass",
+  "ru": "Компас",
+  "term": "compass",
+  "id": 8045,
+  "keywords": [
+   "compass"
+  ],
+  "candidates": 2
+ },
+ "discover-9-5-2": {
+  "en": "Binoculars",
+  "ru": "Бинокль",
+  "term": "binocular",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "discover-9-5-3": {
+  "en": "Path",
+  "ru": "Тропинка",
+  "term": "path",
+  "id": 38976,
+  "keywords": [
+   "path"
+  ],
+  "candidates": 1
+ },
+ "discover-9-5-4": {
+  "en": "Picnic",
+  "ru": "Пикник",
+  "term": "picnic",
+  "id": 10236,
+  "keywords": [
+   "picnic"
+  ],
+  "candidates": 3
+ },
+ "discover-10-1-1": {
+  "en": "Same",
+  "ru": "Одинаковый",
+  "term": "same",
+  "id": 4667,
+  "keywords": [
+   "equal",
+   "same",
+   "the same",
+   "such",
+   "equals",
+   "the same as"
+  ],
+  "candidates": 2
+ },
+ "discover-10-1-2": {
+  "en": "Different",
+  "ru": "Разный",
+  "term": "different",
+  "id": 4628,
+  "keywords": [
+   "uneven",
+   "different",
+   "diverse",
+   "unequal",
+   "distinct"
+  ],
+  "candidates": 3
+ },
+ "discover-10-1-3": {
+  "en": "More",
+  "ru": "Больше по количеству",
+  "term": "more",
+  "id": 5508,
+  "keywords": [
+   "more"
+  ],
+  "candidates": 2
+ },
+ "discover-10-1-4": {
+  "en": "Less",
+  "ru": "Меньше по количеству",
+  "term": "less",
+  "id": 5512,
+  "keywords": [
+   "less",
+   "fewer"
+  ],
+  "candidates": 2
+ },
+ "discover-10-2-1": {
+  "en": "Full",
+  "ru": "Полный",
+  "term": "full",
+  "id": 4688,
+  "keywords": [
+   "full"
+  ],
+  "candidates": 4
+ },
+ "discover-10-2-2": {
+  "en": "Empty",
+  "ru": "Пустой",
+  "term": "empty",
+  "id": 4767,
+  "keywords": [
+   "empty"
+  ],
+  "candidates": 3
+ },
+ "discover-10-2-3": {
+  "en": "Heavy",
+  "ru": "Тяжёлый",
+  "term": "heavy",
+  "id": 27025,
+  "keywords": [
+   "heavy"
+  ],
+  "candidates": 1
+ },
+ "discover-10-2-4": {
+  "en": "Light",
+  "ru": "Лёгкий по весу",
+  "term": "light",
+  "id": 4604,
+  "keywords": [
+   "clear",
+   "light"
+  ],
+  "candidates": 9
+ },
+ "discover-10-3-1": {
+  "en": "Wet",
+  "ru": "Мокрый",
+  "term": "wet",
+  "id": 4697,
+  "keywords": [
+   "wet",
+   "wet",
+   "soak"
+  ],
+  "candidates": 7
+ },
+ "discover-10-3-2": {
+  "en": "Dry",
+  "ru": "Сухой",
+  "term": "dry",
+  "id": 2566,
+  "keywords": [
+   "dry",
+   "dry the hands",
+   "dry out"
+  ],
+  "candidates": 21
+ },
+ "discover-10-3-3": {
+  "en": "Loud",
+  "ru": "Громкий",
+  "term": "loud",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "discover-10-3-4": {
+  "en": "Quiet",
+  "ru": "Тихий",
+  "term": "quiet",
+  "id": 5936,
+  "keywords": [
+   "quiet"
+  ],
+  "candidates": 1
+ },
+ "discover-10-4-1": {
+  "en": "Thick",
+  "ru": "Толстый по толщине",
+  "term": "thick",
+  "id": 34017,
+  "keywords": [
+   "thick"
+  ],
+  "candidates": 2
+ },
+ "discover-10-4-2": {
+  "en": "Thin",
+  "ru": "Тонкий",
+  "term": "thin",
+  "id": 4623,
+  "keywords": [
+   "slim",
+   "thin"
+  ],
+  "candidates": 5
+ },
+ "discover-10-4-3": {
+  "en": "Wide",
+  "ru": "Широкий",
+  "term": "wide",
+  "id": 4559,
+  "keywords": [
+   "wide"
+  ],
+  "candidates": 2
+ },
+ "discover-10-4-4": {
+  "en": "Narrow",
+  "ru": "Узкий",
+  "term": "narrow",
+  "id": 4643,
+  "keywords": [
+   "narrow"
+  ],
+  "candidates": 2
+ },
+ "discover-10-5-1": {
+  "en": "Bigger",
+  "ru": "Больше по размеру",
+  "term": "bigger",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "discover-10-5-2": {
+  "en": "Smaller",
+  "ru": "Меньше по размеру",
+  "term": "smaller",
+  "id": 4716,
+  "keywords": [
+   "small",
+   "smaller",
+   "tiny",
+   "little",
+   "littler"
+  ],
+  "candidates": 3
+ },
+ "discover-10-5-3": {
+  "en": "Faster",
+  "ru": "Быстрее",
+  "term": "faster",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "discover-10-5-4": {
+  "en": "Slower",
+  "ru": "Медленнее",
+  "term": "slower",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "extra-14-bench-in-park": {
+  "en": "Bench in park",
+  "ru": "Скамейка в парке",
+  "term": "bench",
+  "id": 3255,
+  "keywords": [
+   "bench"
+  ],
+  "candidates": 3
+ },
+ "basic-1-hello": {
+  "en": "Hello",
+  "ru": "Привет",
+  "term": "hello",
+  "id": 6009,
+  "keywords": [
+   "hello",
+   "hi"
+  ],
+  "candidates": 3
+ },
+ "basic-1-bye": {
+  "en": "Bye",
+  "ru": "Пока",
+  "term": "goodbye",
+  "id": 5896,
+  "keywords": [
+   "goodbye",
+   "bye",
+   "see you later"
+  ],
+  "candidates": 3
+ },
+ "basic-1-thank-you": {
+  "en": "Thank you",
+  "ru": "Спасибо",
+  "term": "thank you",
+  "id": 8129,
+  "keywords": [
+   "thanks",
+   "thank you"
+  ],
+  "candidates": 3
+ },
+ "extra-16-telescope-toy": {
+  "en": "Telescope toy",
+  "ru": "Игрушечная подзорная труба",
+  "term": "telescope",
+  "id": 8531,
+  "keywords": [
+   "telescope",
+   "spyglass"
+  ],
+  "candidates": 2
+ },
+ "discover-1-4-3": {
+  "en": "In front of",
+  "ru": "Перед",
+  "term": "in front of",
+  "id": 7044,
+  "keywords": [
+   "before",
+   "in front of"
+  ],
+  "candidates": 1
+ },
+ "discover-1-4-4": {
+  "en": "Next to",
+  "ru": "Рядом с",
+  "term": "next to",
+  "id": 5367,
+  "keywords": [
+   "next to",
+   "together",
+   "near",
+   "both"
+  ],
+  "candidates": 1
+ },
+ "discover-5-5-1": {
+  "en": "Soft pillow",
+  "ru": "Мягкая подушка",
+  "term": "pillow",
+  "id": 2250,
+  "keywords": [
+   "pillow"
+  ],
+  "candidates": 1
+ },
+ "kid-1-shoulders": {
+  "en": "Shoulders",
+  "ru": "Плечи",
+  "term": "shoulders",
+  "id": null,
+  "keywords": [],
+  "candidates": 1,
+  "via": "custom"
+ },
+ "kid-1-knees": {
+  "en": "Knees",
+  "ru": "Колени",
+  "term": "knee",
+  "id": 2810,
+  "keywords": [
+   "knee"
+  ],
+  "candidates": 1
+ },
+ "kid-1-toes": {
+  "en": "Toes",
+  "ru": "Пальцы ног",
+  "term": "toe",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-1-fingers": {
+  "en": "Fingers",
+  "ru": "Пальцы рук",
+  "term": "finger",
+  "id": 3298,
+  "keywords": [
+   "finger"
+  ],
+  "candidates": 2
+ },
+ "kid-2-cheeks": {
+  "en": "Cheeks",
+  "ru": "Щёки",
+  "term": "cheek",
+  "id": 2919,
+  "keywords": [
+   "cheek"
+  ],
+  "candidates": 1
+ },
+ "kid-2-chin": {
+  "en": "Chin",
+  "ru": "Подбородок",
+  "term": "chin",
+  "id": 2991,
+  "keywords": [
+   "chin"
+  ],
+  "candidates": 1
+ },
+ "kid-2-eyebrows": {
+  "en": "Eyebrows",
+  "ru": "Брови",
+  "term": "eyebrow",
+  "id": 3011,
+  "keywords": [
+   "eyebrow"
+  ],
+  "candidates": 1
+ },
+ "kid-2-eyelashes": {
+  "en": "Eyelashes",
+  "ru": "Ресницы",
+  "term": "eyelash",
+  "id": 8319,
+  "keywords": [
+   "eyelash"
+  ],
+  "candidates": 1
+ },
+ "kid-3-toothbrush": {
+  "en": "Toothbrush",
+  "ru": "Зубная щётка",
+  "term": "toothbrush",
+  "id": 2694,
+  "keywords": [
+   "brush",
+   "toothbrush",
+   "tooth brush"
+  ],
+  "candidates": 2
+ },
+ "kid-3-toothpaste": {
+  "en": "Toothpaste",
+  "ru": "Зубная паста",
+  "term": "toothpaste",
+  "id": 2858,
+  "keywords": [
+   "toothpaste"
+  ],
+  "candidates": 1
+ },
+ "kid-3-soap": {
+  "en": "Soap",
+  "ru": "Мыло",
+  "term": "soap",
+  "id": 2964,
+  "keywords": [
+   "soap"
+  ],
+  "candidates": 6
+ },
+ "kid-3-towel": {
+  "en": "Towel",
+  "ru": "Полотенце",
+  "term": "towel",
+  "id": 2593,
+  "keywords": [
+   "towel"
+  ],
+  "candidates": 2
+ },
+ "kid-4-comb": {
+  "en": "Comb",
+  "ru": "Расчёска",
+  "term": "comb",
+  "id": 2512,
+  "keywords": [
+   "comb"
+  ],
+  "candidates": 6
+ },
+ "kid-4-hairbrush": {
+  "en": "Hairbrush",
+  "ru": "Щётка для волос",
+  "term": "hairbrush",
+  "id": 2695,
+  "keywords": [
+   "hairbrush"
+  ],
+  "candidates": 1
+ },
+ "kid-4-shampoo": {
+  "en": "Shampoo",
+  "ru": "Шампунь",
+  "term": "shampoo",
+  "id": 2699,
+  "keywords": [
+   "shampoo"
+  ],
+  "candidates": 2
+ },
+ "kid-4-mirror": {
+  "en": "Mirror",
+  "ru": "Зеркало",
+  "term": "mirror",
+  "id": 2385,
+  "keywords": [
+   "mirror"
+  ],
+  "candidates": 3
+ },
+ "kid-7-bathtub": {
+  "en": "Bathtub",
+  "ru": "Ванна",
+  "term": "bathtub",
+  "id": 2272,
+  "keywords": [
+   "bathtub",
+   "bath",
+   "tub"
+  ],
+  "candidates": 2
+ },
+ "kid-7-shower": {
+  "en": "Shower",
+  "ru": "Душ",
+  "term": "shower",
+  "id": 2370,
+  "keywords": [
+   "shower"
+  ],
+  "candidates": 8
+ },
+ "kid-7-sink": {
+  "en": "Sink",
+  "ru": "Раковина",
+  "term": "sink",
+  "id": 2399,
+  "keywords": [
+   "kitchen sink",
+   "sink"
+  ],
+  "candidates": 2
+ },
+ "kid-7-toilet": {
+  "en": "Toilet",
+  "ru": "Туалет",
+  "term": "toilet",
+  "id": 2430,
+  "keywords": [
+   "toilet",
+   "lavatory",
+   "toilette"
+  ],
+  "candidates": 22
+ },
+ "kid-8-pot": {
+  "en": "Pot",
+  "ru": "Кастрюля",
+  "term": "saucepan",
+  "id": 3231,
+  "keywords": [
+   "saucepan"
+  ],
+  "candidates": 2,
+  "via": "manual"
+ },
+ "kid-8-pan": {
+  "en": "Pan",
+  "ru": "Сковорода",
+  "term": "pan",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-8-kettle": {
+  "en": "Kettle",
+  "ru": "Чайник",
+  "term": "kettle",
+  "id": 39004,
+  "keywords": [
+   "kettle"
+  ],
+  "candidates": 1
+ },
+ "kid-8-fridge": {
+  "en": "Fridge",
+  "ru": "Холодильник",
+  "term": "fridge",
+  "id": 3272,
+  "keywords": [
+   "fridge",
+   "refrigerator"
+  ],
+  "candidates": 2
+ },
+ "kid-9-bowl": {
+  "en": "Bowl",
+  "ru": "Миска",
+  "term": "bowl",
+  "id": 3257,
+  "keywords": [
+   "bowl"
+  ],
+  "candidates": 10
+ },
+ "kid-9-mug": {
+  "en": "Mug",
+  "ru": "Кружка",
+  "term": "mug",
+  "id": 9091,
+  "keywords": [
+   "mug"
+  ],
+  "candidates": 3,
+  "via": "manual"
+ },
+ "kid-9-knife": {
+  "en": "Knife",
+  "ru": "Нож",
+  "term": "knife",
+  "id": 3237,
+  "keywords": [
+   "knife"
+  ],
+  "candidates": 3
+ },
+ "kid-9-tray": {
+  "en": "Tray",
+  "ru": "Поднос",
+  "term": "tray",
+  "id": 2656,
+  "keywords": [
+   "tray"
+  ],
+  "candidates": 4
+ },
+ "kid-10-porridge": {
+  "en": "Porridge",
+  "ru": "Каша",
+  "term": "porridge",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-10-omelette": {
+  "en": "Omelette",
+  "ru": "Омлет",
+  "term": "omelette",
+  "id": 4966,
+  "keywords": [
+   "Spanish omelette",
+   "omelette",
+   "omelet"
+  ],
+  "candidates": 2
+ },
+ "kid-10-toast": {
+  "en": "Toast",
+  "ru": "Тост",
+  "term": "toast",
+  "id": 2787,
+  "keywords": [
+   "toast"
+  ],
+  "candidates": 5,
+  "via": "custom"
+ },
+ "kid-10-jam": {
+  "en": "Jam",
+  "ru": "Варенье",
+  "term": "jam",
+  "id": 2470,
+  "keywords": [
+   "jam",
+   "strawberry jam"
+  ],
+  "candidates": 2
+ },
+ "kid-11-meatballs": {
+  "en": "Meatballs",
+  "ru": "Тефтели",
+  "term": "meatball",
+  "id": 8335,
+  "keywords": [
+   "meatball"
+  ],
+  "candidates": 1
+ },
+ "kid-11-cutlet": {
+  "en": "Cutlet",
+  "ru": "Котлета",
+  "term": "cutlet",
+  "id": null,
+  "keywords": [],
+  "candidates": 0,
+  "via": "custom"
+ },
+ "kid-11-sauce": {
+  "en": "Sauce",
+  "ru": "Соус",
+  "term": "sauce",
+  "id": 35735,
+  "keywords": [
+   "sauce"
+  ],
+  "candidates": 2,
+  "via": "custom"
+ },
+ "kid-11-noodles": {
+  "en": "Noodles",
+  "ru": "Лапша",
+  "term": "noodle",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-12-strawberry": {
+  "en": "Strawberry",
+  "ru": "Клубника",
+  "term": "strawberry",
+  "id": 2400,
+  "keywords": [
+   "strawberry"
+  ],
+  "candidates": 1
+ },
+ "kid-12-raspberry": {
+  "en": "Raspberry",
+  "ru": "Малина",
+  "term": "raspberry",
+  "id": 36540,
+  "keywords": [
+   "raspberry"
+  ],
+  "candidates": 1
+ },
+ "kid-12-blueberry": {
+  "en": "Blueberry",
+  "ru": "Голубика",
+  "term": "blueberry",
+  "id": 36488,
+  "keywords": [
+   "blueberry"
+  ],
+  "candidates": 1
+ },
+ "kid-12-grapes": {
+  "en": "Grapes",
+  "ru": "Виноград",
+  "term": "grape",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-13-turnip": {
+  "en": "Turnip",
+  "ru": "Репа",
+  "term": "turnip",
+  "id": null,
+  "keywords": [],
+  "candidates": 0,
+  "via": "custom"
+ },
+ "kid-13-beet": {
+  "en": "Beet",
+  "ru": "Свёкла",
+  "term": "beet",
+  "id": 26370,
+  "keywords": [
+   "beetroot",
+   "beet"
+  ],
+  "candidates": 1
+ },
+ "kid-13-cabbage": {
+  "en": "Cabbage",
+  "ru": "Капуста",
+  "term": "cabbage",
+  "id": 2708,
+  "keywords": [
+   "cabbage"
+  ],
+  "candidates": 1
+ },
+ "kid-13-pumpkin": {
+  "en": "Pumpkin",
+  "ru": "Тыква",
+  "term": "pumpkin",
+  "id": 2679,
+  "keywords": [
+   "pumpkin"
+  ],
+  "candidates": 3
+ },
+ "kid-14-shovel": {
+  "en": "Shovel",
+  "ru": "Лопата",
+  "term": "spade",
+  "id": 34543,
+  "keywords": [
+   "spade"
+  ],
+  "candidates": 0,
+  "via": "manual"
+ },
+ "kid-14-seeds": {
+  "en": "Seeds",
+  "ru": "Семена",
+  "term": "seed",
+  "id": 7245,
+  "keywords": [
+   "sow",
+   "sowing",
+   "seed",
+   "plant "
+  ],
+  "candidates": 3
+ },
+ "kid-14-fence": {
+  "en": "Fence",
+  "ru": "Забор",
+  "term": "fence",
+  "id": 6651,
+  "keywords": [
+   "fence",
+   " fencing"
+  ],
+  "candidates": 6
+ },
+ "kid-15-hammer": {
+  "en": "Hammer",
+  "ru": "Молоток",
+  "term": "hammer",
+  "id": 2705,
+  "keywords": [
+   "nail",
+   "hammer"
+  ],
+  "candidates": 4
+ },
+ "kid-15-screwdriver": {
+  "en": "Screwdriver",
+  "ru": "Отвёртка",
+  "term": "screwdriver",
+  "id": 2736,
+  "keywords": [
+   "screwdriver",
+   "flat tip screwdriver"
+  ],
+  "candidates": 1
+ },
+ "kid-15-saw": {
+  "en": "Saw",
+  "ru": "Пила",
+  "term": "saw",
+  "id": 2800,
+  "keywords": [
+   "saw"
+  ],
+  "candidates": 8
+ },
+ "kid-15-nail": {
+  "en": "Nail",
+  "ru": "Гвоздь",
+  "term": "nail",
+  "id": 2705,
+  "keywords": [
+   "nail",
+   "hammer"
+  ],
+  "candidates": 4
+ },
+ "kid-16-ruler": {
+  "en": "Ruler",
+  "ru": "Линейка",
+  "term": "ruler",
+  "id": 2815,
+  "keywords": [
+   "ruler"
+  ],
+  "candidates": 1
+ },
+ "kid-16-eraser": {
+  "en": "Eraser",
+  "ru": "Ластик",
+  "term": "eraser",
+  "id": 16341,
+  "keywords": [
+   "blackboard eraser",
+   "eraser",
+   "board rubber"
+  ],
+  "candidates": 1
+ },
+ "kid-16-glue": {
+  "en": "Glue",
+  "ru": "Клей",
+  "term": "glue",
+  "id": 2511,
+  "keywords": [
+   "paste",
+   "glue"
+  ],
+  "candidates": 5
+ },
+ "kid-16-scissors": {
+  "en": "Scissors",
+  "ru": "Ножницы",
+  "term": "scissor",
+  "id": 2547,
+  "keywords": [
+   "cut out",
+   "scissor"
+  ],
+  "candidates": 1
+ },
+ "kid-17-blackboard": {
+  "en": "Blackboard",
+  "ru": "Доска",
+  "term": "blackboard",
+  "id": 2526,
+  "keywords": [
+   "blackboard",
+   "chalkboard"
+  ],
+  "candidates": 2
+ },
+ "kid-17-chalk": {
+  "en": "Chalk",
+  "ru": "Мел",
+  "term": "chalk",
+  "id": 8107,
+  "keywords": [
+   "write",
+   "writing",
+   "chalk"
+  ],
+  "candidates": 2
+ },
+ "kid-17-map": {
+  "en": "Map",
+  "ru": "Карта",
+  "term": "map",
+  "id": 5505,
+  "keywords": [
+   "map"
+  ],
+  "candidates": 4
+ },
+ "kid-17-desk": {
+  "en": "Desk",
+  "ru": "Парта",
+  "term": "table",
+  "id": 3129,
+  "keywords": [
+   "table"
+  ],
+  "candidates": 0,
+  "via": "manual"
+ },
+ "kid-18-blocks": {
+  "en": "Blocks",
+  "ru": "Кубики",
+  "term": "blocks",
+  "id": null,
+  "keywords": [],
+  "candidates": 2,
+  "via": "copy"
+ },
+ "kid-18-puzzle": {
+  "en": "Puzzle",
+  "ru": "Пазл",
+  "term": "puzzle",
+  "id": 2540,
+  "keywords": [
+   "puzzle"
+  ],
+  "candidates": 4
+ },
+ "kid-18-balloon": {
+  "en": "Balloon",
+  "ru": "Шарик",
+  "term": "balloon",
+  "id": 8313,
+  "keywords": [
+   "balloon"
+  ],
+  "candidates": 3,
+  "via": "manual"
+ },
+ "kid-18-drum": {
+  "en": "Drum",
+  "ru": "Барабан",
+  "term": "drum",
+  "id": 2578,
+  "keywords": [
+   "drum"
+  ],
+  "candidates": 4
+ },
+ "kid-19-piano": {
+  "en": "Piano",
+  "ru": "Пианино",
+  "term": "piano",
+  "id": 2521,
+  "keywords": [
+   "piano",
+   "grand piano"
+  ],
+  "candidates": 1
+ },
+ "kid-19-guitar": {
+  "en": "Guitar",
+  "ru": "Гитара",
+  "term": "guitar",
+  "id": 2417,
+  "keywords": [
+   "guitar"
+  ],
+  "candidates": 1
+ },
+ "kid-19-violin": {
+  "en": "Violin",
+  "ru": "Скрипка",
+  "term": "violin",
+  "id": 2615,
+  "keywords": [
+   "violin"
+  ],
+  "candidates": 1
+ },
+ "kid-19-trumpet": {
+  "en": "Trumpet",
+  "ru": "Труба",
+  "term": "trumpet",
+  "id": 2607,
+  "keywords": [
+   "trumpet"
+  ],
+  "candidates": 2
+ },
+ "kid-20-racket": {
+  "en": "Racket",
+  "ru": "Ракетка",
+  "term": "badminton racket",
+  "id": 28023,
+  "keywords": [
+   "racquet",
+   "badminton racket"
+  ],
+  "candidates": 5,
+  "via": "manual"
+ },
+ "kid-20-whistle": {
+  "en": "Whistle",
+  "ru": "Свисток",
+  "term": "whistle",
+  "id": 6182,
+  "keywords": [
+   "whistle"
+  ],
+  "candidates": 8
+ },
+ "kid-20-helmet": {
+  "en": "Helmet",
+  "ru": "Шлем",
+  "term": "helmet",
+  "id": 2691,
+  "keywords": [
+   "helmet"
+  ],
+  "candidates": 9
+ },
+ "kid-20-football": {
+  "en": "Football",
+  "ru": "Футбольный мяч",
+  "term": "football",
+  "id": 7137,
+  "keywords": [
+   "soccer",
+   "football"
+  ],
+  "candidates": 6
+ },
+ "kid-21-push": {
+  "en": "Push",
+  "ru": "Толкать",
+  "term": "push",
+  "id": 4638,
+  "keywords": [
+   "push"
+  ],
+  "candidates": 14
+ },
+ "kid-21-pull": {
+  "en": "Pull",
+  "ru": "Тянуть",
+  "term": "pull",
+  "id": null,
+  "keywords": [],
+  "candidates": 0,
+  "via": "custom"
+ },
+ "kid-21-throw": {
+  "en": "Throw",
+  "ru": "Бросать",
+  "term": "throw",
+  "id": 6543,
+  "keywords": [
+   "throw"
+  ],
+  "candidates": 9
+ },
+ "kid-21-catch": {
+  "en": "Catch",
+  "ru": "Ловить",
+  "term": "catch",
+  "id": 39647,
+  "keywords": [
+   "catch"
+  ],
+  "candidates": 5,
+  "via": "manual"
+ },
+ "kid-22-brush": {
+  "en": "Brush",
+  "ru": "Чистить щёткой",
+  "term": "brush",
+  "id": 5425,
+  "keywords": [
+   "brush"
+  ],
+  "candidates": 6,
+  "via": "manual"
+ },
+ "kid-22-comb": {
+  "en": "Comb",
+  "ru": "Причёсывать",
+  "term": "comb",
+  "id": 2512,
+  "keywords": [
+   "comb"
+  ],
+  "candidates": 6
+ },
+ "kid-22-dry": {
+  "en": "Dry",
+  "ru": "Вытирать",
+  "term": "dry",
+  "id": 2566,
+  "keywords": [
+   "dry",
+   "dry the hands",
+   "dry out"
+  ],
+  "candidates": 21
+ },
+ "kid-22-wash": {
+  "en": "Wash",
+  "ru": "Мыть",
+  "term": "wash",
+  "id": 3323,
+  "keywords": [
+   "scrub",
+   "wash",
+   "mop"
+  ],
+  "candidates": 6
+ },
+ "kid-23-surprised": {
+  "en": "Surprised",
+  "ru": "Удивлённый",
+  "term": "surprised",
+  "id": 2574,
+  "keywords": [
+   "surprised"
+  ],
+  "candidates": 4
+ },
+ "kid-23-proud": {
+  "en": "Proud",
+  "ru": "Гордый",
+  "term": "proud",
+  "id": 31408,
+  "keywords": [
+   "proud"
+  ],
+  "candidates": 1,
+  "via": "custom"
+ },
+ "kid-23-scared": {
+  "en": "Scared",
+  "ru": "Испуганный",
+  "term": "scared",
+  "id": 2261,
+  "keywords": [
+   "scared",
+   "frightened"
+  ],
+  "candidates": 6
+ },
+ "kid-23-excited": {
+  "en": "Excited",
+  "ru": "Взволнованный",
+  "term": "excited",
+  "id": 39090,
+  "keywords": [
+   "excited",
+   "thrilled"
+  ],
+  "candidates": 1
+ },
+ "kid-24-wet": {
+  "en": "Wet",
+  "ru": "Мокрый",
+  "term": "wet",
+  "id": 4697,
+  "keywords": [
+   "wet",
+   "wet",
+   "soak"
+  ],
+  "candidates": 7
+ },
+ "kid-24-dry": {
+  "en": "Dry",
+  "ru": "Сухой",
+  "term": "dry",
+  "id": 2566,
+  "keywords": [
+   "dry",
+   "dry the hands",
+   "dry out"
+  ],
+  "candidates": 21
+ },
+ "kid-24-full": {
+  "en": "Full",
+  "ru": "Полный",
+  "term": "full",
+  "id": 4688,
+  "keywords": [
+   "full"
+  ],
+  "candidates": 4
+ },
+ "kid-24-empty": {
+  "en": "Empty",
+  "ru": "Пустой",
+  "term": "empty",
+  "id": 4767,
+  "keywords": [
+   "empty"
+  ],
+  "candidates": 3
+ },
+ "kid-25-loud": {
+  "en": "Loud",
+  "ru": "Громкий",
+  "term": "loud",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-25-quiet": {
+  "en": "Quiet",
+  "ru": "Тихий",
+  "term": "quiet",
+  "id": 38050,
+  "keywords": [
+   "quiet",
+   "calm"
+  ],
+  "candidates": 1,
+  "via": "custom"
+ },
+ "kid-25-heavy": {
+  "en": "Heavy",
+  "ru": "Тяжёлый",
+  "term": "heavy",
+  "id": 27025,
+  "keywords": [
+   "heavy"
+  ],
+  "candidates": 1
+ },
+ "kid-25-light": {
+  "en": "Light",
+  "ru": "Лёгкий",
+  "term": "feather",
+  "id": 5545,
+  "keywords": [
+   "feather",
+   "plume"
+  ],
+  "candidates": 9,
+  "via": "manual"
+ },
+ "kid-26-fog": {
+  "en": "Fog",
+  "ru": "Туман",
+  "term": "fog",
+  "id": 35049,
+  "keywords": [
+   "fog"
+  ],
+  "candidates": 1
+ },
+ "kid-26-thunder": {
+  "en": "Thunder",
+  "ru": "Гром",
+  "term": "thunder",
+  "id": 3225,
+  "keywords": [
+   "thunderclap",
+   "thunder",
+   "clap of thunder"
+  ],
+  "candidates": 2
+ },
+ "kid-26-lightning": {
+  "en": "Lightning",
+  "ru": "Молния",
+  "term": "lightning",
+  "id": 2819,
+  "keywords": [
+   "lightning"
+  ],
+  "candidates": 3
+ },
+ "kid-26-puddle": {
+  "en": "Puddle",
+  "ru": "Лужа",
+  "term": "puddle",
+  "id": 25936,
+  "keywords": [
+   "puddle"
+  ],
+  "candidates": 1
+ },
+ "kid-27-acorn": {
+  "en": "Acorn",
+  "ru": "Жёлудь",
+  "term": "acorn",
+  "id": 8041,
+  "keywords": [
+   "acorn"
+  ],
+  "candidates": 1
+ },
+ "kid-27-mushroom": {
+  "en": "Mushroom",
+  "ru": "Гриб",
+  "term": "mushroom",
+  "id": 8328,
+  "keywords": [
+   "fungus",
+   "mushroom"
+  ],
+  "candidates": 2
+ },
+ "kid-27-leaf": {
+  "en": "Leaf",
+  "ru": "Лист",
+  "term": "leaf",
+  "id": 5077,
+  "keywords": [
+   "leaf",
+   "green leave"
+  ],
+  "candidates": 3,
+  "via": "manual"
+ },
+ "kid-28-sled": {
+  "en": "Sled",
+  "ru": "Санки",
+  "term": "sled",
+  "id": 8710,
+  "keywords": [
+   "sledge",
+   "sled"
+  ],
+  "candidates": 1
+ },
+ "kid-28-snowman": {
+  "en": "Snowman",
+  "ru": "Снеговик",
+  "term": "snowman",
+  "id": 3131,
+  "keywords": [
+   "snowman"
+  ],
+  "candidates": 1
+ },
+ "kid-28-mittens": {
+  "en": "Mittens",
+  "ru": "Варежки",
+  "term": "mitten",
+  "id": 8314,
+  "keywords": [
+   "mitten"
+  ],
+  "candidates": 2
+ },
+ "kid-28-scarf": {
+  "en": "Scarf",
+  "ru": "Шарф",
+  "term": "scarf",
+  "id": 2290,
+  "keywords": [
+   "scarf"
+  ],
+  "candidates": 1
+ },
+ "kid-29-sunglasses": {
+  "en": "Sunglasses",
+  "ru": "Солнечные очки",
+  "term": "sunglass",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-29-sandals": {
+  "en": "Sandals",
+  "ru": "Сандалии",
+  "term": "sandal",
+  "id": 8368,
+  "keywords": [
+   "sandal"
+  ],
+  "candidates": 1
+ },
+ "kid-30-umbrella": {
+  "en": "Umbrella",
+  "ru": "Зонт",
+  "term": "umbrella",
+  "id": 2500,
+  "keywords": [
+   "umbrella"
+  ],
+  "candidates": 2
+ },
+ "kid-30-raincoat": {
+  "en": "Raincoat",
+  "ru": "Дождевик",
+  "term": "raincoat",
+  "id": 4927,
+  "keywords": [
+   "raincoat",
+   "waterproof"
+  ],
+  "candidates": 2
+ },
+ "kid-30-boots": {
+  "en": "Boots",
+  "ru": "Сапоги",
+  "term": "boot",
+  "id": 8299,
+  "keywords": [
+   "boot"
+  ],
+  "candidates": 3
+ },
+ "kid-30-rainbow": {
+  "en": "Rainbow",
+  "ru": "Радуга",
+  "term": "rainbow",
+  "id": 2986,
+  "keywords": [
+   "rainbow"
+  ],
+  "candidates": 1
+ },
+ "kid-31-raincoat": {
+  "en": "Raincoat",
+  "ru": "Дождевик",
+  "term": "raincoat",
+  "id": 4927,
+  "keywords": [
+   "raincoat",
+   "waterproof"
+  ],
+  "candidates": 2
+ },
+ "kid-31-boots": {
+  "en": "Boots",
+  "ru": "Сапоги",
+  "term": "boot",
+  "id": 8299,
+  "keywords": [
+   "boot"
+  ],
+  "candidates": 3
+ },
+ "kid-31-sunglasses": {
+  "en": "Sunglasses",
+  "ru": "Очки",
+  "term": "sunglass",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-31-scarf": {
+  "en": "Scarf",
+  "ru": "Шарф",
+  "term": "scarf",
+  "id": 2290,
+  "keywords": [
+   "scarf"
+  ],
+  "candidates": 1
+ },
+ "kid-32-swing": {
+  "en": "Swing",
+  "ru": "Качели",
+  "term": "swing",
+  "id": 4608,
+  "keywords": [
+   "swing"
+  ],
+  "candidates": 11
+ },
+ "kid-32-slide": {
+  "en": "Slide",
+  "ru": "Горка",
+  "term": "slide",
+  "id": 4759,
+  "keywords": [
+   "slide",
+   "playground slide"
+  ],
+  "candidates": 2
+ },
+ "kid-32-seesaw": {
+  "en": "Seesaw",
+  "ru": "Качели-доска",
+  "term": "seesaw",
+  "id": 4572,
+  "keywords": [
+   "seesaw"
+  ],
+  "candidates": 2
+ },
+ "kid-32-sandbox": {
+  "en": "Sandbox",
+  "ru": "Песочница",
+  "term": "sandbox",
+  "id": 6049,
+  "keywords": [
+   "sandbox",
+   "sandpit"
+  ],
+  "candidates": 1
+ },
+ "kid-33-sand": {
+  "en": "Sand",
+  "ru": "Песок",
+  "term": "sand",
+  "id": 4565,
+  "keywords": [
+   "sand"
+  ],
+  "candidates": 2
+ },
+ "kid-33-shell": {
+  "en": "Shell",
+  "ru": "Ракушка",
+  "term": "shell",
+  "id": 34625,
+  "keywords": [
+   "shell",
+   "shells"
+  ],
+  "candidates": 2
+ },
+ "kid-33-bucket": {
+  "en": "Bucket",
+  "ru": "Ведёрко",
+  "term": "bucket",
+  "id": 2725,
+  "keywords": [
+   "bucket"
+  ],
+  "candidates": 2
+ },
+ "kid-33-spade": {
+  "en": "Spade",
+  "ru": "Лопатка",
+  "term": "spade",
+  "id": 2867,
+  "keywords": [
+   "spade"
+  ],
+  "candidates": 2
+ },
+ "kid-34-tent": {
+  "en": "Tent",
+  "ru": "Палатка",
+  "term": "tent",
+  "id": 4756,
+  "keywords": [
+   "tent"
+  ],
+  "candidates": 2
+ },
+ "kid-34-campfire": {
+  "en": "Campfire",
+  "ru": "Костёр",
+  "term": "campfire",
+  "id": 4664,
+  "keywords": [
+   "bonfire",
+   "campfire",
+   "fire"
+  ],
+  "candidates": 1
+ },
+ "kid-34-flashlight": {
+  "en": "Flashlight",
+  "ru": "Фонарик",
+  "term": "flashlight",
+  "id": 6138,
+  "keywords": [
+   "torch",
+   "flashlight"
+  ],
+  "candidates": 1
+ },
+ "kid-34-backpack": {
+  "en": "Backpack",
+  "ru": "Рюкзак",
+  "term": "backpack",
+  "id": 2475,
+  "keywords": [
+   "rucksack",
+   "backpack"
+  ],
+  "candidates": 2
+ },
+ "kid-35-clown": {
+  "en": "Clown",
+  "ru": "Клоун",
+  "term": "clown",
+  "id": 2854,
+  "keywords": [
+   "clown"
+  ],
+  "candidates": 2
+ },
+ "kid-35-ticket": {
+  "en": "Ticket",
+  "ru": "Билет",
+  "term": "ticket",
+  "id": 9184,
+  "keywords": [
+   "ticket",
+   "receipt"
+  ],
+  "candidates": 7,
+  "via": "custom"
+ },
+ "kid-35-popcorn": {
+  "en": "Popcorn",
+  "ru": "Попкорн",
+  "term": "popcorn",
+  "id": 5534,
+  "keywords": [
+   "popcorn"
+  ],
+  "candidates": 1
+ },
+ "kid-35-balloon": {
+  "en": "Balloon",
+  "ru": "Шарик",
+  "term": "balloon",
+  "id": 8313,
+  "keywords": [
+   "balloon"
+  ],
+  "candidates": 3,
+  "via": "manual"
+ },
+ "kid-36-prince": {
+  "en": "Prince",
+  "ru": "Принц",
+  "term": "prince",
+  "id": 5555,
+  "keywords": [
+   "prince"
+  ],
+  "candidates": 1
+ },
+ "kid-36-princess": {
+  "en": "Princess",
+  "ru": "Принцесса",
+  "term": "princess",
+  "id": 5554,
+  "keywords": [
+   "princess"
+  ],
+  "candidates": 1
+ },
+ "kid-36-castle": {
+  "en": "Castle",
+  "ru": "Замок",
+  "term": "castle",
+  "id": 5422,
+  "keywords": [
+   "castle",
+   "Loarre castle"
+  ],
+  "candidates": 5
+ },
+ "kid-36-dragon": {
+  "en": "Dragon",
+  "ru": "Дракон",
+  "term": "dragon",
+  "id": 5572,
+  "keywords": [
+   "dragon",
+   "firedrake"
+  ],
+  "candidates": 1
+ },
+ "kid-37-alien": {
+  "en": "Alien",
+  "ru": "Инопланетянин",
+  "term": "alien",
+  "id": 7154,
+  "keywords": [
+   "martian",
+   "alien",
+   "extraterrestrial"
+  ],
+  "candidates": 1
+ },
+ "kid-37-spaceship": {
+  "en": "Spaceship",
+  "ru": "Космический корабль",
+  "term": "spaceship",
+  "id": 7191,
+  "keywords": [
+   "flying saucer",
+   "UFO",
+   "spaceship",
+   "spacecraft"
+  ],
+  "candidates": 2
+ },
+ "kid-37-moon": {
+  "en": "Moon",
+  "ru": "Луна",
+  "term": "moon",
+  "id": 2933,
+  "keywords": [
+   "Moon"
+  ],
+  "candidates": 1
+ },
+ "kid-37-star": {
+  "en": "Star",
+  "ru": "Звезда",
+  "term": "star",
+  "id": 2752,
+  "keywords": [
+   "star",
+   "celestial body"
+  ],
+  "candidates": 2
+ },
+ "kid-38-diver": {
+  "en": "Diver",
+  "ru": "Водолаз",
+  "term": "diver",
+  "id": 2999,
+  "keywords": [
+   "frogman",
+   "diver",
+   "scuba diver"
+  ],
+  "candidates": 10
+ },
+ "kid-38-submarine": {
+  "en": "Submarine",
+  "ru": "Подводная лодка",
+  "term": "submarine",
+  "id": 3157,
+  "keywords": [
+   "submarine",
+   "submersible"
+  ],
+  "candidates": 1
+ },
+ "kid-38-coral": {
+  "en": "Coral",
+  "ru": "Коралл",
+  "term": "coral",
+  "id": 35269,
+  "keywords": [
+   "coral",
+   "red coral"
+  ],
+  "candidates": 1
+ },
+ "kid-38-treasure": {
+  "en": "Treasure",
+  "ru": "Сокровище",
+  "term": "treasure",
+  "id": 6229,
+  "keywords": [
+   "treasure"
+  ],
+  "candidates": 1
+ },
+ "kid-39-doctor": {
+  "en": "Doctor",
+  "ru": "Врач",
+  "term": "doctor",
+  "id": 2467,
+  "keywords": [
+   "doctor"
+  ],
+  "candidates": 5
+ },
+ "kid-39-nurse": {
+  "en": "Nurse",
+  "ru": "Медсестра",
+  "term": "nurse",
+  "id": 2375,
+  "keywords": [
+   "nurse",
+   "RGN",
+   "nurse clinician"
+  ],
+  "candidates": 9
+ },
+ "kid-39-medicine": {
+  "en": "Medicine",
+  "ru": "Лекарство",
+  "term": "medicine",
+  "id": 8359,
+  "keywords": [
+   "powdered medicine",
+   "medicine"
+  ],
+  "candidates": 2
+ },
+ "kid-39-thermometer": {
+  "en": "Thermometer",
+  "ru": "Градусник",
+  "term": "thermometer",
+  "id": 2789,
+  "keywords": [
+   "thermometer"
+  ],
+  "candidates": 4
+ },
+ "kid-40-helmet": {
+  "en": "Helmet",
+  "ru": "Шлем",
+  "term": "helmet",
+  "id": 2691,
+  "keywords": [
+   "helmet"
+  ],
+  "candidates": 9
+ },
+ "kid-40-seatbelt": {
+  "en": "Seatbelt",
+  "ru": "Ремень безопасности",
+  "term": "seat belt",
+  "id": 5962,
+  "keywords": [
+   "safety belt",
+   "seat belt"
+  ],
+  "candidates": 0,
+  "via": "manual"
+ },
+ "kid-40-crosswalk": {
+  "en": "Crosswalk",
+  "ru": "Пешеходный переход",
+  "term": "crosswalk",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-40-traffic-light": {
+  "en": "Traffic light",
+  "ru": "Светофор",
+  "term": "traffic light",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-41-firefighter": {
+  "en": "Firefighter",
+  "ru": "Пожарный",
+  "term": "firefighter",
+  "id": 2664,
+  "keywords": [
+   "firefighter",
+   "fireman"
+  ],
+  "candidates": 3
+ },
+ "kid-41-fire-truck": {
+  "en": "Fire truck",
+  "ru": "Пожарная машина",
+  "term": "fire truck",
+  "id": 4925,
+  "keywords": [
+   "fire-engine",
+   "fire truck",
+   "fire engine"
+  ],
+  "candidates": 2
+ },
+ "kid-41-hose": {
+  "en": "Hose",
+  "ru": "Пожарный рукав",
+  "term": "hose",
+  "id": 2929,
+  "keywords": [
+   "hose",
+   "hosepipe"
+  ],
+  "candidates": 1
+ },
+ "kid-41-ladder": {
+  "en": "Ladder",
+  "ru": "Лестница",
+  "term": "ladder",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-42-police-officer": {
+  "en": "Police officer",
+  "ru": "Полицейский",
+  "term": "police officer",
+  "id": 2824,
+  "keywords": [
+   "police",
+   "policeman",
+   "police officer"
+  ],
+  "candidates": 5
+ },
+ "kid-42-badge": {
+  "en": "Badge",
+  "ru": "Значок",
+  "term": "badge",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-42-whistle": {
+  "en": "Whistle",
+  "ru": "Свисток",
+  "term": "whistle",
+  "id": 6182,
+  "keywords": [
+   "whistle"
+  ],
+  "candidates": 8
+ },
+ "kid-43-letter": {
+  "en": "Letter",
+  "ru": "Письмо",
+  "term": "letter",
+  "id": 2688,
+  "keywords": [
+   "letter",
+   "mail"
+  ],
+  "candidates": 3
+ },
+ "kid-43-envelope": {
+  "en": "Envelope",
+  "ru": "Конверт",
+  "term": "envelope",
+  "id": 10325,
+  "keywords": [
+   "envelope"
+  ],
+  "candidates": 2
+ },
+ "kid-43-stamp": {
+  "en": "Stamp",
+  "ru": "Марка",
+  "term": "stamp",
+  "id": 2802,
+  "keywords": [
+   "stamp",
+   "postage stamp"
+  ],
+  "candidates": 6
+ },
+ "kid-43-mailbox": {
+  "en": "Mailbox",
+  "ru": "Почтовый ящик",
+  "term": "mailbox",
+  "id": 2292,
+  "keywords": [
+   "post-box",
+   "letter box",
+   "mailbox"
+  ],
+  "candidates": 3
+ },
+ "kid-44-money": {
+  "en": "Money",
+  "ru": "Деньги",
+  "term": "money",
+  "id": 4630,
+  "keywords": [
+   "money"
+  ],
+  "candidates": 1
+ },
+ "kid-44-wallet": {
+  "en": "Wallet",
+  "ru": "Кошелёк",
+  "term": "wallet",
+  "id": 2689,
+  "keywords": [
+   "wallet"
+  ],
+  "candidates": 1
+ },
+ "kid-44-basket": {
+  "en": "Basket",
+  "ru": "Корзина",
+  "term": "basket",
+  "id": 3012,
+  "keywords": [
+   "basket",
+   "handbasket",
+   "wicker basket"
+  ],
+  "candidates": 3
+ },
+ "kid-44-receipt": {
+  "en": "Receipt",
+  "ru": "Чек",
+  "term": "receipt",
+  "id": 9184,
+  "keywords": [
+   "ticket",
+   "receipt"
+  ],
+  "candidates": 3
+ },
+ "kid-45-menu": {
+  "en": "Menu",
+  "ru": "Меню",
+  "term": "menu",
+  "id": 5513,
+  "keywords": [
+   "menu",
+   "bill of fare",
+   "carte"
+  ],
+  "candidates": 3
+ },
+ "kid-45-waiter": {
+  "en": "Waiter",
+  "ru": "Официант",
+  "term": "waiter",
+  "id": 6072,
+  "keywords": [
+   "waiter"
+  ],
+  "candidates": 2
+ },
+ "kid-45-cup": {
+  "en": "Cup",
+  "ru": "Чашка",
+  "term": "cup",
+  "id": 2582,
+  "keywords": [
+   "cup"
+  ],
+  "candidates": 3
+ },
+ "kid-45-cake": {
+  "en": "Cake",
+  "ru": "Торт",
+  "term": "cake",
+  "id": 2502,
+  "keywords": [
+   "cake",
+   "chocolate cake"
+  ],
+  "candidates": 4
+ },
+ "kid-46-starfish": {
+  "en": "Starfish",
+  "ru": "Морская звезда",
+  "term": "starfish",
+  "id": 3310,
+  "keywords": [
+   "starfish",
+   "sea star"
+  ],
+  "candidates": 1
+ },
+ "kid-46-seahorse": {
+  "en": "Seahorse",
+  "ru": "Морской конёк",
+  "term": "seahorse",
+  "id": 2672,
+  "keywords": [
+   "seahorse"
+  ],
+  "candidates": 1
+ },
+ "kid-46-jellyfish": {
+  "en": "Jellyfish",
+  "ru": "Медуза",
+  "term": "jellyfish",
+  "id": 2920,
+  "keywords": [
+   "jellyfish"
+  ],
+  "candidates": 1
+ },
+ "kid-46-shell": {
+  "en": "Shell",
+  "ru": "Ракушка",
+  "term": "shell",
+  "id": 34625,
+  "keywords": [
+   "shell",
+   "shells"
+  ],
+  "candidates": 2
+ },
+ "kid-47-dragonfly": {
+  "en": "Dragonfly",
+  "ru": "Стрекоза",
+  "term": "dragonfly",
+  "id": 9066,
+  "keywords": [
+   "dragonfly"
+  ],
+  "candidates": 1
+ },
+ "kid-47-grasshopper": {
+  "en": "Grasshopper",
+  "ru": "Кузнечик",
+  "term": "grasshopper",
+  "id": 2805,
+  "keywords": [
+   "grasshopper"
+  ],
+  "candidates": 2
+ },
+ "kid-47-beetle": {
+  "en": "Beetle",
+  "ru": "Жук",
+  "term": "beetle",
+  "id": 3301,
+  "keywords": [
+   "beetle",
+   "scarab"
+  ],
+  "candidates": 1
+ },
+ "kid-47-caterpillar": {
+  "en": "Caterpillar",
+  "ru": "Гусеница",
+  "term": "caterpillar",
+  "id": 16727,
+  "keywords": [
+   "worm",
+   "caterpillar",
+   "silkworm"
+  ],
+  "candidates": 1
+ },
+ "kid-48-parrot": {
+  "en": "Parrot",
+  "ru": "Попугай",
+  "term": "parrot",
+  "id": 2934,
+  "keywords": [
+   "parrot"
+  ],
+  "candidates": 2
+ },
+ "kid-48-penguin": {
+  "en": "Penguin",
+  "ru": "Пингвин",
+  "term": "penguin",
+  "id": 3243,
+  "keywords": [
+   "penguin"
+  ],
+  "candidates": 1
+ },
+ "kid-48-flamingo": {
+  "en": "Flamingo",
+  "ru": "Фламинго",
+  "term": "flamingo",
+  "id": 3316,
+  "keywords": [
+   "flamingo"
+  ],
+  "candidates": 1
+ },
+ "kid-48-peacock": {
+  "en": "Peacock",
+  "ru": "Павлин",
+  "term": "peacock",
+  "id": 13348,
+  "keywords": [
+   "peacock"
+  ],
+  "candidates": 1
+ },
+ "kid-49-kitten": {
+  "en": "Kitten",
+  "ru": "Котёнок",
+  "term": "kitten",
+  "id": 2406,
+  "keywords": [
+   "cat",
+   "kitten",
+   "pussycat"
+  ],
+  "candidates": 2
+ },
+ "kid-49-puppy": {
+  "en": "Puppy",
+  "ru": "Щенок",
+  "term": "puppy",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-49-calf": {
+  "en": "Calf",
+  "ru": "Телёнок",
+  "term": "calf",
+  "id": 26489,
+  "keywords": [
+   "heifer",
+   "calf"
+  ],
+  "candidates": 3
+ },
+ "kid-49-foal": {
+  "en": "Foal",
+  "ru": "Жеребёнок",
+  "term": "foal",
+  "id": null,
+  "keywords": [],
+  "candidates": 0
+ },
+ "kid-50-aunt": {
+  "en": "Aunt",
+  "ru": "Тётя",
+  "term": "aunt",
+  "id": 30271,
+  "keywords": [
+   "aunt"
+  ],
+  "candidates": 8,
+  "via": "custom"
+ },
+ "kid-50-uncle": {
+  "en": "Uncle",
+  "ru": "Дядя",
+  "term": "uncle",
+  "id": 30255,
+  "keywords": [
+   "uncle"
+  ],
+  "candidates": 8,
+  "via": "custom"
+ },
+ "kid-50-cousin": {
+  "en": "Cousin",
+  "ru": "Двоюродный брат или сестра",
+  "term": "cousin",
+  "id": 30340,
+  "keywords": [
+   "cousin"
+  ],
+  "candidates": 16,
+  "via": "custom"
+ },
+ "kid-50-baby": {
+  "en": "Baby",
+  "ru": "Малыш",
+  "term": "baby",
+  "id": 2275,
+  "keywords": [
+   "baby",
+   "babe"
+  ],
+  "candidates": 4
+ },
+ "kid-14-watering-can": {
+  "en": "Watering can",
+  "ru": "Лейка",
+  "term": "watering can",
+  "id": 2817,
+  "keywords": [
+   "watering can",
+   "watering pot"
+  ],
+  "via": "manual"
+ },
+ "kid-27-pine-cone": {
+  "en": "Pine cone",
+  "ru": "Шишка",
+  "term": "pine cone",
+  "id": null,
+  "keywords": [],
+  "via": "custom"
+ }
+}
